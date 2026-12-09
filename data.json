@@ -4,10 +4,10 @@
    "name": "larpcity/larp",
    "url": "https://github.com/larpcity/larp",
    "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-   "stars": 12630,
+   "stars": 12650,
    "lang": "HLSL",
    "created": "2026-12-05T11:09:19Z",
-   "forks": 2072,
+   "forks": 2073,
    "topics": [],
    "homepage": "",
    "license": "GPL-3.0",
@@ -18,10 +18,10 @@
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "desc": "Game-Anything: Play Games. Learn Anything",
-   "stars": 3733,
+   "stars": 3737,
    "lang": "JavaScript",
    "created": "2026-12-06T05:12:35Z",
-   "forks": 394,
+   "forks": 395,
    "topics": [
     "agentic-ai",
     "ai-agents",
@@ -43,10 +43,10 @@
    "name": "MiniMax-AI/MFlashKV",
    "url": "https://github.com/MiniMax-AI/MFlashKV",
    "desc": "",
-   "stars": 2463,
+   "stars": 2467,
    "lang": "C++",
    "created": "2026-12-05T06:13:39Z",
-   "forks": 217,
+   "forks": 218,
    "topics": [],
    "homepage": "",
    "license": "MIT",
@@ -57,10 +57,10 @@
    "name": "xikhar/pixelcore",
    "url": "https://github.com/xikhar/pixelcore",
    "desc": "An Agent Skill for making pixel art games and animations",
-   "stars": 2065,
+   "stars": 2070,
    "lang": "JavaScript",
    "created": "2026-12-04T00:52:37Z",
-   "forks": 174,
+   "forks": 176,
    "topics": [],
    "homepage": "",
    "license": "MIT",
@@ -71,10 +71,10 @@
    "name": "RitOnchain/awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "desc": "Curated list of awesome Claude trading resources.",
-   "stars": 1635,
+   "stars": 1681,
    "lang": "Python",
    "created": "2026-12-08T10:52:45Z",
-   "forks": 258,
+   "forks": 261,
    "topics": [
     "algorithmic-trading",
     "claude"
@@ -88,7 +88,7 @@
    "name": "sai2fast/zword",
    "url": "https://github.com/sai2fast/zword",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "stars": 1502,
+   "stars": 1511,
    "lang": "Rust",
    "created": "2026-12-07T06:58:03Z",
    "forks": 174,
@@ -102,7 +102,7 @@
    "name": "google-deepmind/formal-papers",
    "url": "https://github.com/google-deepmind/formal-papers",
    "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-   "stars": 1422,
+   "stars": 1423,
    "lang": "Lean",
    "created": "2026-12-04T17:14:54Z",
    "forks": 167,
@@ -116,7 +116,7 @@
    "name": "atomsprout/vphone-windows",
    "url": "https://github.com/atomsprout/vphone-windows",
    "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-   "stars": 1365,
+   "stars": 1367,
    "lang": "PowerShell",
    "created": "2026-12-06T02:37:02Z",
    "forks": 142,
@@ -171,7 +171,7 @@
    "name": "datawhalechina/how-agentic",
    "url": "https://github.com/datawhalechina/how-agentic",
    "desc": "📚 《从零开始设计智能体》",
-   "stars": 1243,
+   "stars": 1248,
    "lang": "Python",
    "created": "2026-12-04T11:00:47Z",
    "forks": 115,
@@ -185,7 +185,7 @@
    "name": "RX-003/g1-multiline-research",
    "url": "https://github.com/RX-003/g1-multiline-research",
    "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-   "stars": 1203,
+   "stars": 1204,
    "lang": "Python",
    "created": "2026-12-03T15:07:52Z",
    "forks": 477,
@@ -199,7 +199,7 @@
    "name": "EL4CTEO/rust-blender-mcp",
    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
    "desc": "Blender MCP, in Rust. 20x faster tool calls.",
-   "stars": 1051,
+   "stars": 1055,
    "lang": "Rust",
    "created": "2026-12-03T19:33:16Z",
    "forks": 76,
@@ -229,10 +229,10 @@
    "name": "shengshu-ai/Vidu-S3",
    "url": "https://github.com/shengshu-ai/Vidu-S3",
    "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-   "stars": 972,
+   "stars": 974,
    "lang": "Python",
    "created": "2026-12-07T12:41:56Z",
-   "forks": 135,
+   "forks": 137,
    "topics": [],
    "homepage": "",
    "license": "NOASSERTION",
@@ -243,10 +243,10 @@
    "name": "nvdriver/nvdriver-windows",
    "url": "https://github.com/nvdriver/nvdriver-windows",
    "desc": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
-   "stars": 968,
+   "stars": 975,
    "lang": "Rust",
    "created": "2026-12-03T00:52:13Z",
-   "forks": 50,
+   "forks": 51,
    "topics": [
     "driver",
     "gpu",
@@ -266,7 +266,7 @@
    "name": "QwinkleTee/fastsh",
    "url": "https://github.com/QwinkleTee/fastsh",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "stars": 956,
+   "stars": 962,
    "lang": "Rust",
    "created": "2026-12-06T10:15:16Z",
    "forks": 55,
@@ -280,7 +280,7 @@
    "name": "DimitriFourny/vibeOS",
    "url": "https://github.com/DimitriFourny/vibeOS",
    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-   "stars": 916,
+   "stars": 917,
    "lang": "Rust",
    "created": "2026-12-04T07:40:42Z",
    "forks": 108,
@@ -294,7 +294,7 @@
    "name": "sarvarbekabdupattoyev/dictator-win",
    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
    "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-   "stars": 820,
+   "stars": 821,
    "lang": "Python",
    "created": "2026-12-03T11:33:09Z",
    "forks": 6,
@@ -322,7 +322,7 @@
    "name": "liebridunin1973/meshmuse",
    "url": "https://github.com/liebridunin1973/meshmuse",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-   "stars": 818,
+   "stars": 821,
    "lang": "",
    "created": "2026-12-07T01:16:07Z",
    "forks": 10,
@@ -356,7 +356,7 @@
    "name": "BilibiliSponsorBlock/plugin",
    "url": "https://github.com/BilibiliSponsorBlock/plugin",
    "desc": "小电视空降助手（Re 复活版？）",
-   "stars": 815,
+   "stars": 817,
    "lang": "TypeScript",
    "created": "2026-12-05T08:21:46Z",
    "forks": 53,
@@ -384,7 +384,7 @@
    "name": "aporiafox/AI-Xue",
    "url": "https://github.com/aporiafox/AI-Xue",
    "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-   "stars": 734,
+   "stars": 735,
    "lang": "Typst",
    "created": "2026-12-04T04:57:01Z",
    "forks": 87,
@@ -406,10 +406,10 @@
    "name": "Aditya1404Sal/wasmdroid",
    "url": "https://github.com/Aditya1404Sal/wasmdroid",
    "desc": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
-   "stars": 726,
+   "stars": 729,
    "lang": "JavaScript",
    "created": "2026-12-06T06:16:11Z",
-   "forks": 76,
+   "forks": 78,
    "topics": [
     "android",
     "android-emulator",
@@ -433,7 +433,7 @@
    "name": "vercel-labs/tui",
    "url": "https://github.com/vercel-labs/tui",
    "desc": "Fast terminal apps in TypeScript, compiled to native",
-   "stars": 694,
+   "stars": 696,
    "lang": "TypeScript",
    "created": "2026-12-05T01:34:25Z",
    "forks": 31,
@@ -481,7 +481,7 @@
    "name": "righrasliastif1987/quadsmith",
    "url": "https://github.com/righrasliastif1987/quadsmith",
    "desc": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
-   "stars": 675,
+   "stars": 676,
    "lang": "",
    "created": "2026-12-07T11:49:18Z",
    "forks": 8,
@@ -548,7 +548,7 @@
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
    "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-   "stars": 562,
+   "stars": 565,
    "lang": "Python",
    "created": "2026-12-04T16:03:58Z",
    "forks": 36,
@@ -1611,6 +1611,156 @@
    "title": "AI has helped crack the No. 1 problem in math. What now?",
    "source": "MIT Tech Review",
    "date": "2026-11-30T18:19:07+00:00"
+  },
+  "https://openai.com/index/universe": {
+   "url": "https://openai.com/index/universe",
+   "title": "Universe",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/exploration": {
+   "url": "https://openai.com/index/exploration",
+   "title": "#Exploration: A study of count-based exploration for deep reinforcement learning",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/openai-and-microsoft": {
+   "url": "https://openai.com/index/openai-and-microsoft",
+   "title": "OpenAI and Microsoft",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/on-the-quantitative-analysis-of-decoder-based-generative-models": {
+   "url": "https://openai.com/index/on-the-quantitative-analysis-of-decoder-based-generative-models",
+   "title": "On the quantitative analysis of decoder-based generative models",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/a-connection-between-generative-adversarial-networks-inverse-reinforcement-learning-and-energy-based-models": {
+   "url": "https://openai.com/index/a-connection-between-generative-adversarial-networks-inverse-reinforcement-learning-and-energy-based-models",
+   "title": "A connection between generative adversarial networks, inverse reinforcement learning, and energy-based models",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/rl2": {
+   "url": "https://openai.com/index/rl2",
+   "title": "RL²: Fast reinforcement learning via slow reinforcement learning",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/variational-lossy-autoencoder": {
+   "url": "https://openai.com/index/variational-lossy-autoencoder",
+   "title": "Variational lossy autoencoder",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/extensions-and-limitations-of-the-neural-gpu": {
+   "url": "https://openai.com/index/extensions-and-limitations-of-the-neural-gpu",
+   "title": "Extensions and limitations of the neural GPU",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data": {
+   "url": "https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data",
+   "title": "Semi-supervised knowledge transfer for deep learning from private training data",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/report-from-the-self-organizing-conference": {
+   "url": "https://openai.com/index/report-from-the-self-organizing-conference",
+   "title": "Report from the self-organizing conference",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/transfer-from-simulation-to-real-world-through-learning-deep-inverse-dynamics-model": {
+   "url": "https://openai.com/index/transfer-from-simulation-to-real-world-through-learning-deep-inverse-dynamics-model",
+   "title": "Transfer from simulation to real world through learning deep inverse dynamics model",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/infrastructure-for-deep-learning": {
+   "url": "https://openai.com/index/infrastructure-for-deep-learning",
+   "title": "Infrastructure for deep learning",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/machine-learning-unconference": {
+   "url": "https://openai.com/index/machine-learning-unconference",
+   "title": "Machine Learning Unconference",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/team-update-august": {
+   "url": "https://openai.com/index/team-update-august",
+   "title": "Team update",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/special-projects": {
+   "url": "https://openai.com/index/special-projects",
+   "title": "Special projects",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/concrete-ai-safety-problems": {
+   "url": "https://openai.com/index/concrete-ai-safety-problems",
+   "title": "Concrete AI safety problems",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/openai-technical-goals": {
+   "url": "https://openai.com/index/openai-technical-goals",
+   "title": "OpenAI technical goals",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/generative-models": {
+   "url": "https://openai.com/index/generative-models",
+   "title": "Generative models",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification": {
+   "url": "https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification",
+   "title": "Adversarial training methods for semi-supervised text classification",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/team-update": {
+   "url": "https://openai.com/index/team-update",
+   "title": "Team update",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/openai-gym-beta": {
+   "url": "https://openai.com/index/openai-gym-beta",
+   "title": "OpenAI Gym Beta",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/welcome-pieter-and-shivon": {
+   "url": "https://openai.com/index/welcome-pieter-and-shivon",
+   "title": "Welcome, Pieter and Shivon!",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/team-plus-plus": {
+   "url": "https://openai.com/index/team-plus-plus",
+   "title": "Team++",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/weight-normalization": {
+   "url": "https://openai.com/index/weight-normalization",
+   "title": "Weight normalization: A simple reparameterization to accelerate training of deep neural networks",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
+  },
+  "https://openai.com/index/introducing-openai": {
+   "url": "https://openai.com/index/introducing-openai",
+   "title": "Introducing OpenAI",
+   "source": "OpenAI",
+   "date": "2026-12-09T07:05:13.759400+00:00"
   }
  }
 }
