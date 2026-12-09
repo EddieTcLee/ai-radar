@@ -1,0 +1,1320 @@
+{
+ "repos": {
+  "larpcity/larp": {
+   "name": "larpcity/larp",
+   "url": "https://github.com/larpcity/larp",
+   "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "stars": 12618,
+   "lang": "HLSL",
+   "created": "2026-12-05T11:09:19Z",
+   "first_seen": "2026-12-09"
+  },
+  "HKUDS/Game-Anything": {
+   "name": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "desc": "Game-Anything: Play Games. Learn Anything",
+   "stars": 3727,
+   "lang": "JavaScript",
+   "created": "2026-12-06T05:12:35Z",
+   "first_seen": "2026-12-09"
+  },
+  "MiniMax-AI/MFlashKV": {
+   "name": "MiniMax-AI/MFlashKV",
+   "url": "https://github.com/MiniMax-AI/MFlashKV",
+   "desc": "",
+   "stars": 2460,
+   "lang": "C++",
+   "created": "2026-12-05T06:13:39Z",
+   "first_seen": "2026-12-09"
+  },
+  "xikhar/pixelcore": {
+   "name": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "desc": "An Agent Skill for making pixel art games and animations",
+   "stars": 2061,
+   "lang": "JavaScript",
+   "created": "2026-12-04T00:52:37Z",
+   "first_seen": "2026-12-09"
+  },
+  "RitOnchain/awesome-claude-trading": {
+   "name": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "desc": "Curated list of awesome Claude trading resources.",
+   "stars": 1610,
+   "lang": "Python",
+   "created": "2026-12-08T10:52:45Z",
+   "first_seen": "2026-12-09"
+  },
+  "sai2fast/zword": {
+   "name": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "stars": 1499,
+   "lang": "Rust",
+   "created": "2026-12-07T06:58:03Z",
+   "first_seen": "2026-12-09"
+  },
+  "google-deepmind/formal-papers": {
+   "name": "google-deepmind/formal-papers",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+   "stars": 1421,
+   "lang": "Lean",
+   "created": "2026-12-04T17:14:54Z",
+   "first_seen": "2026-12-09"
+  },
+  "atomsprout/vphone-windows": {
+   "name": "atomsprout/vphone-windows",
+   "url": "https://github.com/atomsprout/vphone-windows",
+   "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+   "stars": 1363,
+   "lang": "PowerShell",
+   "created": "2026-12-06T02:37:02Z",
+   "first_seen": "2026-12-09"
+  },
+  "Covex-Code/covex-neuron": {
+   "name": "Covex-Code/covex-neuron",
+   "url": "https://github.com/Covex-Code/covex-neuron",
+   "desc": "",
+   "stars": 1259,
+   "lang": "Python",
+   "created": "2026-12-05T14:06:06Z",
+   "first_seen": "2026-12-09"
+  },
+  "MiniMax-AI/MiniMax-M4": {
+   "name": "MiniMax-AI/MiniMax-M4",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "desc": "",
+   "stars": 1243,
+   "lang": "",
+   "created": "2026-12-03T07:05:26Z",
+   "first_seen": "2026-12-09"
+  },
+  "datawhalechina/how-agentic": {
+   "name": "datawhalechina/how-agentic",
+   "url": "https://github.com/datawhalechina/how-agentic",
+   "desc": "📚 《从零开始设计智能体》",
+   "stars": 1243,
+   "lang": "Python",
+   "created": "2026-12-04T11:00:47Z",
+   "first_seen": "2026-12-09"
+  },
+  "RX-003/g1-multiline-research": {
+   "name": "RX-003/g1-multiline-research",
+   "url": "https://github.com/RX-003/g1-multiline-research",
+   "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+   "stars": 1203,
+   "lang": "Python",
+   "created": "2026-12-03T15:07:52Z",
+   "first_seen": "2026-12-09"
+  },
+  "EL4CTEO/rust-blender-mcp": {
+   "name": "EL4CTEO/rust-blender-mcp",
+   "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+   "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+   "stars": 1050,
+   "lang": "Rust",
+   "created": "2026-12-03T19:33:16Z",
+   "first_seen": "2026-12-09"
+  },
+  "shengshu-ai/Vidu-S3": {
+   "name": "shengshu-ai/Vidu-S3",
+   "url": "https://github.com/shengshu-ai/Vidu-S3",
+   "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+   "stars": 968,
+   "lang": "Python",
+   "created": "2026-12-07T12:41:56Z",
+   "first_seen": "2026-12-09"
+  },
+  "nvdriver/nvdriver-windows": {
+   "name": "nvdriver/nvdriver-windows",
+   "url": "https://github.com/nvdriver/nvdriver-windows",
+   "desc": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+   "stars": 968,
+   "lang": "Rust",
+   "created": "2026-12-03T00:52:13Z",
+   "first_seen": "2026-12-09"
+  },
+  "QwinkleTee/fastsh": {
+   "name": "QwinkleTee/fastsh",
+   "url": "https://github.com/QwinkleTee/fastsh",
+   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "stars": 951,
+   "lang": "Rust",
+   "created": "2026-12-06T10:15:16Z",
+   "first_seen": "2026-12-09"
+  },
+  "DimitriFourny/vibeOS": {
+   "name": "DimitriFourny/vibeOS",
+   "url": "https://github.com/DimitriFourny/vibeOS",
+   "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+   "stars": 916,
+   "lang": "Rust",
+   "created": "2026-12-04T07:40:42Z",
+   "first_seen": "2026-12-09"
+  },
+  "sarvarbekabdupattoyev/dictator-win": {
+   "name": "sarvarbekabdupattoyev/dictator-win",
+   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+   "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+   "stars": 820,
+   "lang": "Python",
+   "created": "2026-12-03T11:33:09Z",
+   "first_seen": "2026-12-09"
+  },
+  "liebridunin1973/meshmuse": {
+   "name": "liebridunin1973/meshmuse",
+   "url": "https://github.com/liebridunin1973/meshmuse",
+   "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "stars": 818,
+   "lang": "",
+   "created": "2026-12-07T01:16:07Z",
+   "first_seen": "2026-12-09"
+  },
+  "BilibiliSponsorBlock/plugin": {
+   "name": "BilibiliSponsorBlock/plugin",
+   "url": "https://github.com/BilibiliSponsorBlock/plugin",
+   "desc": "小电视空降助手（Re 复活版？）",
+   "stars": 814,
+   "lang": "TypeScript",
+   "created": "2026-12-05T08:21:46Z",
+   "first_seen": "2026-12-09"
+  },
+  "bunnymarcus/nano-banana-3-api": {
+   "name": "bunnymarcus/nano-banana-3-api",
+   "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+   "desc": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+   "stars": 777,
+   "lang": "Python",
+   "created": "2026-12-08T20:33:54Z",
+   "first_seen": "2026-12-09"
+  },
+  "aporiafox/AI-Xue": {
+   "name": "aporiafox/AI-Xue",
+   "url": "https://github.com/aporiafox/AI-Xue",
+   "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+   "stars": 733,
+   "lang": "Typst",
+   "created": "2026-12-04T04:57:01Z",
+   "first_seen": "2026-12-09"
+  },
+  "Aditya1404Sal/wasmdroid": {
+   "name": "Aditya1404Sal/wasmdroid",
+   "url": "https://github.com/Aditya1404Sal/wasmdroid",
+   "desc": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+   "stars": 725,
+   "lang": "JavaScript",
+   "created": "2026-12-06T06:16:11Z",
+   "first_seen": "2026-12-09"
+  },
+  "vercel-labs/tui": {
+   "name": "vercel-labs/tui",
+   "url": "https://github.com/vercel-labs/tui",
+   "desc": "Fast terminal apps in TypeScript, compiled to native",
+   "stars": 694,
+   "lang": "TypeScript",
+   "created": "2026-12-05T01:34:25Z",
+   "first_seen": "2026-12-09"
+  },
+  "onuncapca1973/patchmind-free-api-for-blender": {
+   "name": "onuncapca1973/patchmind-free-api-for-blender",
+   "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+   "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+   "stars": 691,
+   "lang": "",
+   "created": "2026-12-07T11:16:52Z",
+   "first_seen": "2026-12-09"
+  },
+  "righrasliastif1987/quadsmith": {
+   "name": "righrasliastif1987/quadsmith",
+   "url": "https://github.com/righrasliastif1987/quadsmith",
+   "desc": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
+   "stars": 675,
+   "lang": "",
+   "created": "2026-12-07T11:49:18Z",
+   "first_seen": "2026-12-09"
+  },
+  "peroroti1973/biomewright": {
+   "name": "peroroti1973/biomewright",
+   "url": "https://github.com/peroroti1973/biomewright",
+   "desc": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
+   "stars": 675,
+   "lang": "",
+   "created": "2026-12-07T11:07:55Z",
+   "first_seen": "2026-12-09"
+  },
+  "bigedpauprof1983/commonvault": {
+   "name": "bigedpauprof1983/commonvault",
+   "url": "https://github.com/bigedpauprof1983/commonvault",
+   "desc": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
+   "stars": 657,
+   "lang": "",
+   "created": "2026-12-07T11:15:48Z",
+   "first_seen": "2026-12-09"
+  },
+  "bruceblay/materia-ui": {
+   "name": "bruceblay/materia-ui",
+   "url": "https://github.com/bruceblay/materia-ui",
+   "desc": "",
+   "stars": 604,
+   "lang": "TypeScript",
+   "created": "2026-12-06T18:08:40Z",
+   "first_seen": "2026-12-09"
+  },
+  "NVlabs/nanolize": {
+   "name": "NVlabs/nanolize",
+   "url": "https://github.com/NVlabs/nanolize",
+   "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+   "stars": 559,
+   "lang": "Python",
+   "created": "2026-12-04T16:03:58Z",
+   "first_seen": "2026-12-09"
+  }
+ },
+ "news": {
+  "https://openai.com/index/vulnerability-response-with-ai": {
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "source": "OpenAI",
+   "date": "2026-12-08T18:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "source": "OpenAI",
+   "date": "2026-12-08T08:00:00+00:00"
+  },
+  "https://openai.com/index/millennium-expands-openai-access": {
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "source": "OpenAI",
+   "date": "2026-12-08T05:00:00+00:00"
+  },
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "source": "OpenAI",
+   "date": "2026-12-05T09:00:00+00:00"
+  },
+  "https://openai.com/index/expanding-ai-access-california-government": {
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "title": "Expanding AI access for California’s public servants",
+   "source": "OpenAI",
+   "date": "2026-12-04T16:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "source": "OpenAI",
+   "date": "2026-12-04T00:00:00+00:00"
+  },
+  "https://openai.com/index/how-we-measure-alignment": {
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "title": "How we measure alignment",
+   "source": "OpenAI",
+   "date": "2026-12-03T12:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/intuit": {
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "source": "OpenAI",
+   "date": "2026-12-03T14:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/pillsbury": {
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "source": "OpenAI",
+   "date": "2026-12-03T08:00:00+00:00"
+  },
+  "https://openai.com/index/the-demand-for-frontier-intelligence": {
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "title": "The demand for frontier intelligence",
+   "source": "OpenAI",
+   "date": "2026-12-02T20:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/leave-a-nest": {
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "source": "OpenAI",
+   "date": "2026-12-02T20:00:00+00:00"
+  },
+  "https://openai.com/index/expanding-our-salesforce-partnership": {
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "source": "OpenAI",
+   "date": "2026-12-02T01:05:00+00:00"
+  },
+  "https://openai.com/index/joint-statement-post-quantum-cryptography": {
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "source": "OpenAI",
+   "date": "2026-12-02T08:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/godaddy": {
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "source": "OpenAI",
+   "date": "2026-12-02T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/momentic": {
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "title": "Momentic builds software tests that adapt as products change",
+   "source": "OpenAI",
+   "date": "2026-12-02T00:00:00+00:00"
+  },
+  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "title": "Bringing dots to more people in ChatGPT",
+   "source": "OpenAI",
+   "date": "2026-12-02T00:00:00+00:00"
+  },
+  "https://openai.com/index/openai-aws-reinvent-2026": {
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "source": "OpenAI",
+   "date": "2026-12-01T16:30:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/netomi-2026": {
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "source": "OpenAI",
+   "date": "2026-11-30T08:00:00+00:00"
+  },
+  "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "title": "People must remain in control of the future",
+   "source": "OpenAI",
+   "date": "2026-11-30T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/smart-biz-it-dots": {
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "source": "OpenAI",
+   "date": "2026-11-30T00:00:00+00:00"
+  },
+  "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "source": "OpenAI",
+   "date": "2026-11-24T13:00:00+00:00"
+  },
+  "https://openai.com/index/searching-for-distant-planets-with-astra": {
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "title": "Searching for distant planets with Astra",
+   "source": "OpenAI",
+   "date": "2026-11-24T11:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/clay-plugins-openai": {
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "title": "Clay helps sales teams win with Codex and ChatGPT",
+   "source": "OpenAI",
+   "date": "2026-11-24T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/intentful-dots": {
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "title": "How Intentful uses dots to make more time for growth",
+   "source": "OpenAI",
+   "date": "2026-11-24T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/ifood": {
+   "url": "https://openai.com/business/customer-stories/ifood",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "source": "OpenAI",
+   "date": "2026-11-24T00:00:00+00:00"
+  },
+  "https://openai.com/index/introducing-shirudo": {
+   "url": "https://openai.com/index/introducing-shirudo",
+   "title": "OpenAI and Cisco introduce Shirudo",
+   "source": "OpenAI",
+   "date": "2026-11-23T21:20:00+00:00"
+  },
+  "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": {
+   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+   "title": "Connected intelligence for in-house legal",
+   "source": "OpenAI",
+   "date": "2026-11-23T08:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
+   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+   "title": "Richpanel helps companies automate 50% of support in 30 days",
+   "source": "OpenAI",
+   "date": "2026-11-23T08:00:00+00:00"
+  },
+  "https://openai.com/index/perplexity-and-intelligence": {
+   "url": "https://openai.com/index/perplexity-and-intelligence",
+   "title": "Perplexity and Intelligence",
+   "source": "OpenAI",
+   "date": "2026-11-22T00:00:00+00:00"
+  },
+  "https://openai.com/index/combatting-adversarial-distillation": {
+   "url": "https://openai.com/index/combatting-adversarial-distillation",
+   "title": "Combatting adversarial distillation",
+   "source": "OpenAI",
+   "date": "2026-11-20T10:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/hebbia": {
+   "url": "https://openai.com/business/customer-stories/hebbia",
+   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+   "source": "OpenAI",
+   "date": "2026-11-20T00:00:00+00:00"
+  },
+  "https://openai.com/index/introducing-medchembench": {
+   "url": "https://openai.com/index/introducing-medchembench",
+   "title": "Can AI help scientists identify promising drug candidates?",
+   "source": "OpenAI",
+   "date": "2026-11-20T00:00:00+00:00"
+  },
+  "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
+   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+   "source": "OpenAI",
+   "date": "2026-11-19T08:00:00+00:00"
+  },
+  "https://openai.com/business/learn/pr-scans-demo": {
+   "url": "https://openai.com/business/learn/pr-scans-demo",
+   "title": "See PR scans in action",
+   "source": "OpenAI",
+   "date": "2026-11-19T00:00:00+00:00"
+  },
+  "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
+   "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+   "title": "Get started with Daybreak Blue",
+   "source": "OpenAI",
+   "date": "2026-11-19T00:00:00+00:00"
+  },
+  "https://openai.com/business/learn/codex-security-plugin-demo": {
+   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+   "title": "Explore the Codex Security Plugin",
+   "source": "OpenAI",
+   "date": "2026-11-19T00:00:00+00:00"
+  },
+  "https://openai.com/business/learn/deploying-daybreak-red": {
+   "url": "https://openai.com/business/learn/deploying-daybreak-red",
+   "title": "Deploying Daybreak Red",
+   "source": "OpenAI",
+   "date": "2026-11-19T00:00:00+00:00"
+  },
+  "https://openai.com/index/the-silent-consensus": {
+   "url": "https://openai.com/index/the-silent-consensus",
+   "title": "The Silent Consensus",
+   "source": "OpenAI",
+   "date": "2026-11-18T10:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/sumitomo-life": {
+   "url": "https://openai.com/business/customer-stories/sumitomo-life",
+   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+   "source": "OpenAI",
+   "date": "2026-11-18T08:00:00+00:00"
+  },
+  "https://openai.com/index/research-acceleration-jagged-frontier": {
+   "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+   "title": "Research acceleration: The jagged frontier",
+   "source": "OpenAI",
+   "date": "2026-11-18T08:00:00+00:00"
+  },
+  "https://openai.com/index/inside-the-codex-sandbox": {
+   "url": "https://openai.com/index/inside-the-codex-sandbox",
+   "title": "Inside the Codex sandbox",
+   "source": "OpenAI",
+   "date": "2026-11-18T08:00:00+00:00"
+  },
+  "https://openai.com/index/managing-frontier-ai-risk": {
+   "url": "https://openai.com/index/managing-frontier-ai-risk",
+   "title": "Managing frontier AI risk: From training to deployment",
+   "source": "OpenAI",
+   "date": "2026-11-18T06:00:00+00:00"
+  },
+  "https://openai.com/index/advancing-chip-design-with-our-models": {
+   "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+   "title": "Advancing chip design with OpenAI models",
+   "source": "OpenAI",
+   "date": "2026-11-18T00:00:00+00:00"
+  },
+  "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
+   "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+   "source": "OpenAI",
+   "date": "2026-11-18T00:00:00+00:00"
+  },
+  "https://openai.com/index/introducing-gpt-6-2-astra-sol": {
+   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+   "title": "Introducing GPT-6.2 Astra and Sol",
+   "source": "OpenAI",
+   "date": "2026-11-17T17:45:00+00:00"
+  },
+  "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai": {
+   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+   "title": "Strengthening NATO and allied cyber defenses with AI",
+   "source": "OpenAI",
+   "date": "2026-11-17T00:00:00+00:00"
+  },
+  "https://openai.com/index/introducing-chatgpt-for-sales": {
+   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+   "title": "Introducing ChatGPT for Sales",
+   "source": "OpenAI",
+   "date": "2026-11-17T08:00:00+00:00"
+  },
+  "https://openai.com/index/introducing-openai-for-chile": {
+   "url": "https://openai.com/index/introducing-openai-for-chile",
+   "title": "Introducing OpenAI for Chile",
+   "source": "OpenAI",
+   "date": "2026-11-17T00:00:00+00:00"
+  },
+  "https://openai.com/index/astra-law-6-2": {
+   "url": "https://openai.com/index/astra-law-6-2",
+   "title": "Astra for Law leads in legal intelligence",
+   "source": "OpenAI",
+   "date": "2026-11-17T00:00:00+00:00"
+  },
+  "https://openai.com/index/expanding-chatgpt-for-academic-researchers": {
+   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+   "title": "Broadening access to AI for scientists",
+   "source": "OpenAI",
+   "date": "2026-11-16T17:00:00+00:00"
+  },
+  "https://openai.com/index/strengthening-online-child-safety": {
+   "url": "https://openai.com/index/strengthening-online-child-safety",
+   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+   "source": "OpenAI",
+   "date": "2026-11-16T17:00:00+00:00"
+  },
+  "https://openai.com/index/science-at-the-frontier": {
+   "url": "https://openai.com/index/science-at-the-frontier",
+   "title": "Science at the Frontier: How scientists use ChatGPT",
+   "source": "OpenAI",
+   "date": "2026-11-16T12:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/revolut": {
+   "url": "https://openai.com/business/customer-stories/revolut",
+   "title": "How Revolut raises ambition without lowering the bar",
+   "source": "OpenAI",
+   "date": "2026-11-16T09:30:00+00:00"
+  },
+  "https://openai.com/index/lvmh-media-division-partnership": {
+   "url": "https://openai.com/index/lvmh-media-division-partnership",
+   "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+   "source": "OpenAI",
+   "date": "2026-11-16T09:00:00+00:00"
+  },
+  "https://openai.com/index/our-first-phase-of-embedded-assessments": {
+   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+   "title": "Our first phase of embedded assessments",
+   "source": "OpenAI",
+   "date": "2026-11-16T08:00:00+00:00"
+  },
+  "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
+   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+   "title": "More ways to move care forward with ChatGPT for Healthcare",
+   "source": "OpenAI",
+   "date": "2026-11-16T06:00:00+00:00"
+  },
+  "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
+   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+   "title": "Advancing computer-use agents for healthcare teams",
+   "source": "OpenAI",
+   "date": "2026-11-16T06:00:00+00:00"
+  },
+  "https://openai.com/index/the-kings-trust-and-openai": {
+   "url": "https://openai.com/index/the-kings-trust-and-openai",
+   "title": "The King’s Trust and OpenAI launch £1m partnership",
+   "source": "OpenAI",
+   "date": "2026-11-16T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/holiday-extras-dots": {
+   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+   "title": "At Holiday Extras, dots get to work before anyone asks",
+   "source": "OpenAI",
+   "date": "2026-11-16T00:00:00+00:00"
+  },
+  "https://openai.com/index/step-toward-defining-the-standard-model": {
+   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+   "title": "A step toward defining the Standard Model on a lattice",
+   "source": "OpenAI",
+   "date": "2026-11-15T22:00:01+00:00"
+  },
+  "https://openai.com/index/our-new-blog-for-science": {
+   "url": "https://openai.com/index/our-new-blog-for-science",
+   "title": "Our new blog for science",
+   "source": "OpenAI",
+   "date": "2026-11-15T22:00:00+00:00"
+  },
+  "https://openai.com/index/introducing-chatgpt-wallet": {
+   "url": "https://openai.com/index/introducing-chatgpt-wallet",
+   "title": "Introducing ChatGPT Wallet",
+   "source": "OpenAI",
+   "date": "2026-11-13T15:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/shield": {
+   "url": "https://openai.com/business/customer-stories/shield",
+   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+   "source": "OpenAI",
+   "date": "2026-11-13T08:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/amplitude": {
+   "url": "https://openai.com/business/customer-stories/amplitude",
+   "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+   "source": "OpenAI",
+   "date": "2026-11-12T20:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/gondola": {
+   "url": "https://openai.com/business/customer-stories/gondola",
+   "title": "Gondola doubles revenue as its team builds more with Codex",
+   "source": "OpenAI",
+   "date": "2026-11-12T12:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/holidays-extras-codex": {
+   "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+   "title": "Holiday Extras is rethinking what it can build with Codex",
+   "source": "OpenAI",
+   "date": "2026-11-12T09:30:00+00:00"
+  },
+  "https://openai.com/index/children-first-declaration": {
+   "url": "https://openai.com/index/children-first-declaration",
+   "title": "Supporting research on AI and children’s safety",
+   "source": "OpenAI",
+   "date": "2026-11-12T00:00:00+00:00"
+  },
+  "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence": {
+   "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+   "title": "ChatGPT Ads increases its market presence in 44 countries",
+   "source": "OpenAI",
+   "date": "2026-11-12T00:00:00+00:00"
+  },
+  "https://openai.com/index/gilbert-tobin-sam-nickless": {
+   "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
+   "title": "Gilbert + Tobin rethinks the business of law with AI",
+   "source": "OpenAI",
+   "date": "2026-11-12T00:00:00+00:00"
+  },
+  "https://openai.com/index/chatgpt-plus-for-veterans": {
+   "url": "https://openai.com/index/chatgpt-plus-for-veterans",
+   "title": "ChatGPT Plus for veterans and servicemembers",
+   "source": "OpenAI",
+   "date": "2026-11-11T08:00:00+00:00"
+  },
+  "https://openai.com/index/jiostar-vijay-seshadri": {
+   "url": "https://openai.com/index/jiostar-vijay-seshadri",
+   "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
+   "source": "OpenAI",
+   "date": "2026-11-11T00:00:00+00:00"
+  },
+  "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life": {
+   "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+   "title": "Helping caregivers use AI in everyday life",
+   "source": "OpenAI",
+   "date": "2026-11-10T12:00:00+00:00"
+  },
+  "https://openai.com/index/introducing-businesses-chatgpt": {
+   "url": "https://openai.com/index/introducing-businesses-chatgpt",
+   "title": "Introducing Businesses in ChatGPT",
+   "source": "OpenAI",
+   "date": "2026-11-10T10:00:00+00:00"
+  },
+  "https://openai.com/index/closing-ai-guidance-gap-education": {
+   "url": "https://openai.com/index/closing-ai-guidance-gap-education",
+   "title": "Closing the AI guidance gap in education",
+   "source": "OpenAI",
+   "date": "2026-11-10T09:00:00+00:00"
+  },
+  "https://openai.com/index/singapore-airlines-travel-work": {
+   "url": "https://openai.com/index/singapore-airlines-travel-work",
+   "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+   "source": "OpenAI",
+   "date": "2026-11-10T08:00:00+00:00"
+  },
+  "https://openai.com/index/ai-effect-on-freelance-work": {
+   "url": "https://openai.com/index/ai-effect-on-freelance-work",
+   "title": "Work at the Frontier: AI’s effect on freelance work",
+   "source": "OpenAI",
+   "date": "2026-11-10T07:00:00+00:00"
+  },
+  "https://openai.com/index/cogent-security": {
+   "url": "https://openai.com/index/cogent-security",
+   "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+   "source": "OpenAI",
+   "date": "2026-11-10T00:00:00+00:00"
+  },
+  "https://openai.com/index/chatgpt-enterprise-aws-marketplace": {
+   "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+   "title": "ChatGPT Enterprise now available in AWS Marketplace",
+   "source": "OpenAI",
+   "date": "2026-11-09T19:00:00+00:00"
+  },
+  "https://openai.com/index/control-room": {
+   "url": "https://openai.com/index/control-room",
+   "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+   "source": "OpenAI",
+   "date": "2026-11-09T13:00:00+00:00"
+  },
+  "https://openai.com/index/coderabbit-codex-daybreak": {
+   "url": "https://openai.com/index/coderabbit-codex-daybreak",
+   "title": "CodeRabbit scales agentic software development and ships 20x more",
+   "source": "OpenAI",
+   "date": "2026-11-09T08:00:00+00:00"
+  },
+  "https://openai.com/index/kuken": {
+   "url": "https://openai.com/index/kuken",
+   "title": "Kuken Industries searches 70 years of drawings in minutes",
+   "source": "OpenAI",
+   "date": "2026-11-09T08:00:00+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": {
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "source": "Google AI",
+   "date": "2026-12-08T17:00:00+00:00"
+  },
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": {
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "source": "Google AI",
+   "date": "2026-12-08T17:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "source": "Google AI",
+   "date": "2026-12-07T18:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "source": "Google AI",
+   "date": "2026-12-03T18:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "title": "The latest AI news we announced in November 2026",
+   "source": "Google AI",
+   "date": "2026-12-03T17:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/": {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "source": "Google AI",
+   "date": "2026-12-03T14:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "title": "How agents are reshaping software engineering",
+   "source": "Google AI",
+   "date": "2026-11-30T17:00:00+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/search-services-history-controls/": {
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "source": "Google AI",
+   "date": "2026-11-30T15:00:00+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/": {
+   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+   "title": "How Gemini is changing the game for Golden State's organization and fans.",
+   "source": "Google AI",
+   "date": "2026-11-24T16:00:00+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/": {
+   "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+   "title": "A more tailored Google Search that’s uniquely yours",
+   "source": "Google AI",
+   "date": "2026-11-23T17:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/": {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+   "title": "Introducing Tool Retrieval in the Gemini API",
+   "source": "Google AI",
+   "date": "2026-11-19T18:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/": {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+   "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+   "source": "Google AI",
+   "date": "2026-11-19T17:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/": {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+   "title": "The Gemini app is now available on lower-memory Android devices.",
+   "source": "Google AI",
+   "date": "2026-11-18T17:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/": {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+   "title": "Put Gemini to work for you",
+   "source": "Google AI",
+   "date": "2026-11-17T17:00:00+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/": {
+   "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+   "title": "New Ask Maps features to help with holiday travel and prep",
+   "source": "Google AI",
+   "date": "2026-11-16T14:00:00+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/": {
+   "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+   "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+   "source": "Google AI",
+   "date": "2026-11-12T18:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/": {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+   "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+   "source": "Google AI",
+   "date": "2026-11-11T18:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/": {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
+   "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
+   "source": "Google AI",
+   "date": "2026-11-11T16:00:00+00:00"
+  },
+  "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/": {
+   "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
+   "title": "Experience the art and legacy of Dr. Esther Mahlangu",
+   "source": "Google AI",
+   "date": "2026-11-11T09:00:00+00:00"
+  },
+  "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/": {
+   "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+   "title": "Gemini Intelligence: New features, on more devices",
+   "source": "Google AI",
+   "date": "2026-11-10T19:00:00+00:00"
+  },
+  "https://huggingface.co/blog/allenai/specter3": {
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "source": "Hugging Face",
+   "date": "2026-12-08T20:06:21+00:00"
+  },
+  "https://huggingface.co/blog/ssh-post-quantum": {
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "title": "Post-quantum SSH on the Hub",
+   "source": "Hugging Face",
+   "date": "2026-12-08T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/harness-adapters-for-all": {
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "title": "Harness Adapters for All, Now!",
+   "source": "Hugging Face",
+   "date": "2026-12-07T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "source": "Hugging Face",
+   "date": "2026-12-04T15:30:06+00:00"
+  },
+  "https://huggingface.co/blog/qwen4": {
+   "url": "https://huggingface.co/blog/qwen4",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "source": "Hugging Face",
+   "date": "2026-12-04T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/qvac/visionpsy2-blog": {
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "source": "Hugging Face",
+   "date": "2026-12-03T05:01:31+00:00"
+  },
+  "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "source": "Hugging Face",
+   "date": "2026-12-02T15:06:47+00:00"
+  },
+  "https://huggingface.co/blog/voice-code-bench": {
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "source": "Hugging Face",
+   "date": "2026-12-02T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "source": "Hugging Face",
+   "date": "2026-12-01T15:50:26+00:00"
+  },
+  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "source": "Hugging Face",
+   "date": "2026-11-30T22:15:02+00:00"
+  },
+  "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "source": "Hugging Face",
+   "date": "2026-11-30T15:10:01+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/autofa": {
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "source": "Hugging Face",
+   "date": "2026-11-30T13:56:10+00:00"
+  },
+  "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "title": "Edge AI in wonderland",
+   "source": "Hugging Face",
+   "date": "2026-11-30T11:16:32+00:00"
+  },
+  "https://huggingface.co/blog/agent-evals-on-the-hub": {
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "title": "Evaluating agents entirely on the Hub",
+   "source": "Hugging Face",
+   "date": "2026-11-28T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/video-trainium3": {
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "source": "Hugging Face",
+   "date": "2026-11-27T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "source": "Hugging Face",
+   "date": "2026-11-26T11:37:17+00:00"
+  },
+  "https://huggingface.co/blog/training-swarms": {
+   "url": "https://huggingface.co/blog/training-swarms",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "source": "Hugging Face",
+   "date": "2026-11-26T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "source": "Hugging Face",
+   "date": "2026-11-25T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/agentic-evals": {
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "title": "How to build and maintain an agentic evaluation",
+   "source": "Hugging Face",
+   "date": "2026-11-23T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/inkling2mini": {
+   "url": "https://huggingface.co/blog/inkling2mini",
+   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "source": "Hugging Face",
+   "date": "2026-11-20T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/harness-adapters-at-scale": {
+   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+   "source": "Hugging Face",
+   "date": "2026-11-20T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": {
+   "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+   "source": "Hugging Face",
+   "date": "2026-11-18T19:54:56+00:00"
+  },
+  "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time": {
+   "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+   "title": "Why your fine-tuning job takes longer than the FLOPs say",
+   "source": "Hugging Face",
+   "date": "2026-11-18T18:53:43+00:00"
+  },
+  "https://huggingface.co/blog/moe-expert-streaming": {
+   "url": "https://huggingface.co/blog/moe-expert-streaming",
+   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+   "source": "Hugging Face",
+   "date": "2026-11-18T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/rumble-2-flash": {
+   "url": "https://huggingface.co/blog/rumble-2-flash",
+   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+   "source": "Hugging Face",
+   "date": "2026-11-18T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/openrouter": {
+   "url": "https://huggingface.co/blog/openrouter",
+   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+   "source": "Hugging Face",
+   "date": "2026-11-16T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
+   "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+   "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+   "source": "Hugging Face",
+   "date": "2026-11-12T19:07:35+00:00"
+  },
+  "https://huggingface.co/blog/3d-lora-finetuning": {
+   "url": "https://huggingface.co/blog/3d-lora-finetuning",
+   "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "source": "Hugging Face",
+   "date": "2026-11-12T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/qvac/botpsy": {
+   "url": "https://huggingface.co/blog/qvac/botpsy",
+   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "source": "Hugging Face",
+   "date": "2026-11-11T05:01:16+00:00"
+  },
+  "https://huggingface.co/blog/token-pooling": {
+   "url": "https://huggingface.co/blog/token-pooling",
+   "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "source": "Hugging Face",
+   "date": "2026-11-11T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/hub-gcp-marketplace": {
+   "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+   "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "source": "Hugging Face",
+   "date": "2026-11-10T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/decision": {
+   "url": "https://huggingface.co/blog/decision",
+   "title": "Decision Models in Hugging Face",
+   "source": "Hugging Face",
+   "date": "2026-11-10T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/amazon/higher-order-pruning-experts": {
+   "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+   "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+   "source": "Hugging Face",
+   "date": "2026-11-09T12:34:29+00:00"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "source": "The Verge",
+   "date": "2026-12-08T16:31:00-05:00"
+  },
+  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": {
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "source": "The Verge",
+   "date": "2026-12-08T14:40:46-05:00"
+  },
+  "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": {
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "source": "The Verge",
+   "date": "2026-12-08T13:21:20-05:00"
+  },
+  "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": {
+   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "title": "Canva’s new AI agent can design across its entire platform",
+   "source": "The Verge",
+   "date": "2026-12-08T13:00:00-05:00"
+  },
+  "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": {
+   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "source": "The Verge",
+   "date": "2026-12-08T12:00:00-05:00"
+  },
+  "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones": {
+   "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "source": "The Verge",
+   "date": "2026-12-08T11:00:00-05:00"
+  },
+  "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables": {
+   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "title": "The Verge’s 2026 in review",
+   "source": "The Verge",
+   "date": "2026-12-08T08:35:49-05:00"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
+   "source": "The Verge",
+   "date": "2026-12-08T06:35:34-05:00"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "source": "The Verge",
+   "date": "2026-12-07T13:26:12-05:00"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "title": "Welcome to the age of AI paranoia",
+   "source": "The Verge",
+   "date": "2026-12-07T07:30:00-05:00"
+  },
+  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/": {
+   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "source": "TechCrunch",
+   "date": "2026-12-08T23:54:44+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": {
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "source": "TechCrunch",
+   "date": "2026-12-08T23:06:51+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/": {
+   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "source": "TechCrunch",
+   "date": "2026-12-08T20:32:13+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/": {
+   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "source": "TechCrunch",
+   "date": "2026-12-08T20:08:46+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": {
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "source": "TechCrunch",
+   "date": "2026-12-08T19:45:07+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/": {
+   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "source": "TechCrunch",
+   "date": "2026-12-08T18:04:02+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": {
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "source": "TechCrunch",
+   "date": "2026-12-08T18:00:00+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": {
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "source": "TechCrunch",
+   "date": "2026-12-08T17:00:38+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/": {
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "source": "TechCrunch",
+   "date": "2026-12-08T17:00:00+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/": {
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "source": "TechCrunch",
+   "date": "2026-12-08T16:00:00+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/": {
+   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+   "source": "TechCrunch",
+   "date": "2026-12-08T16:00:00+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/": {
+   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "source": "TechCrunch",
+   "date": "2026-12-08T15:47:40+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/": {
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "title": "Roblox brings its AI game-creation tool Build to the US",
+   "source": "TechCrunch",
+   "date": "2026-12-08T15:41:08+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/": {
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "source": "TechCrunch",
+   "date": "2026-12-08T15:01:22+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/": {
+   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+   "source": "TechCrunch",
+   "date": "2026-12-08T14:00:00+00:00"
+  },
+  "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/": {
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "source": "TechCrunch",
+   "date": "2026-12-08T11:00:00+00:00"
+  },
+  "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": {
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "source": "TechCrunch",
+   "date": "2026-12-07T23:21:34+00:00"
+  },
+  "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": {
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "source": "TechCrunch",
+   "date": "2026-12-07T21:23:35+00:00"
+  },
+  "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/": {
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "source": "TechCrunch",
+   "date": "2026-12-07T20:00:00+00:00"
+  },
+  "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": {
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "source": "TechCrunch",
+   "date": "2026-12-07T15:47:33+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": {
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "source": "MIT Tech Review",
+   "date": "2026-12-08T17:00:00+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/": {
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "source": "MIT Tech Review",
+   "date": "2026-12-07T18:28:21+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": {
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "source": "MIT Tech Review",
+   "date": "2026-12-07T11:21:08+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/": {
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "title": "Rethinking governance for AI at scale",
+   "source": "MIT Tech Review",
+   "date": "2026-12-03T14:00:00+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/": {
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "title": "Building for two complementary modes of AI work",
+   "source": "MIT Tech Review",
+   "date": "2026-12-03T14:00:00+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/": {
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "title": "Building the next cognitive network",
+   "source": "MIT Tech Review",
+   "date": "2026-12-01T15:00:00+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/": {
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "title": "Securing the enterprise with AI detection and response",
+   "source": "MIT Tech Review",
+   "date": "2026-12-01T13:00:00+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/": {
+   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "title": "Raising the stakes for enterprise networks with AI modernization",
+   "source": "MIT Tech Review",
+   "date": "2026-12-01T12:00:00+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": {
+   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "source": "MIT Tech Review",
+   "date": "2026-12-01T10:25:16+00:00"
+  },
+  "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/": {
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "source": "MIT Tech Review",
+   "date": "2026-11-30T18:19:07+00:00"
+  }
+ }
+}
