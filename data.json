@@ -4,7 +4,7 @@
    "name": "larpcity/larp",
    "url": "https://github.com/larpcity/larp",
    "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-   "stars": 12618,
+   "stars": 12622,
    "lang": "HLSL",
    "created": "2026-12-05T11:09:19Z",
    "first_seen": "2026-12-09"
@@ -31,7 +31,7 @@
    "name": "xikhar/pixelcore",
    "url": "https://github.com/xikhar/pixelcore",
    "desc": "An Agent Skill for making pixel art games and animations",
-   "stars": 2061,
+   "stars": 2062,
    "lang": "JavaScript",
    "created": "2026-12-04T00:52:37Z",
    "first_seen": "2026-12-09"
@@ -40,7 +40,7 @@
    "name": "RitOnchain/awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "desc": "Curated list of awesome Claude trading resources.",
-   "stars": 1610,
+   "stars": 1617,
    "lang": "Python",
    "created": "2026-12-08T10:52:45Z",
    "first_seen": "2026-12-09"
@@ -49,7 +49,7 @@
    "name": "sai2fast/zword",
    "url": "https://github.com/sai2fast/zword",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "stars": 1499,
+   "stars": 1501,
    "lang": "Rust",
    "created": "2026-12-07T06:58:03Z",
    "first_seen": "2026-12-09"
@@ -67,7 +67,7 @@
    "name": "atomsprout/vphone-windows",
    "url": "https://github.com/atomsprout/vphone-windows",
    "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-   "stars": 1363,
+   "stars": 1364,
    "lang": "PowerShell",
    "created": "2026-12-06T02:37:02Z",
    "first_seen": "2026-12-09"
@@ -112,7 +112,7 @@
    "name": "EL4CTEO/rust-blender-mcp",
    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
    "desc": "Blender MCP, in Rust. 20x faster tool calls.",
-   "stars": 1050,
+   "stars": 1051,
    "lang": "Rust",
    "created": "2026-12-03T19:33:16Z",
    "first_seen": "2026-12-09"
@@ -139,7 +139,7 @@
    "name": "QwinkleTee/fastsh",
    "url": "https://github.com/QwinkleTee/fastsh",
    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "stars": 951,
+   "stars": 952,
    "lang": "Rust",
    "created": "2026-12-06T10:15:16Z",
    "first_seen": "2026-12-09"
@@ -265,7 +265,7 @@
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
    "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-   "stars": 559,
+   "stars": 560,
    "lang": "Python",
    "created": "2026-12-04T16:03:58Z",
    "first_seen": "2026-12-09"
