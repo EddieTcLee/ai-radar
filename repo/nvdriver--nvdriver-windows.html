@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows D｜AI Radar</title>
+<meta name="description" content="nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop &amp; （本週 GitHub 熱門新專案第 15 名，968 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/nvdriver--nvdriver-windows.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="nvdriver/nvdriver-windows｜AI Radar">
+<meta property="og:description" content="nvdriver/nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop &amp; （本週 GitHub 熱門新專案第 15 名，968 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/nvdriver--nvdriver-windows.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/nvdriver/nvdriver-windows">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "nvdriver/nvdriver-windows", "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver", "url": "https://eddietclee.github.io/ai-radar/repo/nvdriver--nvdriver-windows.html", "codeRepository": "https://github.com/nvdriver/nvdriver-windows", "programmingLanguage": "Rust", "license": "NOASSERTION", "dateCreated": "2026-12-03", "keywords": "driver, gpu, no-std, nvdriver, open-source, rust, wddm, windows"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "nvdriver/nvdriver-windows", "item": "https://eddietclee.github.io/ai-radar/repo/nvdriver--nvdriver-windows.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 15 名</p>
+  <h1>nvdriver/nvdriver-windows</h1>
+  <p class="lede">The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop &amp; Gaming built on nvdriver</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>968</dd></div>
+    <div><dt>Fork</dt><dd>50</dd></div>
+    <div><dt>主要語言</dt><dd>Rust</dd></div>
+    <div><dt>授權</dt><dd>NOASSERTION</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-03">2026-12-03</time></dd></div>
+  </dl>
+  <div class="topics"><span>driver</span><span>gpu</span><span>no-std</span><span>nvdriver</span><span>open-source</span><span>rust</span><span>wddm</span><span>windows</span></div>
+  <div class="actions"><a class="btn primary" href="https://github.com/nvdriver/nvdriver-windows" target="_blank" rel="noopener">到 GitHub 看原始碼</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">nvdriver-windows — The Official Unofficial NVIDIA Windows Driver</h1><a id="user-content-nvdriver-windows--the-official-unofficial-nvidia-windows-driver" class="anchor" aria-label="Permalink: nvdriver-windows — The Official Unofficial NVIDIA Windows Driver" href="#nvdriver-windows--the-official-unofficial-nvidia-windows-driver"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/assets/hero.jpg"><img width="1376" height="768" alt="nvdriver-windows — The Official Unofficial NVIDIA Windows Driver" src="https://raw.githubusercontent.com/nvdriver/nvdriver-windows/HEAD/assets/hero.jpg" style="max-width: 100%; height: auto; max-height: 768px;"></a></p>
+<blockquote>
+<p dir="auto"><strong>Platform:</strong> This is the <strong>Windows</strong> driver repository. For Linux, see <strong><a href="https://github.com/nvdriver/nvdriver"><code>nvdriver/nvdriver</code></a></strong>.</p>
+</blockquote>
+<p dir="auto"><strong>A 100% Rust, clean-room, open-source, high-performance Windows GPU driver for CUDA, Desktop, and Gaming — built on the architecture and hardware research of <a href="https://github.com/nvdriver/nvdriver"><code>nvdriver/nvdriver</code></a>.</strong></p>
+<blockquote>
+<p dir="auto"><strong>Project Status: Early Architecture &amp; Planning</strong>
+<code>nvdriver-windows</code> is in its initial design and foundation phase. It is <strong>not</strong> yet installable or ready for daily-driver desktop, gaming, or CUDA use.</p>
+</blockquote>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Vision &amp; Goals</h2><a id="user-content-vision--goals" class="anchor" aria-label="Permalink: Vision &amp; Goals" href="#vision--goals"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/nvdriver/nvdriver"><code>nvdriver/nvdriver</code></a> proved that a clean-room <code>#![no_std]</code> Rust kernel driver can achieve full hardware parity — and unlock artificial software limits — on real NVIDIA silicon on Linux.</p>
+<p dir="auto"><strong><code>nvdriver-windows</code></strong> builds on that foundation with one ambitious goal: <strong>deliver a complete, fast, 100% Rust, open-source NVIDIA driver for Windows covering CUDA, Desktop, and Gaming.</strong></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Core Objectives</h3><a id="user-content-core-objectives" class="anchor" aria-label="Permalink: Core Objectives" href="#core-objectives"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ol dir="auto">
+<li><strong>Full CUDA, Desktop &amp; Gaming Driver</strong>
+<ul dir="auto">
+<li><strong>Desktop:</strong> Native Windows Display Driver Model (WDDM) kernel miniport interfacing with <code>dxgkrnl.sys</code>, targeting smooth Desktop Window Manager (DWM) composition, multi-monitor output, HDR, high refresh rates, and VRR / G-Sync.</li>
+<li><strong>Gaming:</strong> Low-latency command submission and hardware-accelerated Direct3D 11/12, Vulkan, and OpenGL through clean-room / open user-mode driver layers.</li>
+<li><strong>CUDA &amp; AI Compute:</strong> Full GPU compute, PyTorch, <code>llama.cpp</code>, NVENC/NVDEC media acceleration, and hardware telemetry without artificial restrictions.</li>
+</ul>
+</li>
+<li><strong>100% All-Rust (<code>#![no_std]</code>) End-to-End</strong>
+<ul dir="auto">
+<li>Built <strong>entirely in Rust</strong> — no C/C++ driver code. Both the shared GPU hardware core and the Windows WDDM kernel-mode miniport driver (<code>nvdriver_wddm.sys</code>) are written in <code>#![no_std]</code> Rust using Microsoft's <a href="https://github.com/microsoft/windows-drivers-rs"><code>windows-drivers-rs</code></a> WDK bindings.</li>
+</ul>
+</li>
+<li><strong>Strict Kernel Hygiene &amp; Memory Safety</strong>
+<ul dir="auto">
+<li>Follows <code>nvdriver</code>'s strict kernel-mode engineering standards: <code>#![no_std]</code>, zero unwind/panic-abort enforcement, strict per-function stack-frame limits, no unintended floating-point/SIMD in kernel paths, explicit DMA/MMIO lifetimes, and reproducible offline verification before touching physical hardware.</li>
+</ul>
+</li>
+<li><strong>Shared <code>#![no_std]</code> Rust Hardware Core</strong>
+<ul dir="auto">
+<li>Reuse and collaborate on the OS-independent Rust GPU core from <code>nvdriver</code> (MMIO, MMU/page tables, FIFO/runlists, GSP-RM transport, power/thermal telemetry, and pre-GSP bring-up) behind a clean OS abstraction boundary.</li>
+</ul>
+</li>
+<li><strong>No Artificial Software Locks</strong>
+<ul dir="auto">
+<li>Follow <code>nvdriver</code>'s principle of giving users full control of hardware they own: Resizable BAR enabled by default, unlocked NVENC sessions, unrestricted hardware telemetry, PCIe P2P where supported by silicon, and broad multi-generation coverage across Maxwell through Blackwell.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">GPU Support Matrix</h2><a id="user-content-gpu-support-matrix" class="anchor" aria-label="Permalink: GPU Support Matrix" href="#gpu-support-matrix"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Every discrete NVIDIA GPU series this driver targets, ordered newest (Rubin) to oldest (Maxwell 1), split by silicon family and whether the card has physical display outputs.</p>
+<ul dir="auto">
+<li><strong>Core:</strong> WDDM kernel miniport bring-up, Pre-GSP/GSP-RM boot, <code>nvidia-smi</code>/NVML, telemetry, clocks and power</li>
+<li><strong>CUDA:</strong> compute, PyTorch, <code>llama.cpp</code>, NVENC/NVDEC</li>
+<li><strong>Graphics:</strong> Direct3D 11/12, Vulkan, and OpenGL 3D rendering</li>
+<li><strong>Display:</strong> Windows desktop video output (WDDM VidPn, DWM, DP/HDMI/eDP, HDR, VRR/G-Sync)</li>
+<li><strong>vs. Proprietary:</strong> measured speedup over the proprietary NVIDIA Windows driver</li>
+</ul>
+<p dir="auto"><strong>Legend:</strong> <em>(blank)</em> = supported target, not started · <a target="_blank" rel="noopener noreferrer" href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/assets/dial-25.svg"><img src="https://raw.githubusercontent.com/nvdriver/nvdriver-windows/HEAD/assets/dial-25.svg" width="16" height="16" alt="25%" align="absmiddle" style="max-width: 100%; height: auto; max-height: 16px;"></a> <strong>25%</strong> = offline HAL/firmware wired · <a target="_blank" rel="noopener noreferrer" href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/assets/dial-50.svg"><img src="https://raw.githubusercontent.com/nvdriver/nvdriver-windows/HEAD/assets/dial-50.svg" width="16" height="16" alt="50%" align="absmiddle" style="max-width: 100%; height: auto; max-height: 16px;"></a> <strong>50%</strong> = active silicon bring-up · <a target="_blank" rel="noopener noreferrer" href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/assets/dial-75.svg"><img src="https://raw.githubusercontent.com/nvdriver/nvdriver-windows/HEAD/assets/dial-75.svg" width="16" height="16" alt="75%" align="absmiddle" style="max-width: 100%; height: auto; max-height: 16px;"></a> <strong>75%</strong> = working on silicon (some dies or partial features) · <a target="_blank" rel="noopener noreferrer" href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/assets/dial-100.svg"><img src="https://raw.githubusercontent.com/nvdriver/nvdriver-windows/HEAD/assets/dial-100.svg" width="16" height="16" alt="100%" align="absmiddle" style="max-width: 100%; height: auto; max-height: 16px;"></a> <strong>100%</strong> = verified on silicon · <code>n/a</code> = no physical video outputs.</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>GPU Series</th>
+<th>Arch / Silicon</th>
+<th align="center">Core</th>
+<th align="center">CUDA</th>
+<th align="center">Graphics</th>
+<th align="center">Display</th>
+<th align="center">vs. Proprietary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rubin Datacenter</strong> (<code>GR100</code>)</td>
+<td>Rubin (<code>GR100</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Blackwell Datacenter</strong> (<code>GB300</code>, <code>GB200</code>, <code>B300</code>, <code>B200</code>, <code>B100</code>)</td>
+<td>Blackwell 1 (<code>GB100</code>/<code>GB102</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>RTX PRO Blackwell Server</strong> (<code>RTX PRO 6000 Blackwell Server</code>)</td>
+<td>Blackwell 2 (<code>GB202</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>RTX PRO Blackwell Workstation</strong> (<code>6000</code>–<code>500</code>, Desktop &amp; Laptop)</td>
+<td>Blackwell 2 (<code>GB202</code>–<code>GB207</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>GeForce RTX 50 Series</strong> (<code>5090</code>–<code>5050</code>, Desktop &amp; Laptop; <code>GB10</code>)</td>
+<td>Blackwell 2 (<code>GB202</code>–<code>GB207</code>/<code>GB10B</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Hopper Datacenter</strong> (<code>GH200</code>, <code>H200</code>, <code>H100</code>, <code>H800</code>, <code>H20</code>)</td>
+<td>Hopper (<code>GH100</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Ada Datacenter Headless</strong> (<code>L20</code>, <code>L4</code>, <code>L2</code>)</td>
+<td>Ada (<code>AD104</code>/<code>AD107</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Ada Workstation &amp; Display Datacenter</strong> (<code>L40S</code>, <code>L40</code>, <code>RTX 6000</code>–<code>500 Ada</code>)</td>
+<td>Ada (<code>AD102</code>–<code>AD107</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>GeForce RTX 40 Series</strong> (<code>4090</code>–<code>4050</code>, Desktop &amp; Laptop)</td>
+<td>Ada (<code>AD102</code>–<code>AD107</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Ampere Datacenter HBM</strong> (<code>A100</code>, <code>A800</code>, <code>A30</code>)</td>
+<td>Ampere (<code>GA100</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Ampere Datacenter PCIe Headless</strong> (<code>A16</code>, <code>A10</code>, <code>A10G</code>, <code>A2</code>)</td>
+<td>Ampere (<code>GA102</code>/<code>GA107</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Ampere Workstation &amp; Display Datacenter</strong> (<code>A40</code>, <code>RTX A6000</code>–<code>A400</code>)</td>
+<td>Ampere (<code>GA102</code>–<code>GA107</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>GeForce RTX 30 Series</strong> (<code>3090 Ti</code>–<code>3050</code>, <code>RTX 2050</code>/<code>MX570</code>)</td>
+<td>Ampere (<code>GA102</code>–<code>GA107</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Ampere Mining</strong> (<code>CMP 170HX</code>, <code>90HX</code>, <code>70HX</code>)</td>
+<td>Ampere (<code>GA100</code>/<code>GA102</code>/<code>GA104</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Tesla T4</strong></td>
+<td>Turing (<code>TU104</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Quadro RTX / TITAN RTX / T-Series</strong> (<code>RTX 8000</code>–<code>3000</code>, <code>T1200</code>–<code>T400</code>)</td>
+<td>Turing (<code>TU102</code>–<code>TU117</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>GeForce RTX 20 Series</strong> (<code>2080 Ti</code>–<code>2060</code>, Desktop &amp; Laptop)</td>
+<td>Turing (<code>TU102</code>–<code>TU106</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>GeForce GTX 16 Series</strong> (<code>1660 Ti</code>–<code>1630</code>, Desktop &amp; Laptop; <code>MX550</code>/<code>MX450</code>)</td>
+<td>Turing (<code>TU116</code>–<code>TU117</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Turing Mining</strong> (<code>CMP 50HX</code>, <code>40HX</code>, <code>30HX</code>)</td>
+<td>Turing (<code>TU102</code>/<code>TU106</code>/<code>TU116</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Tesla V100</strong> (<code>SXM2</code>, <code>SXM3</code>, <code>PCIe 16GB/32GB</code>, <code>V100S</code>)</td>
+<td>Volta (<code>GV100</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Quadro GV100 / TITAN V</strong></td>
+<td>Volta (<code>GV100</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>CMP 100-210</strong></td>
+<td>Volta (<code>GV100</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Tesla P100</strong> (<code>SXM2</code>, <code>PCIe 12GB/16GB</code>)</td>
+<td>Pascal (<code>GP100</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Tesla P40 / P6 / P4</strong></td>
+<td>Pascal (<code>GP102</code>/<code>GP104</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Quadro Pascal &amp; TITAN</strong> (<code>Quadro GP100</code>, <code>P6000</code>–<code>P400</code>, <code>TITAN Xp</code>, <code>TITAN X</code>)</td>
+<td>Pascal (<code>GP100</code>–<code>GP107</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>GeForce GTX 10 / GT 10 Series</strong> (<code>1080 Ti</code>–<code>1010</code>, Desktop &amp; Laptop; <code>MX350</code>–<code>MX150</code>)</td>
+<td>Pascal (<code>GP102</code>–<code>GP108</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Pascal Mining</strong> (<code>P102-100</code>, <code>P104-100</code>, <code>P106-100</code>, <code>P106-090</code>)</td>
+<td>Pascal (<code>GP102</code>–<code>GP106</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Tesla Maxwell</strong> (<code>M60</code>, <code>M40</code>, <code>M10</code>, <code>M6</code>, <code>M4</code>)</td>
+<td>Maxwell 2/1 (<code>GM20x</code>/<code>GM107</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"><code>n/a</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>Quadro Maxwell &amp; TITAN</strong> (<code>M6000</code>–<code>M520</code>, <code>K2200</code>–<code>K620</code>, <code>NVS 810</code>, <code>GTX TITAN X</code>)</td>
+<td>Maxwell 2/1 (<code>GM20x</code>/<code>GM107</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>GeForce GTX 900 Series</strong> (<code>980 Ti</code>–<code>950</code>, Desktop &amp; Laptop)</td>
+<td>Maxwell 2 (<code>GM200</code>–<code>GM206</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><strong>GeForce GTX 750 Ti / 750 / 745 &amp; <code>800M</code>/<code>900M</code></strong> (<code>MX130</code>/<code>MX110</code>)</td>
+<td>Maxwell 1 (<code>GM107</code>–<code>GM108</code>)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Notes:</p>
+<ul dir="auto">
+<li><strong>vs. Proprietary</strong> will show real-silicon deltas vs. stock NVIDIA Windows drivers as head-to-head benchmarks are run.</li>
+<li><strong>Older GPUs:</strong> Pre-Maxwell GPUs (Kepler, Fermi, Tesla) are outside the driver scope.</li>
+<li>Progress will be updated here as Windows WDDM bring-up, CUDA, graphics, and display milestones are verified on physical hardware.</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">High-Level Architecture</h2><a id="user-content-high-level-architecture" class="anchor" aria-label="Permalink: High-Level Architecture" href="#high-level-architecture"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<section class="js-render-needs-enrichment render-needs-enrichment position-relative" data-identity="9b4e76c5-a6b8-4992-a998-feeb65c86820" data-host="https://viewscreen.githubusercontent.com" data-src="https://viewscreen.githubusercontent.com/markdown/mermaid?docs_host=https%3A%2F%2Fdocs.github.com" data-type="mermaid" aria-label="mermaid rendered output container">
+  <div class="js-render-enrichment-target" data-json="{&quot;data&quot;:&quot;flowchart TD\n    UM[\&quot;Windows User-Mode Clients&lt;br/&gt;(Desktop / DWM · Direct3D 11/12 · Vulkan · OpenGL · CUDA / AI)\&quot;]\n    UMD[\&quot;Open User-Mode Driver Layer (UMD)&lt;br/&gt;(WDDM Graphics UMD · Vulkan ICD · CUDA / Compute Runtime)\&quot;]\n    DXG[\&quot;Windows Graphics Kernel&lt;br/&gt;(dxgkrnl.sys — WDDM)\&quot;]\n    KMD[\&quot;nvdriver-windows KMD (.sys) — Pure #![no_std] Rust&lt;br/&gt;(WDDM Miniport via windows-drivers-rs: PCIe/DMA/IRQ, VidPn Display, VidMm/VidSch)\&quot;]\n    CORE[\&quot;Shared #![no_std] Rust GPU Core&lt;br/&gt;(from nvdriver/nvdriver: HALs, MMU, FIFO, GSP-RM, NVENC/NVDEC, Telemetry)\&quot;]\n    HW[\&quot;NVIDIA Discrete PCIe GPUs&lt;br/&gt;(Maxwell · Pascal · Volta · Turing · Ampere · Ada · Blackwell)\&quot;]\n\n    UM --&gt; UMD --&gt; DXG --&gt; KMD --&gt; CORE --&gt; HW\n&quot;}" data-plain="flowchart TD
+    UM[&quot;Windows User-Mode Clients&lt;br/&gt;(Desktop / DWM · Direct3D 11/12 · Vulkan · OpenGL · CUDA / AI)&quot;]
+    UMD[&quot;Open User-Mode Driver Layer (UMD)&lt;br/&gt;(WDDM Graphics UMD · Vulkan ICD · CUDA / Compute Runtime)&quot;]
+    DXG[&quot;Windows Graphics Kernel&lt;br/&gt;(dxgkrnl.sys — WDDM)&quot;]
+    KMD[&quot;nvdriver-windows KMD (.sys) — Pure #![no_std] Rust&lt;br/&gt;(WDDM Miniport via windows-drivers-rs: PCIe/DMA/IRQ, VidPn Display, VidMm/VidSch)&quot;]
+    CORE[&quot;Shared #![no_std] Rust GPU Core&lt;br/&gt;(from nvdriver/nvdriver: HALs, MMU, FIFO, GSP-RM, NVENC/NVDEC, Telemetry)&quot;]
+    HW[&quot;NVIDIA Discrete PCIe GPUs&lt;br/&gt;(Maxwell · Pascal · Volta · Turing · Ampere · Ada · Blackwell)&quot;]
+
+    UM --&gt; UMD --&gt; DXG --&gt; KMD --&gt; CORE --&gt; HW
+" dir="auto">
+    <div class="render-plaintext-hidden" dir="auto">
+      <pre lang="mermaid" aria-label="Raw mermaid code">flowchart TD
+    UM["Windows User-Mode Clients&lt;br/&gt;(Desktop / DWM · Direct3D 11/12 · Vulkan · OpenGL · CUDA / AI)"]
+    UMD["Open User-Mode Driver Layer (UMD)&lt;br/&gt;(WDDM Graphics UMD · Vulkan ICD · CUDA / Compute Runtime)"]
+    DXG["Windows Graphics Kernel&lt;br/&gt;(dxgkrnl.sys — WDDM)"]
+    KMD["nvdriver-windows KMD (.sys) — Pure #![no_std] Rust&lt;br/&gt;(WDDM Miniport via windows-drivers-rs: PCIe/DMA/IRQ, VidPn Display, VidMm/VidSch)"]
+    CORE["Shared #![no_std] Rust GPU Core&lt;br/&gt;(from nvdriver/nvdriver: HALs, MMU, FIFO, GSP-RM, NVENC/NVDEC, Telemetry)"]
+    HW["NVIDIA Discrete PCIe GPUs&lt;br/&gt;(Maxwell · Pascal · Volta · Turing · Ampere · Ada · Blackwell)"]
+
+    UM --&gt; UMD --&gt; DXG --&gt; KMD --&gt; CORE --&gt; HW
+</pre>
+    </div>
+  </div>
+  <span class="js-render-enrichment-loader d-flex flex-justify-center flex-items-center width-full" style="min-height:100px" role="presentation">
+    <span data-view-component="true">
+  <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" data-view-component="true" class="octospinner mx-auto tmp-mx-auto anim-rotate">
+    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2" vector-effect="non-scaling-stroke" fill="none"></circle>
+    <path d="M15 8a7.002 7.002 0 00-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+</svg>    <span class="sr-only">Loading</span>
+</span>
+  </span>
+</section>
+
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Roadmap</h2><a id="user-content-roadmap" class="anchor" aria-label="Permalink: Roadmap" href="#roadmap"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>Phase 1 — Foundation &amp; All-Rust WDK Build Infrastructure</strong>
+<ul dir="auto">
+<li>Extract / align the OS-agnostic <code>#![no_std]</code> Rust core interface with <a href="https://github.com/nvdriver/nvdriver"><code>nvdriver/nvdriver</code></a>.</li>
+<li>Set up a 100% Rust Windows Driver Kit (WDK) build pipeline (<code>windows-drivers-rs</code> / <code>cargo-wdk</code>), kernel ABI/stack hygiene checks, and a test-signed VM / VFIO passthrough harness.</li>
+</ul>
+</li>
+<li><strong>Phase 2 — Device Bring-Up, Telemetry &amp; CUDA Compute</strong>
+<ul dir="auto">
+<li>Pure-Rust WDDM miniport skeleton (<code>DriverEntry</code>, <code>DxgkInitialize</code>, PCIe BAR/MMIO mapping, DMA, MSI-X interrupts).</li>
+<li>GSP-RM &amp; pre-GSP hardware bring-up on Windows, GPU virtual memory &amp; command submission, CUDA/AI compute execution, live thermal/clock/power telemetry, and clean unload/reset recovery.</li>
+</ul>
+</li>
+<li><strong>Phase 3 — Desktop Display Output</strong>
+<ul dir="auto">
+<li>VBIOS DCB connector enumeration, EDID parsing, VidPn topology negotiation, multi-monitor modesetting, VRR, and smooth Windows Desktop Window Manager (DWM) composition.</li>
+</ul>
+</li>
+<li><strong>Phase 4 — Full Gaming &amp; Hardware-Accelerated Graphics</strong>
+<ul dir="auto">
+<li>Full WDDM <code>VidMm</code> / <code>VidSch</code> paging &amp; scheduling integration, hardware-accelerated Vulkan, Direct3D 11/12, and OpenGL user-mode layers, NVENC/NVDEC media acceleration, and real-world gaming &amp; CUDA benchmarks.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Documentation</h2><a id="user-content-documentation" class="anchor" aria-label="Permalink: Documentation" href="#documentation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/docs/INSTALL.md">docs/INSTALL.md</a>: Planned Windows WDK / <code>cargo-wdk</code> build prerequisites, test-VM setup, and safe rollback to stock <code>nvlddmkm.sys</code>.</li>
+<li><a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/docs/PARITY_AND_UNLOCKS.md">docs/PARITY_AND_UNLOCKS.md</a>: Full 43-chip + Rubin architecture table, Windows verification status, and target unlocked hardware capabilities.</li>
+<li><a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/docs/GPU_BRINGUP_GUIDE.md">docs/GPU_BRINGUP_GUIDE.md</a>: Safe Windows GPU bring-up via disposable VFIO Windows VMs, KDNET WinDbg debugging, and crash dump capture.</li>
+<li><a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/docs/WDK_COMPAT.md">docs/WDK_COMPAT.md</a>: Windows 10/11 WDDM &amp; WDK (<code>windows-drivers-rs</code>) compatibility rules and IRQL constraints.</li>
+<li><a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/docs/OFFLINE_TESTING.md">docs/OFFLINE_TESTING.md</a> &amp; <a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/docs/REPLAY_TESTING.md">docs/REPLAY_TESTING.md</a>: Offline unit/oracle testing and stock Windows driver replay methodology.</li>
+<li><a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/AGENTS.md">AGENTS.md</a> &amp; <a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/CLAUDE.md">CLAUDE.md</a>: Agent REA-first workflow, pure-Rust Windows kernel hygiene, safety rules, and PR review gate.</li>
+<li><a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/CONTRIBUTING.md">CONTRIBUTING.md</a>, <a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/SECURITY.md">SECURITY.md</a> &amp; <a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/HANDOFF.md">HANDOFF.md</a>: Contribution guidelines, private vulnerability reporting, and engineering log.</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Clean-Room Policy &amp; Disclaimer</h2><a id="user-content-clean-room-policy--disclaimer" class="anchor" aria-label="Permalink: Clean-Room Policy &amp; Disclaimer" href="#clean-room-policy--disclaimer"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>Strict clean-room development:</strong> This repository contains <strong>zero</strong> proprietary NVIDIA binaries, firmware blobs, SDK headers, or copied/decompiled code. Any firmware required by the hardware (such as signed GSP firmware) is loaded from the user's own system at runtime and is never redistributed here.</li>
+<li><strong>Independent project:</strong> <code>nvdriver-windows</code> is an independent, unofficial open-source project and is <strong>not</strong> affiliated with, endorsed by, or sponsored by NVIDIA Corporation or Microsoft Corporation. All trademarks belong to their respective owners.</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contributing &amp; Credits</h2><a id="user-content-contributing--credits" class="anchor" aria-label="Permalink: Contributing &amp; Credits" href="#contributing--credits"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Interested in pure-Rust Windows WDDM kernel drivers, <code>#![no_std]</code> systems programming, GPU bring-up, CUDA compute, or open-source graphics/gaming stacks? Open an issue or PR to help shape Phase 1!</p>
+<p dir="auto">Built upon the pioneering open-source work of <strong><a href="https://github.com/nvdriver/nvdriver"><code>nvdriver/nvdriver</code></a></strong> (Eric Hartford and all <code>nvdriver</code> contributors).</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Released under the <a href="https://github.com/nvdriver/nvdriver-windows/blob/HEAD/LICENSE">MIT License</a>.</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>

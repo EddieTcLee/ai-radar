@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sai2fast/zword：The reverse engineering engine built for｜AI Radar</title>
+<meta name="description" content="sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backe（本週 GitHub 熱門新專案第 6 名，1,502 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/sai2fast--zword.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="sai2fast/zword｜AI Radar">
+<meta property="og:description" content="sai2fast/zword：The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backe（本週 GitHub 熱門新專案第 6 名，1,502 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/sai2fast--zword.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/sai2fast/zword">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "sai2fast/zword", "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.", "url": "https://eddietclee.github.io/ai-radar/repo/sai2fast--zword.html", "codeRepository": "https://github.com/sai2fast/zword", "programmingLanguage": "Rust", "license": "Apache-2.0", "dateCreated": "2026-12-07", "keywords": ""}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "sai2fast/zword", "item": "https://eddietclee.github.io/ai-radar/repo/sai2fast--zword.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 6 名</p>
+  <h1>sai2fast/zword</h1>
+  <p class="lede">The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>1,502</dd></div>
+    <div><dt>Fork</dt><dd>174</dd></div>
+    <div><dt>主要語言</dt><dd>Rust</dd></div>
+    <div><dt>授權</dt><dd>Apache-2.0</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-07">2026-12-07</time></dd></div>
+  </dl>
+  
+  <div class="actions"><a class="btn primary" href="https://github.com/sai2fast/zword" target="_blank" rel="noopener">到 GitHub 看原始碼</a><a class="btn" href="https://zword.to/" target="_blank" rel="noopener">專案官網</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><p align="center" dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/sai2fast/zword/blob/HEAD/docs/assets/zword-banner.png"><img src="https://raw.githubusercontent.com/sai2fast/zword/HEAD/docs/assets/zword-banner.png" alt="Zword" width="560" style="max-width: 100%;"></a>
+</p>
+<p align="center" dir="auto">
+  <strong>The reverse engineering engine built for AI agents.</strong><br>
+  Decompile whole binaries in seconds. Every answer is backed by the original bytes.
+</p>
+<p align="center" dir="auto">
+  <a href="https://github.com/sai2fast/zword/blob/HEAD/LICENSE"><img alt="License: Apache 2.0" src="https://camo.githubusercontent.com/13450a3464aba788d632d0254485f072375c0332baecbcefb8f1b7d27898fb22/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c6963656e73652d417061636865253230322e302d626c7565" data-canonical-src="https://img.shields.io/badge/license-Apache%202.0-blue" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/0f398bd065cae19c40c84339a44b1d34dfb84a3287b2bc9ed5c645926670bbc4/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f7772697474656e253230696e2d527573742d6f72616e6765"><img alt="Written in Rust" src="https://camo.githubusercontent.com/0f398bd065cae19c40c84339a44b1d34dfb84a3287b2bc9ed5c645926670bbc4/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f7772697474656e253230696e2d527573742d6f72616e6765" data-canonical-src="https://img.shields.io/badge/written%20in-Rust-orange" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/84e489e0678f247e42e46f6416a8a20190298e59a926850113e47e4893897265/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d43502d6e61746976652d626c61636b"><img alt="MCP server" src="https://camo.githubusercontent.com/84e489e0678f247e42e46f6416a8a20190298e59a926850113e47e4893897265/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d43502d6e61746976652d626c61636b" data-canonical-src="https://img.shields.io/badge/MCP-native-black" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/2e1299b48af917a12ec96900a64be6156d923b8501d544ba484152e256153d94/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f706c6174666f726d732d4c696e75782532302537432532306d61634f5325323025374325323057696e646f77732d6c6967687467726579"><img alt="Platforms" src="https://camo.githubusercontent.com/2e1299b48af917a12ec96900a64be6156d923b8501d544ba484152e256153d94/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f706c6174666f726d732d4c696e75782532302537432532306d61634f5325323025374325323057696e646f77732d6c6967687467726579" data-canonical-src="https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey" style="max-width: 100%;"></a>
+</p>
+<p align="center" dir="auto">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#use-it-from-your-agent">Agents</a> ·
+  <a href="#use-it-from-the-terminal">Terminal</a> ·
+  <a href="#what-it-reads">Formats</a> ·
+  <a href="#benchmarks">Benchmarks</a> ·
+  <a href="#documentation">Docs</a>
+</p>
+<hr>
+<p dir="auto">Zword reads executables, libraries, firmware and app packages. It finds their functions, follows every reference and decompiles machine code to clean, typed C. Point your agent at a binary and ask what it does. You get the function, its callers, its pseudocode and the evidence behind each answer, all in one call.</p>
+<p dir="auto">It ships as two binaries with no runtime to install: <code>zword</code> for the terminal and scripts, and <code>zword-mcp</code>, an MCP server that many agents can share at once.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Why Zword</h2><a id="user-content-why-zword" class="anchor" aria-label="Permalink: Why Zword" href="#why-zword"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>⚡ Whole-binary speed.</strong> Zword decompiles every function in a 12,000-function binary in under 7 seconds. Across five real-world binaries it turned 34,063 functions into pseudocode in 18 seconds, and not one failed.</p>
+<p dir="auto"><strong>🧠 Built for agents from day one.</strong> MCP is native here, not bolted on. Agents get one-call tools for find, decompile, callers, strings and diffs. Answers are compact and come back in pages, so even huge functions fit a model's context. Many agents can share one server, and an interrupted sweep picks up where it stopped.</p>
+<p dir="auto"><strong>🔍 Answers you can trust.</strong> Every answer says what was read directly from the file and what was inferred. Each function carries an explicit <code>complete</code> or <code>partial</code> status, and pseudocode cites the original instructions. On every gate run, more than 300 decompiled functions are recompiled and executed against the original binaries.</p>
+<p dir="auto"><strong>📖 Pseudocode people actually read.</strong> Measured function by function against Ghidra 12.2, Zword's output wins <strong>53 to 33</strong>, with 18 ties. It has 35% fewer <code>goto</code>s, 78% fewer unknown values and no <code>DAT_</code> placeholder names. It names imports, strings and globals, prints recovered struct definitions, and infers <code>void</code> returns.</p>
+<p dir="auto"><strong>📦 Goes where the code lives.</strong> Zword works inside IPSWs, kernelcaches, dyld shared caches, APKs, IPAs, disk images and console packages. It keeps each piece's original coordinates, so every answer points back to the exact bytes.</p>
+<p dir="auto"><strong>🦀 One Rust binary.</strong> No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Benchmarks</h2><a id="user-content-benchmarks" class="anchor" aria-label="Permalink: Benchmarks" href="#benchmarks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p align="center" dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/sai2fast/zword/blob/HEAD/docs/assets/zword-vs-ghidra.png"><img src="https://raw.githubusercontent.com/sai2fast/zword/HEAD/docs/assets/zword-vs-ghidra.png" alt="Zword vs Borer 0.3 vs Ghidra 12.2, decompiling every function in eight binaries: Zword is 39 times faster than Ghidra and 5.4 times faster than Borer, with 41 times less memory than Ghidra and 4.9 times less than Borer" width="900" style="max-width: 100%;"></a>
+</p>
+<p dir="auto">The task was to analyse each binary and decompile every function in it. Across eight real binaries, Zword finished all of them in <strong>61 seconds</strong>. Ghidra 12.2, in its fastest headless configuration, took <strong>40 minutes</strong>. Zword never needed more than 57 MB of memory; Ghidra peaked at 2.9 GB. Both ran on the same machine, sandboxed and pinned to one CPU core. The full table is in <a href="https://github.com/sai2fast/zword/blob/HEAD/benchmarks/results/ghidra-compare-3/summary.md">benchmarks/results/ghidra-compare-3</a>.</p>
+<p dir="auto">The other open-source decompilers are slower still. Decompiling every function took radare2 and rizin between 34 seconds and 15 minutes of CPU time per binary; Zword took 0.4 to 20 seconds on the same binaries (<a href="https://github.com/sai2fast/zword/blob/HEAD/benchmarks/results/mainstream-compare-3/summary.md">full comparison</a>).</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Zword vs Borer vs Ghidra</h3><a id="user-content-zword-vs-borer-vs-ghidra" class="anchor" aria-label="Permalink: Zword vs Borer vs Ghidra" href="#zword-vs-borer-vs-ghidra"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p align="center" dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/sai2fast/zword/blob/HEAD/docs/assets/zword-borer-ghidra.png"><img src="https://raw.githubusercontent.com/sai2fast/zword/HEAD/docs/assets/zword-borer-ghidra.png" alt="Zword vs Borer 0.3 vs Ghidra 12.2 on eight binaries: wall time 61 s, 5 min and 39 min; peak memory 56 MB, 383 MB and 2.9 GB; first answer 90 ms, 363 ms and 6.3 s; 1,203, 918 and 974 decompiled functions that run correctly out of 1,600; 47, 47 and 37 agent questions answered correctly out of 47" width="900" style="max-width: 100%;"></a>
+</p>
+<p dir="auto">Same eight binaries, same machine, same sandbox, one core each. Zword decompiles every function <strong>5.4 times faster than Borer and 39 times faster than Ghidra</strong>, with <strong>a fifth of Borer's memory and a fortieth of Ghidra's</strong>. It also produces more correct code: when decompiled functions are recompiled and run against the original machine code, 1,203 of 1,600 of Zword's agree on every input, against Ghidra's 974 and Borer's 918. On the agent questions (find a function, follow cross-references, decompile), Zword answers all 47 correctly, each in a single call.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">What this changes in a real engagement</h3><a id="user-content-what-this-changes-in-a-real-engagement" class="anchor" aria-label="Permalink: What this changes in a real engagement" href="#what-this-changes-in-a-real-engagement"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>Triage a whole target before your coffee cools.</strong> shell32.dll has 34,000 functions. Zword decompiles all of them in 21 seconds; Ghidra takes 11 minutes. Your first look at a new firmware image, app or malware family starts with every function already readable.</li>
+<li><strong>Answers while you're still thinking.</strong> Zword answers its first question on a fresh binary in about a tenth of a second, with no project to create and no auto-analysis to wait for. An agent can ask hundreds of questions in the time a GUI tool spends loading.</li>
+<li><strong>Run it anywhere, many at once.</strong> At about 60 MB a binary, a laptop runs dozens of analyses side by side, and a standard CI runner can check every build. Ghidra needs between half a gigabyte and 3 GB for each one.</li>
+<li><strong>Diff every release, not just the big ones.</strong> Re-decompiling a new version takes seconds, so patch diffing and regression hunting can cover every build.</li>
+<li><strong>Lower bills at scale.</strong> 39 times less CPU time means 39 times fewer machine-hours when you sweep thousands of samples in the cloud.</li>
+</ul>
+<p dir="auto"><strong>Pseudocode readability against Ghidra 12.2.</strong> The test set is 105 functions from five real binaries: GNU tar, Python 3.12, notepad.exe, ntdll.dll and an Apple arm64 Mach-O. Each function is scored on lines, <code>goto</code>s, casts, untyped declarations, raw addresses and unknown values.</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th></th>
+<th align="right">Zword</th>
+<th align="right">Ghidra 12.2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Functions won</strong></td>
+<td align="right"><strong>53</strong></td>
+<td align="right">33</td>
+</tr>
+<tr>
+<td>Ties</td>
+<td align="right">18</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td><code>goto</code> statements</td>
+<td align="right"><strong>92</strong></td>
+<td align="right">142</td>
+</tr>
+<tr>
+<td>Labels</td>
+<td align="right"><strong>36</strong></td>
+<td align="right">100</td>
+</tr>
+<tr>
+<td>Unknown values</td>
+<td align="right"><strong>22</strong></td>
+<td align="right">102</td>
+</tr>
+<tr>
+<td><code>DAT_</code> placeholder names</td>
+<td align="right"><strong>0</strong></td>
+<td align="right">248</td>
+</tr>
+<tr>
+<td>Total nesting depth</td>
+<td align="right"><strong>159</strong></td>
+<td align="right">244</td>
+</tr>
+<tr>
+<td>Median function length (lines)</td>
+<td align="right"><strong>17</strong></td>
+<td align="right">21.5</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><strong>Whole-binary decompilation.</strong> Every function, one command, timed end to end:</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Binary</th>
+<th align="right">Functions</th>
+<th align="right">Time</th>
+<th align="right">Failed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GNU tar (ELF x64)</td>
+<td align="right">1,038</td>
+<td align="right">0.96 s</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>notepad.exe (PE x64)</td>
+<td align="right">522</td>
+<td align="right">0.61 s</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>ntdll.dll (PE x64)</td>
+<td align="right">6,351</td>
+<td align="right">4.12 s</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Python 3.12 (ELF x64, stripped)</td>
+<td align="right">12,247</td>
+<td align="right">6.71 s</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Apple Mach-O (arm64)</td>
+<td align="right">13,905</td>
+<td align="right">5.94 s</td>
+<td align="right">0</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><strong>Checked by execution.</strong> On every gate run, decompiled functions from tar and notepad are recompiled and run against the original binaries: 311 of them pass.</p>
+<p dir="auto">These numbers come from the release-candidate build, measured on Linux with 32 CPUs. Method, metric definitions and the reproduction command are in <a href="https://github.com/sai2fast/zword/blob/HEAD/benchmarks/scorecard/README.md">benchmarks/scorecard</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Quick start</h2><a id="user-content-quick-start" class="anchor" aria-label="Permalink: Quick start" href="#quick-start"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cargo install --locked --path . --bin zword --bin zword-mcp
+zword-mcp setup          # adds Zword to Claude Code, Claude Desktop and Cursor"><pre>cargo install --locked --path <span class="pl-c1">.</span> --bin zword --bin zword-mcp
+zword-mcp setup          <span class="pl-c"><span class="pl-c">#</span> adds Zword to Claude Code, Claude Desktop and Cursor</span></pre></div>
+<p dir="auto">Then ask your agent: <em>"What does the function that calls <code>CreateFileW</code> in app.exe do?"</em></p>
+<p dir="auto">Building needs Rust 1.98 or newer. On Windows, use the Visual Studio C++ Build Tools or MinGW-w64. Prebuilt packages and every platform are covered in <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/install.md">docs/install.md</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Use it from your agent</h2><a id="user-content-use-it-from-your-agent" class="anchor" aria-label="Permalink: Use it from your agent" href="#use-it-from-your-agent"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><code>zword-mcp setup</code> finds the MCP clients installed on your machine. It creates a store (<code>~/zword/store</code>) and a samples folder (<code>~/zword/samples</code>), then registers Zword with each client. It never overwrites an existing entry without <code>--force</code>, it backs up any file it changes, and it never touches the network. <code>--print</code> previews the changes without writing anything.</p>
+<p dir="auto">To register Zword with Claude Code by hand:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="claude mcp add zword -- /abs/path/zword-mcp --store /abs/path/zword-store --import-root /abs/path/samples"><pre>claude mcp add zword -- /abs/path/zword-mcp --store /abs/path/zword-store --import-root /abs/path/samples</pre></div>
+<p dir="auto"><strong>What your agent can ask</strong></p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Tool call</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where is a function, and is it exported?</td>
+<td><code>find_function {"path":"app.exe","name":"CreateFileW"}</code></td>
+</tr>
+<tr>
+<td>Which function contains this address?</td>
+<td><code>function_at {"path":"app.exe","address":"0x14000ca5c"}</code></td>
+</tr>
+<tr>
+<td>Decompile it</td>
+<td><code>decompile {"path":"app.exe","name":"main"}</code></td>
+</tr>
+<tr>
+<td>Who calls it, and what does each caller do?</td>
+<td><code>callers {"path":"app.exe","name":"CreateFileW","decompile_rows":2}</code></td>
+</tr>
+<tr>
+<td>What does each caller pass in?</td>
+<td><code>caller_args {"path":"app.exe","name":"CreateFileW","arg":1}</code></td>
+</tr>
+<tr>
+<td>Which code uses this string?</td>
+<td><code>find_string {"path":"app.exe","text":"usage:","decompile_rows":1}</code></td>
+</tr>
+<tr>
+<td>Objective-C or Swift classes</td>
+<td><code>metadata {"path":"App","kind":"classes"}</code></td>
+</tr>
+<tr>
+<td>C++ classes, vtables and virtual calls</td>
+<td><code>list_classes {"path":"app.exe"}</code>, then <code>read_class {"path":"app.exe","class":"CShellView"}</code></td>
+</tr>
+<tr>
+<td>A function inside an IPSW, kernelcache or dyld cache</td>
+<td><code>decompile {"path":"iPhone.ipsw","image":"kernelcache.release.v53!com.apple.kernel","name":"_read"}</code></td>
+</tr>
+<tr>
+<td>What changed between two versions?</td>
+<td><code>diff_binaries {"old_path":"app-1.0.exe","new_path":"app-1.1.exe","view":"changed"}</code></td>
+</tr>
+<tr>
+<td>Search bytes, instructions or constants</td>
+<td><code>search_bytes</code>, <code>search_instructions {"pattern":"call -&gt;CreateFileW"}</code>, <code>search_constants {"name":"crc32"}</code></td>
+</tr>
+<tr>
+<td>Run a decoder on these bytes</td>
+<td><code>emulate_function {"path":"app.exe","name":"decode","args":["hex:1f2e3d","3","buf:64"]}</code></td>
+</tr>
+<tr>
+<td>Use my PDB, DWARF or struct definitions</td>
+<td><code>load_debug_info</code>, <code>define_types</code>, <code>apply_type</code></td>
+</tr>
+<tr>
+<td>Name library functions in a stripped static binary</td>
+<td><code>apply_signatures {"path":"server"}</code>, then <code>signature_matches</code></td>
+</tr>
+<tr>
+<td>Rename things and keep the names</td>
+<td><code>annotate {"path":"app.exe","edits":[{"kind":"function_name","address":"0x140001000","value":"parse_header"}]}</code></td>
+</tr>
+<tr>
+<td>Break on a function in the running program</td>
+<td><code>debug_open</code>, <code>debug_breakpoint {"function":"parse"}</code>, <code>debug_run</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Answers are brief by default: the answer, its <code>status</code>, and what was <code>inferred</code>. Every name says where it came from: an export, a symbol table, a Go runtime table, a library signature or your own annotation. Add <code>"detail":"full"</code> for complete provenance, including evidence, artifact IDs, extents and every call site. Large answers stay within the size an MCP client accepts, and each one includes <code>next_call</code>, the exact call that fetches the next page.</p>
+<p dir="auto"><strong>Share one server between many agents.</strong> Run it over HTTP on loopback:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="zword-mcp --listen 127.0.0.1:8765 --store /abs/path/zword-store --import-root /abs/path/samples
+claude mcp add --transport http zword http://127.0.0.1:8765/mcp"><pre>zword-mcp --listen 127.0.0.1:8765 --store /abs/path/zword-store --import-root /abs/path/samples
+claude mcp add --transport http zword http://127.0.0.1:8765/mcp</pre></div>
+<p dir="auto">The setup command exposes a compact core catalog and lets agents discover specialist tools on demand. Use <code>--tools all</code>, or combine groups such as <code>--tools core,apple</code>.</p>
+<p dir="auto"><a href="https://github.com/sai2fast/zword/blob/HEAD/docs/quickstart-agents.md">Agent quickstart</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/agent-workflow.md">Agent workflow guide</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Use it from the terminal</h2><a id="user-content-use-it-from-the-terminal" class="anchor" aria-label="Permalink: Use it from the terminal" href="#use-it-from-the-terminal"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Zword keeps its analysis in <code>./.zword</code> (or <code>--store DIR</code>) and reuses it in later commands.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="zword find-function ./app parse_header        # where is it?
+zword callers ./app parse_header              # who calls it?
+zword decompile ./app parse_header --text     # what does it do?
+zword find-string ./app 'usage:'              # who uses this string?
+zword sweep-export ./app --output app.tsv     # decompile everything"><pre>zword find-function ./app parse_header        <span class="pl-c"><span class="pl-c">#</span> where is it?</span>
+zword callers ./app parse_header              <span class="pl-c"><span class="pl-c">#</span> who calls it?</span>
+zword decompile ./app parse_header --text     <span class="pl-c"><span class="pl-c">#</span> what does it do?</span>
+zword find-string ./app <span class="pl-s"><span class="pl-pds">'</span>usage:<span class="pl-pds">'</span></span>              <span class="pl-c"><span class="pl-c">#</span> who uses this string?</span>
+zword sweep-export ./app --output app.tsv     <span class="pl-c"><span class="pl-c">#</span> decompile everything</span></pre></div>
+<p dir="auto"><strong>Bring your Ghidra and IDA work with you.</strong> <code>zword interop-import</code> reads names, comments and prototypes from a Ghidra XML export, an IDA <code>.idc</code> or <code>.map</code> file, <code>nm</code> output or CSV. <code>zword interop-export</code> writes them back out as an IDAPython or Ghidra script. <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/coming-from-ghidra.md">Coming from Ghidra or IDA</a></p>
+<p dir="auto"><strong>Name stripped library code.</strong> <code>zword libsig-build --system</code> builds signature sets from the static libraries on your machine, and <code>zword libsig-apply</code> names the matching functions. <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/library-signatures.md">Library signatures</a></p>
+<p dir="auto"><code>zword --help</code> lists every command, and the <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/cli-reference.md">command reference</a> explains each one.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">What it reads</h2><a id="user-content-what-it-reads" class="anchor" aria-label="Permalink: What it reads" href="#what-it-reads"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Supported</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Executables and libraries</strong></td>
+<td>ELF and <code>.so</code>; PE/PE32+ <code>.exe</code>, <code>.dll</code>, <code>.sys</code>, <code>.efi</code> and friends; Mach-O thin, universal and fileset</td>
+</tr>
+<tr>
+<td><strong>Instruction sets</strong></td>
+<td>x86-64, i386, AArch64 (including arm64e), ARM32 and Thumb, RISC-V, PowerPC, MIPS32/64, R5900, Cell PPU and SPU</td>
+</tr>
+<tr>
+<td><strong>Apple</strong></td>
+<td>IPSW, kernelcaches, dyld shared caches with subcaches, chained fixups, Objective-C and Swift metadata, IMG4/IM4P, iBoot, SEP, RTKit, DeviceTree, APFS, OTA and cryptex archives</td>
+</tr>
+<tr>
+<td><strong>Managed and bytecode</strong></td>
+<td>.NET CIL, Android DEX, Java class, JAR and JMOD, WebAssembly</td>
+</tr>
+<tr>
+<td><strong>Containers</strong></td>
+<td>ZIP, IPA, APK, UDIF disk images, HFS+, APFS, static archives (<code>.a</code>, <code>.lib</code>) and objects</td>
+</tr>
+<tr>
+<td><strong>Consoles</strong></td>
+<td>PS1, PS2 and PS3 executables, original Xbox XBE, and PlayStation 1–5 disc and package formats</td>
+</tr>
+<tr>
+<td><strong>Analysis</strong></td>
+<td>Whole-binary function discovery; typed C pseudocode with recovered structs, arrays, switches and loops; cross-references; callers and callees; strings and their users; imports and exports; C++ classes and vtables; Go runtime tables; MSVC, Itanium, Rust and Swift demangling</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><a href="https://github.com/sai2fast/zword/blob/HEAD/docs/apple-platform.md">Apple platform</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/kernelcache.md">Kernelcache</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/dyld-shared-cache.md">dyld shared cache</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/objc-swift-metadata.md">Objective-C and Swift</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Documentation</h2><a id="user-content-documentation" class="anchor" aria-label="Permalink: Documentation" href="#documentation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/sai2fast/zword/blob/HEAD/docs/install.md">Install</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/quickstart.md">Quickstart</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/quickstart-agents.md">Agent quickstart</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/agent-workflow.md">Agent workflow</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/cli-reference.md">Command reference</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/pseudocode-semantics.md">Pseudocode semantics</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/coming-from-ghidra.md">Coming from Ghidra or IDA</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/docs/apple-firmware.md">Apple firmware</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/CHANGELOG.md">Changelog</a> · <a href="https://github.com/sai2fast/zword/blob/HEAD/SECURITY.md">Security</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Zword is licensed under the <a href="https://github.com/sai2fast/zword/blob/HEAD/LICENSE">Apache License, Version 2.0</a>. Third-party components keep their own licenses and notices. Release archives include <code>THIRD-PARTY-NOTICES.txt</code>.</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>

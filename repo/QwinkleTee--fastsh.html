@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QwinkleTee/fastsh：Fast native Windows 10/11 command runner｜AI Radar</title>
+<meta name="description" content="QwinkleTee/fastsh：Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe（本週 GitHub 熱門新專案第 16 名，956 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/QwinkleTee--fastsh.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="QwinkleTee/fastsh｜AI Radar">
+<meta property="og:description" content="QwinkleTee/fastsh：Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe（本週 GitHub 熱門新專案第 16 名，956 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/QwinkleTee--fastsh.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/QwinkleTee/fastsh">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "QwinkleTee/fastsh", "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe", "url": "https://eddietclee.github.io/ai-radar/repo/QwinkleTee--fastsh.html", "codeRepository": "https://github.com/QwinkleTee/fastsh", "programmingLanguage": "Rust", "license": "MIT", "dateCreated": "2026-12-06", "keywords": ""}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "QwinkleTee/fastsh", "item": "https://eddietclee.github.io/ai-radar/repo/QwinkleTee--fastsh.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 16 名</p>
+  <h1>QwinkleTee/fastsh</h1>
+  <p class="lede">Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>956</dd></div>
+    <div><dt>Fork</dt><dd>55</dd></div>
+    <div><dt>主要語言</dt><dd>Rust</dd></div>
+    <div><dt>授權</dt><dd>MIT</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-06">2026-12-06</time></dd></div>
+  </dl>
+  
+  <div class="actions"><a class="btn primary" href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener">到 GitHub 看原始碼</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">fastsh</h1><a id="user-content-fastsh" class="anchor" aria-label="Permalink: fastsh" href="#fastsh"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>Run AI coding agents on Windows at Linux speed — in one standalone <code>.exe</code>.</strong></p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Why AI Agents Are Slow on Windows</h2><a id="user-content-why-ai-agents-are-slow-on-windows" class="anchor" aria-label="Permalink: Why AI Agents Are Slow on Windows" href="#why-ai-agents-are-slow-on-windows"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">AI coding agents are significantly slower on Windows than on Linux for two direct technical reasons:</p>
+<ol dir="auto">
+<li><strong>Every command starts a new shell process.</strong> Each tool call launches a new PowerShell or Git Bash process from scratch. OS process creation, Windows Defender scanning, and shell startup add <strong>~150 ms+</strong> of delay before any command executes, repeated for every single command.</li>
+<li><strong>Agents keep waiting after a command finishes.</strong> Even when a command completes in milliseconds, if a spawned background process leaves stdout or stderr open, the agent does not receive an EOF signal. It waits until the shell hits its maximum timeout and closes (<code>25–60 s</code>).</li>
+</ol>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">How <code>fastsh</code> Fixes These Problems</h2><a id="user-content-how-fastsh-fixes-these-problems" class="anchor" aria-label="Permalink: How fastsh Fixes These Problems" href="#how-fastsh-fixes-these-problems"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Instead of spawning a new Windows shell for every tool call, your AI agent sends its commands to a single already-running program: <strong><code>fastsh</code></strong>. Because <code>fastsh</code> stays open from the start, per-command shell startup is eliminated completely, and the agent is notified the instant each command finishes with its output ready — eliminating <code>25–60 s</code> pipe-hang stalls and seconds of repeated startup delay per task.</p>
+<ul dir="auto">
+<li><strong>50+ built-in commands provided:</strong> Common developer tools (<code>rg</code>, <code>fd</code>, <code>awk</code>, <code>jq</code>, <code>sed</code>, <code>diff</code>, <code>outline</code>, <code>slice</code>, <code>fetch</code>, …) execute directly inside <code>fastsh</code> with a live-invalidated <strong>64 MB RAM cache</strong> — zero child processes spawned.</li>
+<li><strong>Instant command/tool completion:</strong> As soon as a command exits, <code>fastsh</code> returns its output to the agent immediately. If an external command leaves background child pipes open, <code>fastsh</code> closes those handles after <strong>150 ms</strong> instead of waiting out a <code>25–60 s</code> timeout.</li>
+<li><strong>Parallel batch execution:</strong> Agents can send <strong>10–15 independent commands in a single <code>run_batch</code> call</strong>, returning all results together instead of spawning a shell per command and avoiding extra LLM round-trips.</li>
+<li><strong>Lower cost per task with <code>smart_digest</code>:</strong> Suppose an agent only needs Chapter 6 of a research paper. Stock web fetches pull the entire page, exceed the inline cutoff (<code>10 KB</code> in Antigravity), write to a temp output file, and force the agent to read through it across multiple follow-up calls. <code>fastsh</code> returns a compact structural map under <code>8.8 KB</code> inline so the agent reads the exact section it needs directly.</li>
+</ul>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/QwinkleTee/fastsh/blob/HEAD/docs/showcase.gif"><img src="https://raw.githubusercontent.com/QwinkleTee/fastsh/HEAD/docs/showcase.gif" alt="Antigravity and Claude Code side-by-side comparison with fastsh" data-animated-image="" style="max-width: 100%;"></a></p>
+<p dir="auto"><em>Recorded side-by-side runs of the same 22-check Windows 11 benchmark, sped up to ~10 s: Antigravity drops from 61.5 s to 28.7 s wall time (38.0 s → 2.0 s tools), and the Claude Code app drops from 32.7 s to 19.6 s wall time (12.5 s → 0.72 s tools).</em></p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">It's.. Really Really Fast. Take a look at the benchmarks.</h2><a id="user-content-its-really-really-fast-take-a-look-at-the-benchmarks" class="anchor" aria-label="Permalink: It's.. Really Really Fast. Take a look at the benchmarks." href="#its-really-really-fast-take-a-look-at-the-benchmarks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">1. Command &amp; Microprocess Speed (~1,500× faster)</h3><a id="user-content-1-command--microprocess-speed-1500-faster" class="anchor" aria-label="Permalink: 1. Command &amp; Microprocess Speed (~1,500× faster)" href="#1-command--microprocess-speed-1500-faster"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Workload</th>
+<th align="right">Stock Windows</th>
+<th align="right"><code>fastsh</code></th>
+<th>Speedup</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tiny command (<code>echo ok</code>, median)</td>
+<td align="right"><code>145.1 – 151.5 ms</code> <em>(PowerShell 5.1)</em></td>
+<td align="right"><strong><code>0.09 – 0.11 ms</code></strong></td>
+<td><strong><code>~1,400× – 1,700× faster</code></strong></td>
+</tr>
+<tr>
+<td>60k-line log analytics (<code>awk</code>, 24 files)</td>
+<td align="right">Python subprocess</td>
+<td align="right"><strong><code>38.5 ms</code></strong></td>
+<td>Zero interpreter startup</td>
+</tr>
+<tr>
+<td>Multi-pattern search (<code>7,105</code> files)</td>
+<td align="right">6 separate passes</td>
+<td align="right"><strong><code>119 ms</code></strong></td>
+<td>Single walk (<code>~3×</code> faster warm in RAM cache)</td>
+</tr>
+<tr>
+<td>Orphaned background-child pipe stall</td>
+<td align="right"><code>25 s – 60 s</code> pipe-EOF stall</td>
+<td align="right"><strong><code>198 ms</code></strong></td>
+<td><strong>Zero hangs</strong> (150 ms pipe close)</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">2. Real AI Agent Speedups &amp; Lower API Cost</h3><a id="user-content-2-real-ai-agent-speedups--lower-api-cost" class="anchor" aria-label="Permalink: 2. Real AI Agent Speedups &amp; Lower API Cost" href="#2-real-ai-agent-speedups--lower-api-cost"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Identical 22-check Windows 11 workload (<code>django/django</code> inventory + symbol counts, 60k log analytics, orphaned background-child pipe stall, and 8 live Rust doc fetches):</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Agent</th>
+<th align="right">Wall Time</th>
+<th align="right">Tool Exec Time</th>
+<th align="right">Calls / Turns</th>
+<th>Savings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Antigravity IDE</strong></td>
+<td align="right"><code>61.5 s →</code> <strong><code>20.9 s</code></strong> (<strong>2.9×</strong>)</td>
+<td align="right"><code>38.0 s →</code> <strong><code>1.0 s</code></strong> (<strong>38×</strong>)</td>
+<td align="right"><code>12 calls →</code> <strong><code>1 batch</code></strong></td>
+<td><code>4.1 KB</code> inline payload (zero spill)</td>
+</tr>
+<tr>
+<td><strong>Claude Code CLI</strong></td>
+<td align="right"><code>39.1 s →</code> <strong><code>21.3 s</code></strong> (<strong>1.8×</strong>)</td>
+<td align="right"><code>25.2 s →</code> <strong><code>0.75 s</code></strong> (<strong>34×</strong>)</td>
+<td align="right"><code>11 calls →</code> <strong><code>2 calls</code></strong></td>
+<td><strong><code>$0.43 → $0.22</code> (<code>-48%</code> API spend)</strong></td>
+</tr>
+<tr>
+<td><strong>Claude Desktop</strong></td>
+<td align="right"><code>31.6 s →</code> <strong><code>18.9 s</code></strong> (<strong>1.7×</strong>)</td>
+<td align="right"><code>12.6 s →</code> <strong><code>0.72 s</code></strong> (<strong>18×</strong>)</td>
+<td align="right"><code>5 turns →</code> <strong><code>3 turns</code></strong></td>
+<td><code>-40%</code> wall time</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">See <a href="https://github.com/QwinkleTee/fastsh/blob/HEAD/BENCHMARKS.md"><code>BENCHMARKS.md</code></a> for reproducible commands, recorded video runs, and footnotes.</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Built-In Utilities That Reduce Context &amp; API Cost</h2><a id="user-content-built-in-utilities-that-reduce-context--api-cost" class="anchor" aria-label="Permalink: Built-In Utilities That Reduce Context &amp; API Cost" href="#built-in-utilities-that-reduce-context--api-cost"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>Smart web &amp; output distillation (<code>&lt; 8.8 KB</code> inline):</strong> Instead of dumping <code>150 KB</code> HTML pages or build logs into context — or spilling past Antigravity's <code>10 KB</code> inline cutoff — <code>fastsh</code> distills output into a compact line-numbered structural map (<code>L...</code>) and caches web pages locally for 1 hour so agents retrieve exact answers via <code>--query</code>, <code>--section</code>, <code>--find</code>, or <code>--lines A-B</code> in <code>&lt; 10 ms</code>.</li>
+</ul>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Target</th>
+<th align="right">Raw Size</th>
+<th align="right">Distilled Output</th>
+<th align="right">Compression</th>
+<th>Warm Lookup &amp; Recall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4-site parallel batch</td>
+<td align="right"><code>402.8 KB</code></td>
+<td align="right"><strong><code>6,840 B</code></strong> inline</td>
+<td align="right"><strong>58.9×</strong></td>
+<td><code>23.3 ms</code> warm drill-down; all 4 fit inline</td>
+</tr>
+<tr>
+<td>Rust <code>std::String</code> docs</td>
+<td align="right"><code>146.8 KB</code></td>
+<td align="right"><strong><code>2,488 B</code></strong></td>
+<td align="right"><strong>59.0×</strong></td>
+<td><code>3.5 ms</code> warm map (<code>L5–L6058</code>)</td>
+</tr>
+<tr>
+<td>arXiv HTML paper</td>
+<td align="right"><code>132.5 KB</code></td>
+<td align="right"><strong><code>8,389 B</code></strong></td>
+<td align="right"><strong>15.8×</strong></td>
+<td><strong>4/4</strong> buried facts vs <code>0/4</code> blind head+tail</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<ul dir="auto">
+<li><strong>Strictly 3 MCP tools (<code>run</code>, <code>run_batch</code>, <code>session</code>):</strong> Zero <code>anyOf</code> / <code>oneOf</code> schema bloat across all 14 supported MCP clients (Antigravity, Claude Code, Claude Desktop, Cursor, Windsurf, Codex CLI, ZCode, DSH, Grok, Hermes, OpenCode, Muse, Oh-My-Pi, and Pi). Batching commands into <code>run_batch</code> eliminates repeated multi-turn prompt replay overhead — where most of the <strong>~48%</strong> API cost reduction comes from.</li>
+<li><strong>100% local savings dashboard (<code>fastsh ui</code> / <code>fastsh stats</code>):</strong> Press <code>Win</code> and search <code>fastsh</code>, double-click <code>fastsh.exe</code>, or run <code>fastsh ui</code> to inspect time saved, estimated money saved (<code>Gemini</code> / <code>Claude</code> / <code>ChatGPT</code> + <code>K tok / turn</code>), context trimmed, and categorized command traces strictly on <code>127.0.0.1</code> — zero outbound telemetry, zero raw commands stored:</li>
+</ul>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/QwinkleTee/fastsh/blob/HEAD/docs/dashboard.png"><img src="https://raw.githubusercontent.com/QwinkleTee/fastsh/HEAD/docs/dashboard.png" alt="fastsh local dashboard — sample multi-week usage view" style="max-width: 100%;"></a></p>
+<p dir="auto"><em>Sample dashboard view illustrating ~3 weeks of multi-project local usage.</em></p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">5-Second Install (Previewable &amp; Reversible)</h2><a id="user-content-5-second-install-previewable--reversible" class="anchor" aria-label="Permalink: 5-Second Install (Previewable &amp; Reversible)" href="#5-second-install-previewable--reversible"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Download <code>fastsh-windows-x86_64.exe</code> from <a href="https://github.com/QwinkleTee/fastsh/blob/HEAD/releases">GitHub Releases</a>, verify <code>SHA256SUMS.txt</code>, and run:</p>
+<div class="highlight highlight-source-powershell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="Get-FileHash .\fastsh-windows-x86_64.exe -Algorithm SHA256
+.\fastsh-windows-x86_64.exe install --dry-run
+.\fastsh-windows-x86_64.exe install --with-rules"><pre><span class="pl-c1">Get-FileHash</span> .\<span class="pl-c1">fastsh-windows-x86_64.exe</span> <span class="pl-k">-</span>Algorithm SHA256
+.\<span class="pl-c1">fastsh-windows-x86_64.exe</span> install <span class="pl-k">--</span>dry<span class="pl-k">-</span>run
+.\<span class="pl-c1">fastsh-windows-x86_64.exe</span> install <span class="pl-k">--</span>with<span class="pl-k">-</span>rules</pre></div>
+<p dir="auto">Restart your agent (or reload MCP servers), then run <code>fastsh doctor</code> to benchmark your own PC in 1 second.</p>
+<ul dir="auto">
+<li><strong>Works with 13 AI clients:</strong> Antigravity, Claude Code, Claude Desktop, Cursor, Windsurf, Codex CLI, ZCode, DSH, Grok, Hermes, OpenCode, Muse, and Pi (saves <code>.fastsh.bak</code> backups, leaves existing MCP servers untouched, and adds a Windows Start Menu shortcut so <code>fastsh</code> shows up in Windows Search).</li>
+<li><strong>Enforced by default (<code>--with-rules</code>):</strong> Writes task-based usage rules for Antigravity (<code>always_on</code>), Claude Code, ZCode, DSH, Grok, Hermes, OpenCode, and Pi — plus lightweight <code>PreToolUse</code> enforcement hooks/guards for Antigravity, Claude Code, ZCode, DSH, and Pi — gated strictly on <code>fastsh</code> MCP being detected and configured for that host (<code>--no-hooks</code> installs rules without hooks or <code># allow-shell</code> guidance; add <code># allow-shell</code> or set <code>FASTSH_DISABLE_HOOK=1</code> to bypass active hooks).</li>
+<li><strong>Reversible &amp; zero-trust:</strong> <code>fastsh uninstall</code> cleanly removes MCP entries, rules, <code>fastsh</code> hooks, and the Start Menu shortcut. Prebuilt binaries compile on GitHub Actions (not yet Authenticode-signed, so SmartScreen may prompt once) — verify <code>SHA256SUMS.txt</code> or build locally in 3 lines:</li>
+</ul>
+<div class="highlight highlight-source-powershell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cargo test --locked
+cargo build --release --locked
+.\target\release\fastsh.exe doctor"><pre>cargo test <span class="pl-k">--</span>locked
+cargo build <span class="pl-k">--</span>release <span class="pl-k">--</span>locked
+.\target\release\<span class="pl-c1">fastsh.exe</span> doctor</pre></div>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Security Boundaries &amp; Opt-Outs</h2><a id="user-content-security-boundaries--opt-outs" class="anchor" aria-label="Permalink: Security Boundaries &amp; Opt-Outs" href="#security-boundaries--opt-outs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong><code>--root</code> / <code>FASTSH_ROOT</code> scope (built-in FS fence + <code>cwd</code>, not an OS sandbox):</strong> <code>--root</code> restricts <code>fastsh</code> built-in file reads, writes, unlinks, redirects, globs, recursive <code>cp</code>/<code>rm</code>, <code>fetch -o</code>, and <code>cwd</code> inside the target directory (with eager symlink and NTFS junction canonicalization). It is <strong>not</strong> an OS process or network sandbox — external binaries (<code>git</code>, <code>cargo</code>, <code>node</code>, <code>python</code>, <code>powershell</code>, etc.) run under your normal Windows user token. Use a VM, container, or Windows Sandbox for untrusted code.</li>
+<li><strong><code>fetch</code> SSRF policy (<code>LoopbackOnly</code> vs <code>Strict</code>):</strong> Direct <code>fetch</code> permits <code>LoopbackOnly</code> targets (<code>127.0.0.1</code>, <code>localhost</code>, <code>[::1]</code>) for inspecting local dev servers while blocking cloud IMDS (<code>169.254.169.254</code>), RFC1918 private ranges, CGNAT, link-local, <code>.local</code>/<code>.internal</code>, reserved IPv4/IPv6 ranges, and fail-closed DNS errors. Any cross-origin redirect and all <code>websearch --fetch</code> calls enforce <code>Strict</code> mode, which blocks loopback targets as well.</li>
+<li><strong><code>FASTSH_NO_BUILTIN</code> opt-out &amp; shell fallback:</strong> Set <code>FASTSH_NO_BUILTIN=awk,jq</code> (or <code>1</code> / <code>*</code>) to bypass specific (or all) <code>fastsh</code> built-ins and invoke external <code>PATH</code> binaries directly. If <code>fastsh</code> returns <code>shell parse error</code> or <code>unsupported flag</code> (or if arithmetic <code>$(( ))</code> produces empty stdout — check <code>stderr</code>), fall back immediately to the native shell.</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Go Deeper</h2><a id="user-content-go-deeper" class="anchor" aria-label="Permalink: Go Deeper" href="#go-deeper"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/QwinkleTee/fastsh/blob/HEAD/docs/AGENT_SETUP.md"><code>docs/AGENT_SETUP.md</code></a> — Manual MCP configs, drop-in rules, <code>--root</code> fences, and all environment variables</li>
+<li><a href="https://github.com/QwinkleTee/fastsh/blob/HEAD/BENCHMARKS.md"><code>BENCHMARKS.md</code></a> — Full benchmark methodology, raw numbers, and caveats</li>
+<li><a href="https://github.com/QwinkleTee/fastsh/blob/HEAD/SECURITY.md"><code>SECURITY.md</code></a> — Threat model, <code>--root</code> workspace guardrail, SSRF protection, and cache cleanup</li>
+<li><a href="https://github.com/QwinkleTee/fastsh/blob/HEAD/AGENTS.md"><code>AGENTS.md</code></a> / <a href="https://github.com/QwinkleTee/fastsh/blob/HEAD/CONTRIBUTING.md"><code>CONTRIBUTING.md</code></a> — Architecture map, full 50+ built-in list, and contributor checks</li>
+<li><a href="https://github.com/QwinkleTee/fastsh/blob/HEAD/llms.txt"><code>llms.txt</code></a> — Compact machine-readable repo index</li>
+</ul>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>

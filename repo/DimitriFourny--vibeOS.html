@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DimitriFourny/vibeOS：From-scratch arm64 OS in Rust with a des｜AI Radar</title>
+<meta name="description" content="DimitriFourny/vibeOS：From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.（本週 GitHub 熱門新專案第 17 名，916 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/DimitriFourny--vibeOS.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="DimitriFourny/vibeOS｜AI Radar">
+<meta property="og:description" content="DimitriFourny/vibeOS：From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.（本週 GitHub 熱門新專案第 17 名，916 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/DimitriFourny--vibeOS.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/DimitriFourny/vibeOS">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "DimitriFourny/vibeOS", "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.", "url": "https://eddietclee.github.io/ai-radar/repo/DimitriFourny--vibeOS.html", "codeRepository": "https://github.com/DimitriFourny/vibeOS", "programmingLanguage": "Rust", "license": "MIT", "dateCreated": "2026-12-04", "keywords": ""}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "DimitriFourny/vibeOS", "item": "https://eddietclee.github.io/ai-radar/repo/DimitriFourny--vibeOS.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 17 名</p>
+  <h1>DimitriFourny/vibeOS</h1>
+  <p class="lede">From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>916</dd></div>
+    <div><dt>Fork</dt><dd>108</dd></div>
+    <div><dt>主要語言</dt><dd>Rust</dd></div>
+    <div><dt>授權</dt><dd>MIT</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-04">2026-12-04</time></dd></div>
+  </dl>
+  
+  <div class="actions"><a class="btn primary" href="https://github.com/DimitriFourny/vibeOS" target="_blank" rel="noopener">到 GitHub 看原始碼</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">vibeOS</h1><a id="user-content-vibeos" class="anchor" aria-label="Permalink: vibeOS" href="#vibeos"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">An operating system for arm64, written from scratch in Rust — by language models.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/DimitriFourny/vibeOS/blob/HEAD/docs/screenshots/desktop.png"><img src="https://raw.githubusercontent.com/DimitriFourny/vibeOS/HEAD/docs/screenshots/desktop.png" alt="The vibeOS desktop: terminal, system monitor and calculator" style="max-width: 100%;"></a></p>
+<p dir="auto">vibeOS is an experiment: can today's LLMs build a complete operating system, with a graphical
+desktop, and keep it small and fast? The code here was written by <strong>Claude Opus 5.5</strong> agents,
+organised and checked by <strong>Claude Fable 5.2</strong> acting as coordinator (briefs, code review,
+verification in QEMU, merges and a few small integration fixes). No code was written by hand:
+the human part was direction — what to build next, and the decisions the models asked for.
+It took four days (30 November – 3 December 2026).</p>
+<p dir="auto">It boots in QEMU (<code>virt</code> machine) and uses no third-party code at all: the kernel, the
+libraries, the programs and the build tool depend only on Rust's <code>core</code>, <code>alloc</code> and, on the
+host, <code>std</code>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">How light it is</h2><a id="user-content-how-light-it-is" class="anchor" aria-label="Permalink: How light it is" href="#how-light-it-is"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Measured on the release build, QEMU with HVF on Apple Silicon, 1 CPU, 512 MiB of RAM:</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kernel image</td>
+<td>739 KiB</td>
+</tr>
+<tr>
+<td>Whole system image (42 programs, fonts, CA roots)</td>
+<td>10.8 MiB</td>
+</tr>
+<tr>
+<td>Kernel entry to the first desktop frame on screen</td>
+<td>10 ms</td>
+</tr>
+<tr>
+<td>RAM in use, idle desktop</td>
+<td>11 MiB</td>
+</tr>
+<tr>
+<td>RAM in use with terminal, system monitor and calculator open</td>
+<td>30 MiB</td>
+</tr>
+<tr>
+<td>Third-party crates</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Lines of Rust</td>
+<td>about 259,000 (kernel 34k, libraries 141k, programs 68k, build tool 14k)</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Nothing polls and nothing spins: idle CPUs sleep in <code>wfi</code>, the scheduler is tickless, and
+I/O is driven by interrupts and events. The compositor redraws only damaged rectangles.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">What is inside</h2><a id="user-content-what-is-inside" class="anchor" aria-label="Permalink: What is inside" href="#what-is-inside"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>Kernel</strong> — a small monolithic kernel with a handle-based object model (processes, threads,
+memory objects, channels, files, sockets; rights on every handle).</p>
+<ul dir="auto">
+<li>Preemptive SMP scheduler with per-CPU run queues, fair-share virtual runtime and work
+stealing.</li>
+<li>Virtual memory with W^X everywhere, a buddy allocator and a slab heap with per-CPU caches.</li>
+<li>Hardware found through the device tree: PL011, GICv2/v3, ARM generic timer, PSCI, PL031,
+virtio (gpu, input, blk, net, rng) over MMIO or PCI with MSI-X.</li>
+<li>Two boot paths: QEMU <code>-kernel</code>, or UEFI with its own loader on a GPT disk image.</li>
+</ul>
+<p dir="auto"><strong>Storage and network</strong></p>
+<ul dir="auto">
+<li>A persistent copy-on-write filesystem, tested with power cuts at random moments.</li>
+<li>An IPv4 stack: Ethernet, ARP, ICMP, UDP, TCP, DHCP, loopback; DNS resolver in userspace.</li>
+<li>Cryptography from scratch, constant time where it matters: SHA-2, HMAC, HKDF, ChaCha20-Poly1305,
+AES-GCM, X25519, Ed25519, ECDSA and RSA verification. Tested against published vectors
+(Wycheproof, NIST CAVP, RFCs).</li>
+<li>A TLS 1.3 client with X.509 path validation, and an SSH-2 server (<code>ssh</code> into the guest with
+a stock OpenSSH client).</li>
+</ul>
+<p dir="auto"><strong>Desktop</strong></p>
+<ul dir="auto">
+<li>A userspace compositor with shared-memory surfaces and damage tracking; windows that move,
+resize, tile, maximise and minimise; light and dark themes; UI scaling from 100 % to 200 %.</li>
+<li>A 2D graphics library with a TrueType rasteriser, and a widget toolkit on top of it.</li>
+<li>Apps: Terminal, Files, Editor, Calculator, System Monitor, Settings, About, a widget gallery.</li>
+</ul>
+<p dir="auto"><strong>Command line</strong></p>
+<ul dir="auto">
+<li>A bash-like shell: <code>if</code>/<code>while</code>/<code>for</code>/<code>case</code>, functions, <code>$(...)</code>, <code>$((...))</code>, <code>[[ ]]</code>,
+here-documents, pipelines, redirections with a separate error stream, <code>set -euo pipefail</code>.</li>
+<li>Tools: <code>grep</code>, <code>sed</code>, <code>sort</code>, <code>uniq</code>, <code>cut</code>, <code>tr</code>, <code>head</code>, <code>tail</code>, <code>wc</code>, <code>find</code>, <code>diff</code>,
+<code>patch</code>, <code>tar</code>, <code>gzip</code>, <code>unzip</code>, <code>curl</code>, <code>wget</code>, <code>nc</code>, <code>ping</code>, <code>host</code>, <code>ifconfig</code> and more.
+Regular expressions run in linear time.</li>
+<li><code>web</code> reads a web page as plain text (no browser).</li>
+</ul>
+<p dir="auto"><strong>An agent inside the OS</strong> — <code>/bin/agent</code> is a coding and operations agent that runs in the
+guest: it talks to a model over HTTPS (Anthropic or DeepSeek API), reads and edits files,
+runs shell commands and fetches web pages, asking before each action. The API key lives in a
+protected secret store that no path-taking system call can reach.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Screenshots</h2><a id="user-content-screenshots" class="anchor" aria-label="Permalink: Screenshots" href="#screenshots"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer" href="https://github.com/DimitriFourny/vibeOS/blob/HEAD/docs/screenshots/launcher.png"><img src="https://raw.githubusercontent.com/DimitriFourny/vibeOS/HEAD/docs/screenshots/launcher.png" alt="Launcher" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://github.com/DimitriFourny/vibeOS/blob/HEAD/docs/screenshots/files-editor.png"><img src="https://raw.githubusercontent.com/DimitriFourny/vibeOS/HEAD/docs/screenshots/files-editor.png" alt="Files and the editor, tiled" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td>The launcher</td>
+<td>Files and the editor, tiled side by side</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer" href="https://github.com/DimitriFourny/vibeOS/blob/HEAD/docs/screenshots/settings.png"><img src="https://raw.githubusercontent.com/DimitriFourny/vibeOS/HEAD/docs/screenshots/settings.png" alt="Settings and About" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://github.com/DimitriFourny/vibeOS/blob/HEAD/docs/screenshots/desktop.png"><img src="https://raw.githubusercontent.com/DimitriFourny/vibeOS/HEAD/docs/screenshots/desktop.png" alt="Desktop" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td>Settings and About</td>
+<td>Terminal, System Monitor, Calculator</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Build and run</h2><a id="user-content-build-and-run" class="anchor" aria-label="Permalink: Build and run" href="#build-and-run"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">You need the Rust toolchain (the version is pinned in <code>rust-toolchain.toml</code>; <code>rustup</code> installs
+it on first use) and <code>qemu-system-aarch64</code>. Development and testing happened on macOS on Apple
+Silicon, where QEMU uses HVF; elsewhere add <code>--tcg</code> for software emulation.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cargo xtask run                   # boot to the desktop in a QEMU window
+cargo xtask run --theme dark      # ... with the dark theme
+cargo xtask run --headless        # serial console only: a shell in your terminal
+cargo xtask run --ssh --ssh-key KEY.pub    # an ed25519 public key; then: ssh -p 2222 vibe@127.0.0.1
+cargo xtask screenshot out.png    # boot headless and save the screen"><pre>cargo xtask run                   <span class="pl-c"><span class="pl-c">#</span> boot to the desktop in a QEMU window</span>
+cargo xtask run --theme dark      <span class="pl-c"><span class="pl-c">#</span> ... with the dark theme</span>
+cargo xtask run --headless        <span class="pl-c"><span class="pl-c">#</span> serial console only: a shell in your terminal</span>
+cargo xtask run --ssh --ssh-key KEY.pub    <span class="pl-c"><span class="pl-c">#</span> an ed25519 public key; then: ssh -p 2222 vibe@127.0.0.1</span>
+cargo xtask screenshot out.png    <span class="pl-c"><span class="pl-c">#</span> boot headless and save the screen</span></pre></div>
+<p dir="auto">Options worth knowing: <code>--release</code>, <code>--smp N</code>, <code>--mem MB</code>, <code>--res 1920x1200</code>, <code>--scale 150</code>,
+<code>--kbd fr</code>, <code>--uefi</code>, <code>--bus pci</code>. <code>cargo xtask</code> without arguments lists everything.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tests</h2><a id="user-content-tests" class="anchor" aria-label="Permalink: Tests" href="#tests"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cargo xtask test      # boot headless: kernel self-tests, then the userspace suite
+cargo xtask e2e       # boot headless: check screen pixels and injected input end to end
+cargo xtask fstest    # persistence across reboots and power cuts
+cargo test -p vibe-gfx    # host unit tests of a pure library (same for the others)"><pre>cargo xtask <span class="pl-c1">test</span>      <span class="pl-c"><span class="pl-c">#</span> boot headless: kernel self-tests, then the userspace suite</span>
+cargo xtask e2e       <span class="pl-c"><span class="pl-c">#</span> boot headless: check screen pixels and injected input end to end</span>
+cargo xtask fstest    <span class="pl-c"><span class="pl-c">#</span> persistence across reboots and power cuts</span>
+cargo <span class="pl-c1">test</span> -p vibe-gfx    <span class="pl-c"><span class="pl-c">#</span> host unit tests of a pure library (same for the others)</span></pre></div>
+<p dir="auto">There are about 1,000 host unit tests, 150 kernel self-tests, a userspace suite that runs in
+the guest and end-to-end tests that drive the desktop with injected mouse and keyboard input
+and compare pixels. All of it is hermetic: the network tests talk to small servers that the
+build tool starts on the host's loopback address, and nothing reaches the Internet.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">How it was made</h2><a id="user-content-how-it-was-made" class="anchor" aria-label="Permalink: How it was made" href="#how-it-was-made"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The coordinator model never wrote features itself. For each piece of work it wrote a brief,
+started one or more Opus agents in their own git worktree, read their diff, and ran the full
+matrix in QEMU before merging: HVF and software emulation, debug and release builds, 1 to 8
+CPUs, both boot paths, both virtio buses. Security-sensitive and core changes (scheduler,
+memory, cryptography, TLS, SSH, the secret store) went to a second, independent agent whose
+job was to break them with tests, and its findings went back to the author.</p>
+<p dir="auto"><a href="https://github.com/DimitriFourny/vibeOS/blob/HEAD/CLAUDE.md"><code>CLAUDE.md</code></a> is the contract every agent worked from: the hard rules (no
+third-party crates, stable Rust, no busy-waiting, <code>unsafe</code> confined and justified), the
+architecture, and what each part guarantees and does not guarantee. It is the best place to
+start reading.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Limits</h2><a id="user-content-limits" class="anchor" aria-label="Permalink: Limits" href="#limits"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">This is a demonstration, not a product.</p>
+<ul dir="auto">
+<li>It runs on QEMU's <code>virt</code> machine only. No real hardware has been tried.</li>
+<li>IPv4 only; TLS 1.3 client only; no sound; no web browser; one user and no file permissions.</li>
+<li>The cryptography follows the constructions of audited libraries and is heavily tested, but
+it has not been audited itself. Do not trust it with real secrets.</li>
+<li>The shell is bash-like, not bash: no arrays, and variables are never split into words.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Licence</h2><a id="user-content-licence" class="anchor" aria-label="Permalink: Licence" href="#licence"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The code is under the <a href="https://github.com/DimitriFourny/vibeOS/blob/HEAD/LICENSE">MIT licence</a>. The fonts baked into the image, Lato and Source
+Code Pro, are under the SIL Open Font License 1.1 (see <code>assets/fonts</code>).</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>

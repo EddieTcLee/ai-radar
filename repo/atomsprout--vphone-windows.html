@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64｜AI Radar</title>
+<meta name="description" content="atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vul（本週 GitHub 熱門新專案第 8 名，1,365 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/atomsprout--vphone-windows.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="atomsprout/vphone-windows｜AI Radar">
+<meta property="og:description" content="atomsprout/vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vul（本週 GitHub 熱門新專案第 8 名，1,365 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/atomsprout--vphone-windows.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/atomsprout/vphone-windows">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "atomsprout/vphone-windows", "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.", "url": "https://eddietclee.github.io/ai-radar/repo/atomsprout--vphone-windows.html", "codeRepository": "https://github.com/atomsprout/vphone-windows", "programmingLanguage": "PowerShell", "license": "NOASSERTION", "dateCreated": "2026-12-06", "keywords": "arm64, emulator, ios, iphone, metal, qemu, reverse-engineering, tcg, virtualization, vphone, vulkan, windows"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "atomsprout/vphone-windows", "item": "https://eddietclee.github.io/ai-radar/repo/atomsprout--vphone-windows.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 8 名</p>
+  <h1>atomsprout/vphone-windows</h1>
+  <p class="lede">Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>1,365</dd></div>
+    <div><dt>Fork</dt><dd>142</dd></div>
+    <div><dt>主要語言</dt><dd>PowerShell</dd></div>
+    <div><dt>授權</dt><dd>NOASSERTION</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-06">2026-12-06</time></dd></div>
+  </dl>
+  <div class="topics"><span>arm64</span><span>emulator</span><span>ios</span><span>iphone</span><span>metal</span><span>qemu</span><span>reverse-engineering</span><span>tcg</span><span>virtualization</span><span>vphone</span><span>vulkan</span><span>windows</span></div>
+  <div class="actions"><a class="btn primary" href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener">到 GitHub 看原始碼</a><a class="btn" href="https://atomsprout.com/vphone-windows/" target="_blank" rel="noopener">專案官網</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">vphone-windows</h1><a id="user-content-vphone-windows" class="anchor" aria-label="Permalink: vphone-windows" href="#vphone-windows"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>English</strong> | <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/README.zh-CN.md">简体中文</a></p>
+<p dir="auto"><strong><a href="https://atomsprout.com/vphone-windows/" rel="nofollow">Site</a></strong> · <strong><a href="https://atomsprout.com/vphone-windows/docs/guide/overview" rel="nofollow">Documentation</a></strong> · <strong><a href="https://atomsprout.com/vphone-windows/blog/2026/12/06/how-it-works" rel="nofollow">How it works</a></strong> · <strong><a href="https://atomsprout.com/vphone-windows/docs/guide/faq" rel="nofollow">FAQ</a></strong> · <strong>Videos: <a href="https://www.youtube.com/shorts/Vtjr6on3_A0" rel="nofollow">iPhone Duo</a>, <a href="https://www.youtube.com/shorts/Ipp85Rp3m1o" rel="nofollow">iPhone 16</a></strong></p>
+<p dir="auto">Run a full iOS 27 virtual iPhone as a normal windowed app on x86-64 Windows, with the screen
+rendered by the host GPU.</p>
+<p dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/images/window-home.png"><img src="https://raw.githubusercontent.com/atomsprout/vphone-windows/HEAD/docs/images/window-home.png" width="260" alt="The vphone-windows window showing the iOS 27 home screen" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/images/window-settings.png"><img src="https://raw.githubusercontent.com/atomsprout/vphone-windows/HEAD/docs/images/window-settings.png" width="260" alt="Settings in the vphone-windows window" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/images/window-safari.png"><img src="https://raw.githubusercontent.com/atomsprout/vphone-windows/HEAD/docs/images/window-safari.png" width="260" alt="Safari showing Wikipedia in the vphone-windows window" style="max-width: 100%;"></a>
+  <br>
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/images/window-duo-folded.png"><img src="https://raw.githubusercontent.com/atomsprout/vphone-windows/HEAD/docs/images/window-duo-folded.png" width="242" alt="A folded iPhone Duo in the vphone-windows window" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/images/window-duo.png"><img src="https://raw.githubusercontent.com/atomsprout/vphone-windows/HEAD/docs/images/window-duo.png" width="500" alt="An unfolded iPhone Duo in the vphone-windows window" style="max-width: 100%;"></a>
+  <br>
+  <sub>iPhone 16 (top) and iPhone Duo, folded and unfolded (bottom). <a href="https://atomsprout.com/vphone-windows/" rel="nofollow">More on the site</a>.</sub>
+</p>
+<blockquote>
+<p dir="auto"><strong>Status: 0.5.6, early proof of feasibility.</strong> It boots and is usable on one machine. There is
+an installer for the emulator, but you still make the phone image yourself. It is not fast and
+has had only a few hours of testing. See <a href="#what-works">What works</a> and
+<a href="#known-limits">Known limits</a> before expecting anything.</p>
+</blockquote>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">What it is</h2><a id="user-content-what-it-is" class="anchor" aria-label="Permalink: What it is" href="#what-it-is"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">vphone-windows is a native Windows port of the <a href="https://github.com/YahiaAngelo/vphone-linux">vphone-linux</a>
+stack. Nothing runs inside WSL or a Linux VM at run time.</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>What does it</th>
+<th>Windows work in this repo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CPU</td>
+<td>QEMU's TCG JIT translates arm64 to x86-64 (the <code>qemu-vphone</code> fork)</td>
+<td>Native MSYS2/Clang build; guest RAM as a shareable section; automatic P-core placement on hybrid CPUs</td>
+</tr>
+<tr>
+<td>GPU</td>
+<td><code>apple-gfx</code> device → reims-vgpu → metal2vulkan → the Windows Vulkan driver</td>
+<td>Windows host support for both libraries (memory views, Win32 surface, threads, clocks)</td>
+</tr>
+<tr>
+<td>Window and input</td>
+<td>SDL3 window opened by the graphics library; USB touch and keyboard</td>
+<td>Launcher, QMP helper scripts</td>
+</tr>
+<tr>
+<td>VM image</td>
+<td>vphone-linux's <code>create-vm.sh</code> (firmware restore and patching)</td>
+<td>Still made in WSL2, then copied to Windows</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">This project is not affiliated with vphone-cli or vphone-linux. The name is similar because the
+goal is the same.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">What works</h2><a id="user-content-what-works" class="anchor" aria-label="Permalink: What works" href="#what-works"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Tested on one machine: Windows 11, Intel hybrid CPU (16 P-threads used), 32 GB RAM, RTX 4080 SUPER,
+iOS 27.0.1 (iPhone17,3 image, 2x display scale). Since 0.5.3 an iPhone Duo (iOS 27.1) also starts,
+takes touches and folds; the speed figures below are not from it, and it is slower.</p>
+<ul dir="auto">
+<li>Boots to the lock screen in about a minute; the launcher then sets the clock and unlocks.</li>
+<li>Home screen, Settings, Safari (real web pages), Weather with live data, home-screen widgets,
+video playback in Safari.</li>
+<li>Sound: iOS plays through a virtio sound device. It is quiet; the volume is not tuned yet.</li>
+<li>Touch (tap, swipe, long press) with the mouse on the window, and keyboard input.</li>
+<li>Battery level in the status bar, from an emulated battery that can be changed while running.</li>
+<li>One window with an icon: a menu bar on top, the iPhone picture, and a status bar at the bottom.
+<ul dir="auto">
+<li><strong>Phone</strong> menu: Home (Ctrl+H), Lock / Wake (Ctrl+L), Volume up (Ctrl+Up), Volume down
+(Ctrl+Down), Mute (Ctrl+M), Screenshot (Ctrl+S), Open screenshot folder, Pause (Ctrl+P),
+Shut down.
+<strong>Phone &gt; Auto-lock</strong> offers Never / 2 / 5 minutes.</li>
+<li><strong>View</strong> menu: Actual size, 75%, 50%, Fit to screen. The window can also be resized by
+dragging; the picture scales with it. It opens at a size that leaves part of the screen free.</li>
+<li><strong>Help</strong> menu: Website, Discord, Telegram, Report a problem, Check for updates, About.</li>
+<li>The status bar shows what iOS is doing ("iOS is starting", "Ready"), the result of an action
+(the volume level, where a screenshot was saved), install progress and plain failure
+reasons, and the current zoom.</li>
+</ul>
+</li>
+<li>New-version check: when the window opens it asks GitHub's public release list once whether a
+newer version exists and, if so, shows "Version X is available" as a link in the status bar.
+Help &gt; Check for updates does the same on demand. Nothing is sent except that request.</li>
+<li>Clean shutdown: closing the window asks, then shuts iOS down; so do Phone &gt; Shut down and
+<code>app\vphone.cmd -Stop</code> (about 20 seconds).</li>
+<li><strong>Speed: smooth to scroll, slow to open apps</strong>, and slow compared with a real phone:</li>
+</ul>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>iPhone 16 on the test machine</th>
+<th>Measured</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Start until the Home Screen process answers</td>
+<td>about 1 min 35 s; the very first start of a new phone took 12 to 14 minutes</td>
+</tr>
+<tr>
+<td>An app appears after the launch call</td>
+<td>about 3.5–5 s (Settings once 5.53 s)</td>
+</tr>
+<tr>
+<td>Scrolling in an open app</td>
+<td>about 70 frames/s</td>
+</tr>
+<tr>
+<td>osu! tutorial level, played by a script</td>
+<td>54 frames/s in the median second, 25 in the slowest</td>
+</tr>
+<tr>
+<td>Idle on the Home Screen</td>
+<td>0.4–0.6 host cores</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">App, scrolling and idle figures: six minutes after a start, with trimmed services and QEMU pinned to
+performance cores. The first minutes after a start are slower. The figures come from different 0.x
+versions; the method is in <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/benchmarks.md">docs/benchmarks.md</a>. The iPhone Duo is slower: its
+Home Screen process answered after 2 min to 2 min 15 s, and it needs about five minutes to settle. Its
+app and frame times have not been measured.</p>
+<p dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/images/home-weather.jpg"><img src="https://raw.githubusercontent.com/atomsprout/vphone-windows/HEAD/docs/images/home-weather.jpg" width="200" alt="Home screen with battery and Weather widget" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/images/weather.jpg"><img src="https://raw.githubusercontent.com/atomsprout/vphone-windows/HEAD/docs/images/weather.jpg" width="200" alt="Weather" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/images/video.jpg"><img src="https://raw.githubusercontent.com/atomsprout/vphone-windows/HEAD/docs/images/video.jpg" width="200" alt="Video in Safari" style="max-width: 100%;"></a>
+</p>
+<p dir="auto">Current measurements are in <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/benchmarks.md">docs/benchmarks.md</a>; the earlier log is in
+<a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/experiment-log.md">docs/experiment-log.md</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Games and apps</h2><a id="user-content-games-and-apps" class="anchor" aria-label="Permalink: Games and apps" href="#games-and-apps"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">See <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/compatibility.md">app and game compatibility</a> for the ten apps tried on the test
+machine. All installed. The Metal apps work as far as tested, including RetroArch through
+MoltenVK; OpenGL ES apps do not. The two SDL2 black screens likely have the same cause, but
+that is unconfirmed. From 0.3.0 the window automatically sets the launch watchdog scale to 10,
+from the phone's next start; osu! and RetroArch then start. One level of osu! was
+finished at about 54 frames/s, by a script moving the mouse. Keys and a controller can be bound to
+places on the screen (<a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/guide/game-controls.md">game controls</a>); no controller was tested.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Known limits</h2><a id="user-content-known-limits" class="anchor" aria-label="Permalink: Known limits" href="#known-limits"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>Sound is quiet.</strong> The volume is not tuned yet. <code>sound=off</code> on the machine turns the sound
+device off; <code>audiodev=&lt;id&gt;</code> picks a QEMU audio backend.</li>
+<li><strong>Camera opens but shows no picture.</strong> Nothing feeds it frames yet.</li>
+<li><strong>Slow for a few minutes after boot.</strong> iOS background services keep several cores busy; frame
+rates are roughly a third lower until they finish.</li>
+<li><strong>Location Services are off in a fresh image.</strong> Weather needs them on and a location set (see
+<code>app/vphoned.py location</code>), then its permission prompts answered once.</li>
+<li><strong>The installer has no phone image.</strong> It contains the emulator, not iOS. Making the image still
+needs WSL2 and a few hours.</li>
+<li><strong>The installer was tested on one machine only.</strong></li>
+<li><strong>The window is drawn by a helper process.</strong> If that helper is closed forcibly, the picture
+goes away while iOS keeps running. <code>vphone.cmd -Stop</code> still shuts it down cleanly.</li>
+<li><strong>No long-run stability testing.</strong></li>
+<li>The Windows code in the graphics libraries is new and only partly reviewed.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Controlling the phone from scripts</h2><a id="user-content-controlling-the-phone-from-scripts" class="anchor" aria-label="Permalink: Controlling the phone from scripts" href="#controlling-the-phone-from-scripts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">iOS in this image runs a control daemon (vphoned, from vphone-cli). QEMU exposes it on a local
+TCP port, and two small clients talk to it:</p>
+<ul dir="auto">
+<li><code>app\vphone-ctl.ps1</code> (no dependencies): <code>-Button home</code>, <code>-Unlock</code>, <code>-Clock</code>, <code>-Screenshot f.jpg</code>,
+<code>-Stop</code>, <code>-Rpc &lt;method&gt; -Params '&lt;json&gt;'</code>. <code>-Attend</code> and <code>-Bar</code> open the phone's window (menu
+bar, picture, status bar); the launcher uses them.</li>
+<li><code>app/vphoned.py</code> (Python): the same plus <code>location &lt;lat&gt; &lt;lon&gt;</code>, <code>top</code> (busiest processes inside
+iOS) and <code>methods</code> (everything the daemon offers).</li>
+</ul>
+<p dir="auto">The battery is set through QEMU's control socket, for example
+<code>qom-set /machine/battery charge 80</code> and <code>qom-set /machine/battery connected false</code>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Getting it running</h2><a id="user-content-getting-it-running" class="anchor" aria-label="Permalink: Getting it running" href="#getting-it-running"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Install and first start</h3><a id="user-content-install-and-first-start" class="anchor" aria-label="Permalink: Install and first start" href="#install-and-first-start"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">There are two parts: the app, which is a normal installer, and a <strong>phone folder</strong> with iOS in
+it, which you make once on your PC. The app does not ask for a firmware file and you never pick
+one by hand: the script that makes the phone folder downloads the right firmware from Apple.
+There is no ready-made phone folder to download, because it would contain Apple's iOS, which
+this project may not redistribute; see
+<a href="https://atomsprout.com/vphone-windows/docs/guide/why-no-phone-image" rel="nofollow">Why there is no ready-made phone</a>.</p>
+<p dir="auto"><strong>What you need:</strong> Windows 10/11 x64; a Vulkan graphics card with
+<code>VK_EXT_external_memory_host</code> (tested on NVIDIA only); 16 GB RAM or more; WSL2.
+For the phone-folder button, allow 150 GiB free on one drive during creation
+(80 GiB for its WSL environment and 70 GiB for the Windows phone destination). Windows 10 is unverified.</p>
+<p dir="auto"><strong>1. Install the app.</strong> Download <code>vphone-windows-&lt;version&gt;-setup.exe</code> from the
+<a href="https://github.com/atomsprout/vphone-windows/releases/latest">releases page</a> and run it. It is
+not code-signed, so SmartScreen warns: choose "More info", then "Run anyway". It installs for
+the current user, without administrator rights, to <code>%LOCALAPPDATA%\Programs\vphone-windows</code>,
+and adds Start-menu shortcuts ("vphone-windows", "Phones", README, Uninstall).</p>
+<p dir="auto"><strong>2. Make the phone folder.</strong> Install WSL2 if it is missing: in administrator
+PowerShell, run the following, then restart Windows.</p>
+<div class="highlight highlight-source-powershell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="wsl --install --no-distribution"><pre>wsl <span class="pl-k">--</span>install <span class="pl-k">--</span>no<span class="pl-k">-</span>distribution</pre></div>
+<p dir="auto">Open the app and click <strong>Make a phone folder...</strong>. Choose iPhone 16 or
+iPhone Duo and an empty Windows destination, and click <strong>Start</strong>. The maker creates its own Ubuntu 26.04 WSL2
+environment, <code>vphone-make</code>; your own Linux distributions need no setup and are
+not removed. The default destination is <code>%LOCALAPPDATA%\vphone-windows\phone</code>.
+The maker stops this project's leftover USB helpers across running WSL
+distributions because they share a kernel and network.</p>
+<p dir="auto">The default path downloads a prebuilt tools archive for Ubuntu 26.04 x86-64;
+nothing is compiled with a matching APFS module. Modules cover WSL kernels
+6.18.58.1, 6.18.54.1, 6.18.33.2, 6.6.114.1 and 6.6.87.2; otherwise setup builds
+one. The archive contains no Apple software and is built by <code>setup/prebuilt.sh</code>
+in the fork. <code>-Build</code> compiles instead. Firmware downloads total about 13.5 GB,
+plus Ubuntu and tools. Firmware is restored and patched on your machine.</p>
+<p dir="auto">The log shows progress. <strong>Cancel</strong> stops work; start again with the same
+destination to resume. Select <strong>Remove the build environment afterwards (frees about 60 GB)</strong>,
+or use <code>-RemoveDistro</code>, to remove <code>vphone-make</code> after a successful
+copy. The Windows phone remains. Without removal, the environment stays for reuse.</p>
+<p dir="auto"><strong>3. Open the phone.</strong> The maker copies and checks the phone, then selects it
+automatically. Keep <code>Disk.img</code> (64 GB logical size), <code>nvram.bin</code>, <code>ecid</code>,
+<code>config.plist</code>, <code>SEPStorage</code> and the boot ROMs together. The maker keeps the disk
+sparse, compares small files completely, and checks disk size and 256 sampled
+1 MB places. It does not compare the whole disk.</p>
+<p dir="auto">For manual WSL creation, disk space on separate drives, <code>-Distro</code>, <code>-Tools</code> and
+other options, see <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/guide/phone-folder.md">Make a phone folder</a> and
+<a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/command-line.md">Command line</a>. The <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/CHANGELOG.md">changelog</a> holds the
+0.4.0 verification record. Second-PC use, AMD/Intel GPUs, other CPUs and Windows
+10 remain unverified; the four non-current modules were built but not loaded.</p>
+<p dir="auto"><strong>4. Start.</strong> Open "vphone-windows" from the Start menu. The first time, a dialog asks for the
+phone folder: choose the folder that has
+<code>Disk.img</code> directly inside. The choice is remembered. The first start on Windows waits for iOS
+data preparation, then skips the setup assistant, and unlocks. A new phone locks itself after a
+minute; press Ctrl+H to unlock, or choose <strong>Phone &gt; Auto-lock &gt; Never</strong> once.
+In the 0.3.3 test (i9-14900F, NVIDIA, 2026-12-07), first start took about 13 minutes.
+Later starts of the tested phone take about a minute.</p>
+<p dir="auto"><strong>Every day.</strong> Start it from the Start menu. Click and drag with the mouse as a finger, type
+with the keyboard. The <strong>Phone</strong> menu has Home, Lock / Wake, volume, Screenshot and Shut down;
+<strong>Phone &gt; Auto-lock</strong> offers Never / 2 / 5 minutes and takes effect within about 20 seconds.
+<strong>Phone &gt; Background services &gt; Fewer (no Siri, Wallet, Find My, App Store...)</strong> applies the
+trimmed service profile, keeping Weather and <code>com.apple.generativeexperiencesd</code>; <strong>All</strong> restores
+disabled services. Both apply from the next start.
+<strong>View</strong> sets the window size. Closing the window asks, then shuts iOS down cleanly. To use
+another phone, choose <strong>Phone &gt; Switch phone...</strong> or run "Phones" from the Start menu; with several
+phones the app shows the list when it starts. One phone runs at a time. On an iPhone Duo,
+<strong>Phone &gt; Fold / Unfold</strong> (Ctrl+F) opens and closes it. From a terminal:
+<code>vphone.cmd -VM &lt;folder&gt;</code> and <code>vphone.cmd -Stop</code> in the install folder.</p>
+<p dir="auto"><strong>Move your phone.</strong> Choose <strong>Phone &gt; Export phone...</strong> and a new ZIP filename;
+the app shuts down before export. On another PC, install the emulator and choose
+<strong>Open an exported phone...</strong> on the first-start page, then an empty folder.
+For <code>vphone.cmd -VM FOLDER -Export FILE.zip</code>, stop the phone first.
+Exports contain Apple software and personal data and must not be shared or
+published. Opening on a second PC remains unverified. See <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/guide/move-to-another-pc.md">Move to another PC</a>.</p>
+<p dir="auto"><strong>Install an app.</strong> Choose <strong>Phone &gt; Install app...</strong>, or drag an <code>.ipa</code> onto the
+window. From a terminal in the install folder, run
+<code>python vphoned.py install APP.ipa</code>. Only app files that are not encrypted work.
+<strong>Phone &gt; Apps...</strong> lists installed apps and lets you remove them. Install progress and plain
+failure reasons appear in the status bar. Dropping a file on the phone picture and the Apps
+dialog are still untested by hand.</p>
+<p dir="auto"><strong>If it does not start</strong></p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"VM folder ... has no Disk.img" (or <code>nvram.bin</code>, <code>ecid</code>, <code>config.plist</code>)</td>
+<td>The wrong folder was chosen, or the copy was incomplete. Run "Phones" from the Start menu, choose "Add a phone folder..." and pick the folder that contains those files.</td>
+</tr>
+<tr>
+<td>"Stopped in recovery mode: this phone cannot start iOS"</td>
+<td>The phone's disk has no iOS that can start. Make the phone again with <strong>Install iOS again</strong> ticked; see <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/guide/troubleshooting.md#recovery-mode">recovery mode</a>.</td>
+</tr>
+<tr>
+<td>"already running"</td>
+<td>An earlier phone is still running. Use Phone &gt; Shut down, or <code>vphone.cmd -Stop</code>.</td>
+</tr>
+<tr>
+<td>The window stays black for more than a few minutes</td>
+<td>Look at <code>qemu.err.log</code> and <code>serial.log</code> in the phone folder. A graphics card or driver without <code>VK_EXT_external_memory_host</code> is the usual cause.</td>
+</tr>
+<tr>
+<td><code>setup.sh</code> fails building <code>linux-apfs-rw</code> with "No targets specified and no makefile found"</td>
+<td>Newer WSL can mount <code>/lib/modules/&lt;release&gt;/build</code> with only <code>include/</code> and no Makefile. Upstream checked only whether the directory exists; nothing was missing or deleted on the machine. Make a phone folder with <a href="https://github.com/atomsprout/vphone-linux/tree/vphone-windows">this project's fork</a>: it builds against Microsoft's kernel source when that Makefile is absent. The maker updates this project's fork and leaves an original checkout alone.</td>
+</tr>
+<tr>
+<td><code>create-vm.sh</code> stops at <code>prepare</code> with a GPU driver error ("cannot be extracted with a temporary VM yet" or "is incomplete or invalid")</td>
+<td>The vphone-linux checkout is too old, or the extracted driver folder is missing a file. Use this project's fork and update it; see <a href="https://atomsprout.com/vphone-windows/docs/guide/troubleshooting" rel="nofollow">Troubleshooting</a>.</td>
+</tr>
+<tr>
+<td>usbip is missing, or restore hangs with "Unable to send data to ASR"</td>
+<td>Update the fork and app. Setup now finds Ubuntu's usbip through the linux-tools symlink. The maker stops leftover USB helpers in all running WSL distributions; they share one network and kernel. See <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/guide/troubleshooting.md">Troubleshooting</a>.</td>
+</tr>
+<tr>
+<td>Anything else</td>
+<td>Ask on <a href="https://discord.gg/eGzEaP6TzR" rel="nofollow">Discord</a> or open an <a href="https://github.com/atomsprout/vphone-windows/issues">issue</a>, with those two log files.</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Once running, the app contacts GitHub once per start to check for a newer version (see
+<a href="#what-works">What works</a>). The source of the emulator and of the two graphics libraries is
+attached to each release as <code>&lt;component&gt;-&lt;version&gt;-source.tar.gz</code>.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Build from source</h3><a id="user-content-build-from-source" class="anchor" aria-label="Permalink: Build from source" href="#build-from-source"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The Windows sources are pinned submodules under <code>external/</code>; no patches are needed.
+Allow about <strong>7 GB for source plus build</strong> (excluding tools, packaging output and the phone
+image), and <strong>some tens of minutes the first time; later builds only redo what changed</strong>.
+The release build and installer were verified on Windows 11 on 2026-12-06.
+See <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/build.md">docs/build.md</a> for the full guide, options and troubleshooting.</p>
+<p dir="auto"><strong>1. Install tools.</strong> Install MSYS2 and Rust through Windows rustup, and install NSIS
+if you want an installer. Open <strong>MSYS2 CLANG64</strong> from the Start menu, not Git Bash
+or PowerShell. Run <code>pacman -Syu</code>, reopening CLANG64 and repeating if requested,
+then install the <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/build.md#step-1-install-tools">packages in step 1</a>. In CLANG64:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="export PATH=&quot;$(cygpath -u &quot;$USERPROFILE&quot;)/.cargo/bin:$PATH&quot;"><pre><span class="pl-k">export</span> PATH=<span class="pl-s"><span class="pl-pds">"</span><span class="pl-s"><span class="pl-pds">$(</span>cygpath -u <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$USERPROFILE</span><span class="pl-pds">"</span></span><span class="pl-pds">)</span></span>/.cargo/bin:<span class="pl-smi">$PATH</span><span class="pl-pds">"</span></span></pre></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="rustup toolchain install nightly-2026-11-03 --profile minimal"><pre>rustup toolchain install nightly-2026-11-03 --profile minimal</pre></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="rustup target add --toolchain nightly-2026-11-03 x86_64-pc-windows-gnullvm"><pre>rustup target add --toolchain nightly-2026-11-03 x86_64-pc-windows-gnullvm</pre></div>
+<p dir="auto">The prerequisite list has only been used on a machine that already had everything
+installed. If a step fails because a package is missing, open an
+<a href="https://github.com/atomsprout/vphone-windows/issues">issue</a> with the missing package name.</p>
+<p dir="auto"><strong>2. Get the source.</strong> In CLANG64, from the directory where you want the checkout:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="git clone https://github.com/atomsprout/vphone-windows.git"><pre>git clone https://github.com/atomsprout/vphone-windows.git</pre></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cd vphone-windows"><pre><span class="pl-c1">cd</span> vphone-windows</pre></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="git submodule update --init --depth 1"><pre>git submodule update --init --depth 1</pre></div>
+<p dir="auto"><strong>3. Build.</strong> At the repository root in CLANG64:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="bash build/build.sh"><pre>bash build/build.sh</pre></div>
+<p dir="auto">The result is <code>_work\out\qemu-release\qemu-system-aarch64.exe</code>.
+Use <code>--debug</code> for assertions, or <code>--out /d/builds/vphone</code> for another output directory.
+The output path must have no spaces and must be outside <code>external/</code>.</p>
+<p dir="auto"><strong>4. Run without installing.</strong> Open <strong>Windows PowerShell</strong>, change to the same repository
+root, and replace the example phone folder with yours:</p>
+<div class="highlight highlight-source-powershell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content=".\app\vphone.cmd -VM &quot;C:\vphone\ios27&quot;"><pre>.\app\<span class="pl-c1">vphone.cmd</span> <span class="pl-k">-</span>VM <span class="pl-s"><span class="pl-pds">"</span>C:\vphone\ios27<span class="pl-pds">"</span></span></pre></div>
+<p dir="auto">This uses the freshly built release executable. Building does not make a phone image;
+make it once in WSL2 using the <a href="#install-and-first-start">phone-folder guide</a>.</p>
+<p dir="auto"><strong>5. Make the installer.</strong> With NSIS installed, in <strong>Windows PowerShell</strong> at the repository
+root (set <code>MSYS2_ROOT</code> to your MSYS2 installation if it is not <code>D:\msys64</code>):</p>
+<div class="highlight highlight-source-powershell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="powershell -NoProfile -ExecutionPolicy Bypass -File installer\build.ps1"><pre>powershell <span class="pl-k">-</span>NoProfile <span class="pl-k">-</span>ExecutionPolicy Bypass <span class="pl-k">-</span>File installer\build.ps1</pre></div>
+<p dir="auto">The portable folder, installer and three source archives go under <code>dist/</code>; the version
+comes from <code>app/VERSION</code>. For custom or debug executables, pass <code>-Qemu</code> to the launcher
+and installer as described in the <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/build.md">full guide</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Repository layout</h2><a id="user-content-repository-layout" class="anchor" aria-label="Permalink: Repository layout" href="#repository-layout"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>app/</code></td>
+<td>Windows launcher (<code>vphone.cmd</code>, <code>vphone.ps1</code>), control tools (<code>vphone-ctl.ps1</code>, <code>vphoned.py</code>), packaging script (<code>package.ps1</code>)</td>
+</tr>
+<tr>
+<td><code>installer/</code></td>
+<td>NSIS installer script and build script</td>
+</tr>
+<tr>
+<td><code>build/</code></td>
+<td>Unified build script and build instructions</td>
+</tr>
+<tr>
+<td><code>external/</code></td>
+<td>Pinned atomsprout forks: vphone-linux, QEMU, reims-vgpu and metal2vulkan</td>
+</tr>
+<tr>
+<td><code>experiments/E-graphics-port</code></td>
+<td>Graphics port notes</td>
+</tr>
+<tr>
+<td><code>experiments/F-native-build</code></td>
+<td>Native QEMU build and audio notes</td>
+</tr>
+<tr>
+<td><code>experiments/G-vk-hostptr-probe</code></td>
+<td>Probe: importing shared-section memory into Vulkan</td>
+</tr>
+<tr>
+<td><code>tools/</code></td>
+<td>Benchmark (<code>bench.py</code>) and per-thread CPU use (<code>thread-cpu.ps1</code>)</td>
+</tr>
+<tr>
+<td><code>docs/experiment-log.md</code></td>
+<td>The experiment log: methods, measurements and conclusions</td>
+</tr>
+<tr>
+<td><code>docs/research-*.md</code></td>
+<td>Research notes and the early plan</td>
+</tr>
+<tr>
+<td><code>docs/</code></td>
+<td>Guides, reference, roadmap, licensing notes and images; index in <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/README.md">docs/README.md</a></td>
+</tr>
+<tr>
+<td><code>AGENTS.md</code></td>
+<td>Working rules for coding agents and contributors</td>
+</tr>
+<tr>
+<td><code>website/</code></td>
+<td>English Docusaurus site, home-page video, blog and site images; build guide in <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/site.md">docs/site.md</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Roadmap</h2><a id="user-content-roadmap" class="anchor" aria-label="Permalink: Roadmap" href="#roadmap"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The plan, with what is realistic and the open tasks for each version, is in
+<a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/ROADMAP.md">docs/ROADMAP.md</a>. The goals are speed, installing apps (done in 0.2), and games.</p>
+<ul dir="auto">
+<li><strong>0.3.3, done:</strong> clean-Ubuntu usbip and cross-distribution USB fixes, download and restore
+retries, Windows first-start flow, sparse copy checks and background-service menu. Creation
+verified through stopped and resumed runs on one machine.</li>
+<li><strong>0.3.2, done:</strong> fixes for making the phone on recent WSL; a first start that fails in WSL
+finishes on Windows; documentation site.</li>
+<li><strong>0.3.1, done:</strong> pinned forks, a unified Windows build, and matching packaging and launcher paths.</li>
+<li><strong>0.3.0, done:</strong> compatibility results, phone-folder button, install status, Auto-lock and
+automatic launch watchdog scale. At that release, only button steps 1–4 had been exercised.</li>
+<li><strong>0.4.1, done:</strong> Auto-lock stays as iOS has it; the status bar says how to unlock.</li>
+<li><strong>0.4.0, done:</strong> separate <code>vphone-make</code> WSL environment, prebuilt tools and kernel modules,
+export/import, and <a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/research-no-wsl.md">source-only no-WSL research</a>.
+Second-PC and other-hardware testing, signing and upstream offers remain open.
+Apple's firmware is downloaded and restored on your own machine.</li>
+<li><strong>0.5.0, done:</strong> the window no longer freezes while iOS is busy, Pause (Ctrl+P), a published
+profile of app launches, a profile-guided build of QEMU (no gain established) and prepared pipelines.</li>
+<li><strong>0.5.1, done:</strong> the phone starts on processors with fewer than eight usable threads, and SHA-256 uses
+the host's SHA instructions. Opening an app is not noticeably faster.</li>
+<li><strong>0.5.2, done:</strong> frame rate of osu! in play, landscape, key mapping and multi-touch. Controller
+support is in but was not tested with hardware.</li>
+<li><strong>0.5.3, done:</strong> choose iPhone 16 or iPhone Duo when making a phone, Fold / Unfold, a list of phones, and
+a resumed build that installs iOS again instead of ending in recovery mode.</li>
+<li><strong>0.5.4, done:</strong> a folded iPhone Duo's window is about half as wide as the unfolded one.</li>
+<li><strong>0.5.5, done:</strong> more PCs: a start failure on PCs that hand out low memory addresses is fixed, the app says
+why the emulator stopped, and the maker says when WSL did not install its Ubuntu. AMD graphics cards are
+still not known to work.</li>
+<li><strong>0.5.6, done:</strong> translated code comes in longer pieces: apps open about 7% sooner on an iPhone 16 and about
+9% on an iPhone Duo, on the test machine.</li>
+<li><strong>Next:</strong> 0.5.7 works on AMD graphics cards, failed phone creation, the iPhone Duo's stability and everyday faults
+(mute, Maps, sound, location), 0.5.8 on faster phone creation. iPad mini and more apps follow in a later
+0.5.x version, then Apple TV and OpenGL ES.</li>
+</ul>
+<p dir="auto">Not planned: Apple ID sign-in, the App Store and iMessage. A virtual phone does not pass
+Apple's device check and no workable route is known.</p>
+<p dir="auto">Installing is for app files that are not encrypted. App Store downloads are protected by
+FairPlay and this project does not remove that.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Legal</h2><a id="user-content-legal" class="anchor" aria-label="Permalink: Legal" href="#legal"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>No Apple files are distributed. Firmware is downloaded from Apple by the user.</li>
+<li>No App Store and no Apple ID sign-in.</li>
+<li>The code written for this repository is MIT-licensed (<a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/LICENSE">LICENSE</a>). Changes in the
+forks under <code>external/</code> keep those projects' licences; see
+<a href="https://github.com/atomsprout/vphone-windows/blob/HEAD/docs/LICENSING.md">docs/LICENSING.md</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Credits</h2><a id="user-content-credits" class="anchor" aria-label="Permalink: Credits" href="#credits"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">This builds directly on <a href="https://github.com/YahiaAngelo/vphone-linux">vphone-linux</a> and its QEMU
+fork, <a href="https://github.com/Lakr233/vphone-cli">vphone-cli</a>,
+<a href="https://github.com/steelbrain/reims-vgpu">reims-vgpu</a> and
+<a href="https://github.com/steelbrain/metal2vulkan">metal2vulkan</a>, and on QEMU.</p>
+<p dir="auto">Thanks to weishu (<a href="https://x.com/weishu1024" rel="nofollow">@weishu1024</a>) for the many discussions we had early on, and for the insights and ideas that came from our discussions.</p>
+<p dir="auto">Thanks to <a href="https://github.com/CLANKAK-DEV">CLANKAK-DEV</a> for <a href="https://github.com/atomsprout/vphone-windows/pull/4" data-hovercard-type="pull_request" data-hovercard-url="/atomsprout/vphone-windows/pull/4/hovercard">pull request 4</a>, and to <a href="https://github.com/reiasu2">reiasu2</a> for the detailed report in <a href="https://github.com/atomsprout/vphone-windows/issues/3" data-hovercard-type="issue" data-hovercard-url="/atomsprout/vphone-windows/issues/3/hovercard">issue 3</a> behind it. Together they led to the 0.5.1 fix for processors with fewer than eight usable threads.</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>

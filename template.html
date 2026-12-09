@@ -3,40 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Radar｜GitHub 熱門專案與 AI 新聞</title>
-<style>
-:root{--bg:#f6f4ef;--fg:#1d1d1b;--mute:#6b6860;--card:#fff;--line:#e3dfd5;--accent:#c2410c}
-@media (prefers-color-scheme:dark){:root{--bg:#141412;--fg:#ecebe6;--mute:#9a978e;--card:#1e1e1b;--line:#2e2d29;--accent:#fb923c}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
-header,main,footer{max-width:1100px;margin:0 auto;padding:0 20px}
-header{padding-top:48px;padding-bottom:24px;border-bottom:1px solid var(--line)}
-h1{margin:0;font-size:2.2rem;letter-spacing:-.02em}
-header p,.meta,footer{color:var(--mute);font-size:.9rem}
-h2{font-size:1.4rem;margin:40px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
-.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;color:inherit;text-decoration:none;transition:border-color .15s}
-.card:hover,.card:focus-visible{border-color:var(--accent)}
-.card h3{margin:4px 0 6px;font-size:1.05rem;word-break:break-all}
-.card p{margin:0;color:var(--mute);font-size:.92rem}
-ul{list-style:none;padding:0;margin:0}
-li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
-li a{color:var(--fg);text-decoration:none;font-weight:500}
-li a:hover,li a:focus-visible{color:var(--accent)}
-footer{padding:40px 20px}
-</style>
+<title>AI Radar｜本週 GitHub 熱門專案與 AI 新聞（每日更新）</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{SITE}}">
+<link rel="alternate" type="application/rss+xml" title="AI Radar" href="{{SITE}}feed.xml">
+<link rel="alternate" type="text/markdown" title="llms.txt" href="{{SITE}}llms.txt">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="AI Radar｜本週 GitHub 熱門專案與 AI 新聞">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{SITE}}">
+<meta property="og:image" content="{{SITE}}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#eef1f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1722" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<script type="application/ld+json">{{JSONLD}}</script>
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'">
+<script src="{{BASE}}site.js"></script>
+<link rel="stylesheet" href="{{BASE}}style.css">
 </head>
 <body>
-<header>
-<h1>AI Radar</h1>
-<p>每天自動整理：這週 GitHub 新專案星數排行，以及各大來源的 AI 新聞。更新於 {{UPDATED}}（台北時間）</p>
-</header>
-<main>
-<h2>本週 GitHub 熱門新專案</h2>
-<div class="grid">{{REPOS}}</div>
-<h2>AI 新聞</h2>
-<ul>{{NEWS}}</ul>
+<a class="skip" href="#repos">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="#repos">GitHub 專案</a><a href="#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main">
+<div class="wrap hero">
+  <div>
+    <h1>每天早上六點，<br>掃一遍 GitHub<br>和 AI 新聞</h1>
+    <p>這週有 <strong>{{REPO_N}}</strong> 個新專案衝上星數排行，今天收進 <strong>{{NEWS_N}}</strong> 則 AI 新聞。最後更新：<time datetime="{{UPDATED_ISO}}">{{UPDATED}}</time>（台北時間）。</p>
+    <p class="readout" id="readout" aria-live="polite">雷達上的亮點是本週前 12 名專案，越靠中心星數越多。</p>
+  </div>
+  <div class="scope" role="img" aria-label="本週前 12 名專案的雷達圖">
+    <div class="sweep"></div>
+    <svg viewBox="0 0 100 100">
+      <circle class="ring" cx="50" cy="50" r="15"/><circle class="ring" cx="50" cy="50" r="30"/><circle class="ring" cx="50" cy="50" r="46"/>
+      <line class="ring" x1="50" y1="2" x2="50" y2="98"/><line class="ring" x1="2" y1="50" x2="98" y2="50"/>
+      {{RADAR}}
+    </svg>
+  </div>
+</div>
+
+<section class="block" id="repos" aria-labelledby="h-repos"><div class="wrap">
+  <div class="head"><h2 id="h-repos">本週 GitHub 熱門新專案</h2><p>七天內建立的專案，依星數排序</p></div>
+  <div class="filters" role="group" aria-label="依程式語言篩選">{{LANGS}}</div>
+  <ol class="repos">{{REPOS}}</ol>
+  <p class="empty" id="repos-empty" hidden>這個語言目前沒有上榜專案，點「全部」看完整排行。</p>
+</div></section>
+
+<section class="block" id="news" aria-labelledby="h-news"><div class="wrap">
+  <div class="head"><h2 id="h-news">AI 新聞</h2><p>來自各家官方部落格與科技媒體，點標題看原文</p></div>
+  <div class="filters" role="group" aria-label="依來源篩選">{{SOURCES}}<input class="search" id="q" type="search" placeholder="搜尋標題，例如 Claude" aria-label="搜尋新聞標題"></div>
+  <div id="news-list">{{NEWS}}</div>
+  <p class="empty" id="news-empty" hidden>找不到符合的新聞，換個來源或清掉搜尋字。</p>
+</div></section>
 </main>
-<footer>資料來源：GitHub Search API、OpenAI、Google AI、Hugging Face、The Verge、TechCrunch、MIT Tech Review 的 RSS。</footer>
+
+<footer><div class="wrap">
+  <p>專案資料來自 GitHub Search API；新聞來自 OpenAI、Google AI、Hugging Face、The Verge、TechCrunch、MIT Tech Review 的公開 RSS。本站只整理標題與連結，內容版權屬原作者。</p>
+  <p>訂閱：<a href="feed.xml">RSS</a>　給 AI 讀的版本：<a href="llms.txt">llms.txt</a>　原始資料：<a href="data.json">data.json</a></p>
+</div></footer>
+
+
 </body>
 </html>
