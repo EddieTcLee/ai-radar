@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>anomalyco/tear：Deterministic simulation and model-based｜AI Radar</title>
+<meta name="description" content="anomalyco/tear：Deterministic simulation and model-based testing. Verify your code.（本週 GitHub 熱門新專案第 22 名，1,213 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/anomalyco--tear.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="anomalyco/tear｜AI Radar">
+<meta property="og:description" content="anomalyco/tear：Deterministic simulation and model-based testing. Verify your code.（本週 GitHub 熱門新專案第 22 名，1,213 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/anomalyco--tear.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/anomalyco/tear">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "anomalyco/tear", "description": "Deterministic simulation and model-based testing. Verify your code.", "url": "https://eddietclee.github.io/ai-radar/repo/anomalyco--tear.html", "codeRepository": "https://github.com/anomalyco/tear", "programmingLanguage": "TypeScript", "license": "MIT", "dateCreated": "2026-12-10", "keywords": ""}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "anomalyco/tear", "item": "https://eddietclee.github.io/ai-radar/repo/anomalyco--tear.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 22 名</p>
+  <h1>anomalyco/tear</h1>
+  <p class="lede">Deterministic simulation and model-based testing. Verify your code.</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>1,213</dd></div>
+    <div><dt>Fork</dt><dd>28</dd></div>
+    <div><dt>主要語言</dt><dd>TypeScript</dd></div>
+    <div><dt>授權</dt><dd>MIT</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-10">2026-12-10</time></dd></div>
+  </dl>
+  
+  <div class="actions"><a class="btn primary" href="https://github.com/anomalyco/tear" target="_blank" rel="noopener">到 GitHub 看原始碼</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><p align="center" dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/anomalyco/tear/blob/HEAD/brand/tear/sixy.png"><img src="https://raw.githubusercontent.com/anomalyco/tear/HEAD/brand/tear/sixy.png" width="256" alt="tear" style="max-width: 100%;"></a>
+</p>
+<div class="markdown-heading" dir="auto"><h1 align="center" class="heading-element" dir="auto">Tear</h1><a id="user-content-tear" class="anchor" aria-label="Permalink: Tear" href="#tear"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Paste this into your agent:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="Read https://raw.githubusercontent.com/anomalyco/tear/dev/skills/tear/SKILL.md and follow it. Look for bugs in this repo by writing Tear models. Only track state in a model when necessary; focus on writing quick models to find likely bugs."><pre lang="text" class="notranslate"><code>Read https://raw.githubusercontent.com/anomalyco/tear/dev/skills/tear/SKILL.md and follow it. Look for bugs in this repo by writing Tear models. Only track state in a model when necessary; focus on writing quick models to find likely bugs.
+</code></pre></div>
+<p dir="auto"><strong>tear</strong> is a toolkit for finding concurrency, state, and protocol bugs in real software—combining deterministic tests that drive real apps (one process, a whole system of apps, or a browser component) with native multi-language property-based testing.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">What you get</h2><a id="user-content-what-you-get" class="anchor" aria-label="Permalink: What you get" href="#what-you-get"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>Tests that drive your real app.</strong> You describe the actions a user or client can take, and tear runs them in thousands of orders against the real code, checking your invariants after every step. No mocks, except for outside services like an LLM or a payment API, which tear stands in for.</li>
+<li><strong>Concurrency on purpose.</strong> tear can run actions at the same time and choose the order of async tasks, so check-then-act races, lost updates and double claims show up in a test instead of in production.</li>
+<li><strong>Whole systems, deterministically.</strong> Run a client and a server, a browser and its backend, or Workers and Durable Objects together, with tear as their network, clock and scheduler. You can also let tear choose the order of statements against a real MySQL server.</li>
+<li><strong>Property tests in TypeScript, Rust and Swift.</strong> Generate inputs, check a rule, and run it all inside the test runner you already use (Bun, Vitest, Jest, <code>node:test</code>, <code>cargo test</code>, Swift Testing, XCTest). All three share one engine.</li>
+<li><strong>Shrinking.</strong> When something fails, tear cuts it down to the smallest input or the shortest sequence of steps that still fails, so you start debugging from something you can read.</li>
+<li><strong>Exact replay.</strong> Every failure comes with a <code>tpbt1_…</code> token. Paste it back in and you get the same failure on any machine, every time, until you fix it.</li>
+<li><strong>A replay viewer.</strong> Record a run and step through it with <code>tear view</code>: each action, reply and snapshot along the way. <code>tear view --explore</code> shows which paths were tried and which weren't.</li>
+<li><strong>Built for agents.</strong> tear ships an agent skill, so a coding agent can add a first test to your project, prove it catches a planted bug, and hand you the replay command.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Quickstart</h2><a id="user-content-quickstart" class="anchor" aria-label="Permalink: Quickstart" href="#quickstart"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">TypeScript</h3><a id="user-content-typescript" class="anchor" aria-label="Permalink: TypeScript" href="#typescript"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>Install.</strong> <code>@anomaly/tear</code> ships the <code>tear</code> CLI (the native binary for your OS and CPU is picked automatically) and the packages your tests import.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npm install --save-dev @anomaly/tear     # or: bun add -d / pnpm add -D / yarn add -D @anomaly/tear
+npm install --global @anomaly/tear       # optional: a global `tear` command"><pre>npm install --save-dev @anomaly/tear     <span class="pl-c"><span class="pl-c">#</span> or: bun add -d / pnpm add -D / yarn add -D @anomaly/tear</span>
+npm install --global @anomaly/tear       <span class="pl-c"><span class="pl-c">#</span> optional: a global `tear` command</span></pre></div>
+<p dir="auto"><strong>Write a test.</strong> Tests import from <code>@anomaly/tear/mbt</code>:</p>
+<div class="highlight highlight-source-ts notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="import { test, choice, expect, assert } from &quot;@anomaly/tear/mbt&quot;;"><pre><span class="pl-k">import</span> <span class="pl-kos">{</span> <span class="pl-s1">test</span><span class="pl-kos">,</span> <span class="pl-s1">choice</span><span class="pl-kos">,</span> <span class="pl-s1">expect</span><span class="pl-kos">,</span> <span class="pl-s1">assert</span> <span class="pl-kos">}</span> <span class="pl-k">from</span> <span class="pl-s">"@anomaly/tear/mbt"</span><span class="pl-kos">;</span></pre></div>
+<p dir="auto"><strong>Use it.</strong></p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npx tear init shop &amp;&amp; (cd shop &amp;&amp; npm install)    # scaffold a test with a planted bug
+npx tear test shop/shop.tear.ts --plant-bug       # find the bug: shrunk failure + replay command
+npx tear test shop/shop.tear.ts --replay &lt;token&gt;  # reproduce it exactly
+npx tear test shop/shop.tear.ts --fixed --runs 200
+npx tear test shop/shop.tear.ts --record rec &amp;&amp; npx tear view rec   # step through a recording
+npx tear view --explore shop/shop.tear.ts         # explore branches live"><pre>npx tear init shop <span class="pl-k">&amp;&amp;</span> (cd shop <span class="pl-k">&amp;&amp;</span> npm install)    <span class="pl-c"><span class="pl-c">#</span> scaffold a test with a planted bug</span>
+npx tear <span class="pl-c1">test</span> shop/shop.tear.ts --plant-bug       <span class="pl-c"><span class="pl-c">#</span> find the bug: shrunk failure + replay command</span>
+npx tear <span class="pl-c1">test</span> shop/shop.tear.ts --replay <span class="pl-k">&lt;</span>token<span class="pl-k">&gt;</span>  <span class="pl-c"><span class="pl-c">#</span> reproduce it exactly</span>
+npx tear <span class="pl-c1">test</span> shop/shop.tear.ts --fixed --runs 200
+npx tear <span class="pl-c1">test</span> shop/shop.tear.ts --record rec <span class="pl-k">&amp;&amp;</span> npx tear view rec   <span class="pl-c"><span class="pl-c">#</span> step through a recording</span>
+npx tear view --explore shop/shop.tear.ts         <span class="pl-c"><span class="pl-c">#</span> explore branches live</span></pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Rust</h3><a id="user-content-rust" class="anchor" aria-label="Permalink: Rust" href="#rust"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>Install.</strong></p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cargo install --locked --git https://github.com/anomalyco/tear tear-cli   # the tear CLI"><pre>cargo install --locked --git https://github.com/anomalyco/tear tear-cli   <span class="pl-c"><span class="pl-c">#</span> the tear CLI</span></pre></div>
+<p dir="auto">A Rust test is a binary using the <code>tear-host</code> crate (its <code>Test</code> trait and <code>serve_tests</code>):</p>
+<div class="highlight highlight-source-toml notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="[dependencies]
+tear-host = { git = &quot;https://github.com/anomalyco/tear&quot; }"><pre>[<span class="pl-en">dependencies</span>]
+<span class="pl-smi">tear-host</span> = { <span class="pl-smi">git</span> = <span class="pl-s"><span class="pl-pds">"</span>https://github.com/anomalyco/tear<span class="pl-pds">"</span></span> }</pre></div>
+<p dir="auto"><strong>Use it.</strong></p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="tear init my-test --kind host --lang rust     # scaffold a crate serving a test
+tear test my-test --plant-bug                 # tear builds the crate and runs it
+tear test my-test --replay &lt;token&gt;
+tear test my-test --fixed --runs 200"><pre>tear init my-test --kind host --lang rust     <span class="pl-c"><span class="pl-c">#</span> scaffold a crate serving a test</span>
+tear <span class="pl-c1">test</span> my-test --plant-bug                 <span class="pl-c"><span class="pl-c">#</span> tear builds the crate and runs it</span>
+tear <span class="pl-c1">test</span> my-test --replay <span class="pl-k">&lt;</span>token<span class="pl-k">&gt;</span>
+tear <span class="pl-c1">test</span> my-test --fixed --runs 200</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Swift</h3><a id="user-content-swift" class="anchor" aria-label="Permalink: Swift" href="#swift"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>Install.</strong> Add the package and depend on the <code>TearHost</code> product (and <code>TearPBT</code> for property tests). Releases are tagged <code>v&lt;version&gt;</code>; SwiftPM reads those as ordinary semantic versions, and a URL dependency's identity is the repository name, <code>tear</code>:</p>
+<div class="highlight highlight-source-swift notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="// Package.swift
+.package(url: &quot;https://github.com/anomalyco/tear&quot;, from: &quot;0.3.1&quot;),"><pre>// Package.swift
+<span class="pl-kos">.</span><span class="pl-en">package</span><span class="pl-kos">(</span><span class="pl-s1">url</span><span class="pl-kos">:</span> <span class="pl-s">"</span><span class="pl-s">https://github.com/anomalyco/tear</span><span class="pl-s">"</span><span class="pl-kos">,</span> <span class="pl-s1">from</span><span class="pl-kos">:</span> <span class="pl-s">"</span><span class="pl-s">0.3.1</span><span class="pl-s">"</span><span class="pl-kos">)</span><span class="pl-kos">,</span></pre></div>
+<p dir="auto">Then name that package in each product: <code>.product(name: "TearHost", package: "tear")</code>.</p>
+<p dir="auto">Install the <code>tear</code> CLI from npm or cargo:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npm install --global @anomaly/tear
+# or: cargo install --locked --git https://github.com/anomalyco/tear tear-cli"><pre>npm install --global @anomaly/tear
+<span class="pl-c"><span class="pl-c">#</span> or: cargo install --locked --git https://github.com/anomalyco/tear tear-cli</span></pre></div>
+<p dir="auto"><strong>Use it.</strong></p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="tear init my-test --kind host --lang swift    # scaffold a SwiftPM package serving a test
+(cd my-test &amp;&amp; swift build)
+tear test --host my-test/.build/debug/my-test --plant-bug
+tear test --host my-test/.build/debug/my-test --replay &lt;token&gt;"><pre>tear init my-test --kind host --lang swift    <span class="pl-c"><span class="pl-c">#</span> scaffold a SwiftPM package serving a test</span>
+(cd my-test <span class="pl-k">&amp;&amp;</span> swift build)
+tear <span class="pl-c1">test</span> --host my-test/.build/debug/my-test --plant-bug
+tear <span class="pl-c1">test</span> --host my-test/.build/debug/my-test --replay <span class="pl-k">&lt;</span>token<span class="pl-k">&gt;</span></pre></div>
+<p dir="auto">All commands print concise human-readable output on terminals and accept <code>--json</code> (plus <code>--out &lt;FILE&gt;</code>) for scripts. Exit codes are uniform: <strong><code>0</code> pass, <code>1</code> fail/counterexample, <code>2</code> bounded/inconclusive, <code>3</code> usage or infrastructure error</strong>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Agent skill</h2><a id="user-content-agent-skill" class="anchor" aria-label="Permalink: Agent skill" href="#agent-skill"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">tear ships an agent skill, <a href="https://github.com/anomalyco/tear/blob/HEAD/skills/tear/SKILL.md"><code>skills/tear</code></a>, that teaches coding agents (OpenCode, Claude Code, Codex, Cursor and others) how to write tear tests, run them, and read and replay failures.</p>
+<p dir="auto"><strong>With the <a href="https://skills.sh" rel="nofollow"><code>skills</code> CLI</a></strong> (works with most agents):</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npx skills add anomalyco/tear --skill tear -g"><pre>npx skills add anomalyco/tear --skill tear -g</pre></div>
+<p dir="auto"><strong>From the npm package or the CLI, with no checkout:</strong> <code>npx -y @anomaly/tear skill</code> prints the skill; save it where your agent loads skills, for example <code>.agents/skills/tear/SKILL.md</code>, <code>.claude/skills/tear/SKILL.md</code> or <code>.opencode/skills/tear/SKILL.md</code>:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npx -y @anomaly/tear skill &gt; .agents/skills/tear/SKILL.md"><pre>npx -y @anomaly/tear skill <span class="pl-k">&gt;</span> .agents/skills/tear/SKILL.md</pre></div>
+<p dir="auto">After <code>bun add -d @anomaly/tear</code> (or <code>npm install -D @anomaly/tear</code>), the same file is at <code>node_modules/@anomaly/tear/skills/tear/SKILL.md</code>.</p>
+<p dir="auto"><strong>OpenCode</strong> can load it straight from this repository, with no install: add the skills catalog to <code>opencode.json</code> (project or global):</p>
+<div class="highlight highlight-source-json-comments notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="{
+  &quot;$schema&quot;: &quot;https://opencode.ai/config.json&quot;,
+  &quot;skills&quot;: [&quot;https://raw.githubusercontent.com/anomalyco/tear/dev/skills/&quot;]
+}"><pre>{
+  <span class="pl-ent">"$schema"</span>: <span class="pl-s"><span class="pl-pds">"</span>https://opencode.ai/config.json<span class="pl-pds">"</span></span>,
+  <span class="pl-ent">"skills"</span>: [<span class="pl-s"><span class="pl-pds">"</span>https://raw.githubusercontent.com/anomalyco/tear/dev/skills/<span class="pl-pds">"</span></span>]
+}</pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Documentation</h2><a id="user-content-documentation" class="anchor" aria-label="Permalink: Documentation" href="#documentation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong><a href="https://github.com/anomalyco/tear/blob/HEAD/web/book/src/content/docs/">The tear book</a></strong> (not hosted yet; read it on GitHub) is the user documentation: choosing a layer, writing tests, deterministic systems, components, hosts, fake services, concurrency, failures, runs and replay, the viewer, property-based testing in <a href="https://github.com/anomalyco/tear/blob/HEAD/pbt/typescript/README.md">TypeScript</a>, <a href="https://github.com/anomalyco/tear/blob/HEAD/crates/tear-pbt/README.md">Rust</a> and <a href="https://github.com/anomalyco/tear/blob/HEAD/pbt/swift/README.md">Swift</a>, guides, and the CLI, host-protocol and Rust API references.</li>
+<li><strong><a href="https://github.com/anomalyco/tear/blob/HEAD/docs/README.md">Internal docs</a></strong> for working on tear: the <a href="https://github.com/anomalyco/tear/blob/HEAD/docs/architecture/overview.md">architecture overview</a>, design history and research in <a href="https://github.com/anomalyco/tear/blob/HEAD/docs/architecture/README.md"><code>docs/architecture/</code></a>, and plans in <a href="https://github.com/anomalyco/tear/blob/HEAD/docs/plans/README.md"><code>docs/plans/</code></a> (what's being built next, what's done, and what's deliberately not planned).</li>
+<li><strong><a href="https://github.com/anomalyco/tear/blob/HEAD/PRINCIPLES.md">Principles</a></strong>, the <strong><a href="https://github.com/anomalyco/tear/blob/HEAD/DETERMINISM.md">determinism boundary framework</a></strong> (deciding native Rings 0–2 vs. in-host Ring 3), and the <strong><a href="https://github.com/anomalyco/tear/blob/HEAD/AGENTS.md">contributor and agent guide</a></strong>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/anomalyco/tear/blob/HEAD/LICENSE">MIT</a>.</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>

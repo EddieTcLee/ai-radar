@@ -1,47 +1,78 @@
 # AI Radar
 
-> 每天台北時間早上六點更新：本週 GitHub 熱門新專案 30 個、今天 AI 新聞 23 則，來源包含 OpenAI、Google AI、Hugging Face、TechCrunch 等。
+> 每天台北時間早上六點更新：本週 GitHub 熱門新專案 30 個、今天 AI 新聞 18 則，來源包含 OpenAI、Google AI、Hugging Face、TechCrunch 等。
 
-更新時間：2026-12-10 18:16（台北）
+更新時間：2026-12-11 19:28（台北）
 
 ## 本週 GitHub 熱門新專案（依星數）
 
-1. [larpcity/larp](https://eddietclee.github.io/ai-radar/repo/larpcity--larp.html)：14,933 顆星，HLSL。larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
-2. [HKUDS/Game-Anything](https://eddietclee.github.io/ai-radar/repo/HKUDS--Game-Anything.html)：5,480 顆星，JavaScript。Game-Anything: Play Games. Learn Anything
-3. [RitOnchain/awesome-claude-trading](https://eddietclee.github.io/ai-radar/repo/RitOnchain--awesome-claude-trading.html)：4,048 顆星，Python。Curated list of awesome Claude trading resources.
-4. [tiann/iDroid](https://eddietclee.github.io/ai-radar/repo/tiann--iDroid.html)：3,087 顆星，C++。Open an app. You're in iOS.
-5. [MiniMax-AI/MFlashKV](https://eddietclee.github.io/ai-radar/repo/MiniMax-AI--MFlashKV.html)：2,763 顆星，C++。
-6. [Covex-Code/covex-neuron](https://eddietclee.github.io/ai-radar/repo/Covex-Code--covex-neuron.html)：2,582 顆星，Python。
-7. [xikhar/pixelcore](https://eddietclee.github.io/ai-radar/repo/xikhar--pixelcore.html)：2,332 顆星，JavaScript。An Agent Skill for making pixel art games and animations
-8. [sai2fast/zword](https://eddietclee.github.io/ai-radar/repo/sai2fast--zword.html)：1,974 顆星，Rust。The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
-9. [QwinkleTee/fastsh](https://eddietclee.github.io/ai-radar/repo/QwinkleTee--fastsh.html)：1,769 顆星，Rust。Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
-10. [atomsprout/vphone-windows](https://eddietclee.github.io/ai-radar/repo/atomsprout--vphone-windows.html)：1,683 顆星，Swift。Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
-11. [51bodila/quant-trading-math](https://eddietclee.github.io/ai-radar/repo/51bodila--quant-trading-math.html)：1,569 顆星，Python。The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
-12. [google-deepmind/formal-papers](https://eddietclee.github.io/ai-radar/repo/google-deepmind--formal-papers.html)：1,494 顆星，Lean。Open collection of machine-checked mathematical and computer science formalizations in Lean 4
-13. [datawhalechina/how-agentic](https://eddietclee.github.io/ai-radar/repo/datawhalechina--how-agentic.html)：1,441 顆星，Python。📚 《从零开始设计智能体》
-14. [liebridunin1973/meshmuse](https://eddietclee.github.io/ai-radar/repo/liebridunin1973--meshmuse.html)：1,421 顆星，未標語言。AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.
-15. [RX-003/g1-multiline-research](https://eddietclee.github.io/ai-radar/repo/RX-003--g1-multiline-research.html)：1,204 顆星，Python。Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单
-16. [shengshu-ai/Vidu-S3](https://eddietclee.github.io/ai-radar/repo/shengshu-ai--Vidu-S3.html)：1,181 顆星，Python。The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.
-17. [EL4CTEO/rust-blender-mcp](https://eddietclee.github.io/ai-radar/repo/EL4CTEO--rust-blender-mcp.html)：1,055 顆星，Rust。Blender MCP, in Rust. 20x faster tool calls.
-18. [Aditya1404Sal/wasmdroid](https://eddietclee.github.io/ai-radar/repo/Aditya1404Sal--wasmdroid.html)：1,029 顆星，JavaScript。📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.
-19. [BilibiliSponsorBlock/plugin](https://eddietclee.github.io/ai-radar/repo/BilibiliSponsorBlock--plugin.html)：1,021 顆星，TypeScript。小电视空降助手（Re 复活版？）
-20. [Misakago/langcore-live2d-studio](https://eddietclee.github.io/ai-radar/repo/Misakago--langcore-live2d-studio.html)：990 顆星，TypeScript。Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
-21. [DimitriFourny/vibeOS](https://eddietclee.github.io/ai-radar/repo/DimitriFourny--vibeOS.html)：981 顆星，Rust。From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.
-22. [sarvarbekabdupattoyev/dictator-win](https://eddietclee.github.io/ai-radar/repo/sarvarbekabdupattoyev--dictator-win.html)：821 顆星，Python。Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.
-23. [bunnymarcus/nano-banana-3-api](https://eddietclee.github.io/ai-radar/repo/bunnymarcus--nano-banana-3-api.html)：802 顆星，Python。🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.
-24. [aporiafox/AI-Xue](https://eddietclee.github.io/ai-radar/repo/aporiafox--AI-Xue.html)：792 顆星，Typst。Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.
-25. [facebookresearch/universal-brain](https://eddietclee.github.io/ai-radar/repo/facebookresearch--universal-brain.html)：786 顆星，Jupyter Notebook。Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
-26. [NVlabs/nanolize](https://eddietclee.github.io/ai-radar/repo/NVlabs--nanolize.html)：755 顆星，Python。Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
-27. [vercel-labs/tui](https://eddietclee.github.io/ai-radar/repo/vercel-labs--tui.html)：742 顆星，TypeScript。Fast terminal apps in TypeScript, compiled to native
-28. [onuncapca1973/patchmind-free-api-for-blender](https://eddietclee.github.io/ai-radar/repo/onuncapca1973--patchmind-free-api-for-blender.html)：714 顆星，未標語言。Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.
-29. [righrasliastif1987/quadsmith](https://eddietclee.github.io/ai-radar/repo/righrasliastif1987--quadsmith.html)：696 顆星，未標語言。<p align="center"<img src="docs/banner.png" alt="Quadsmith banner" width="100%"</p
-30. [bigedpauprof1983/commonvault](https://eddietclee.github.io/ai-radar/repo/bigedpauprof1983--commonvault.html)：679 顆星，未標語言。<p align="center"<img src="docs/banner.png" alt="Commonvault banner" width="100%"</p
+1. [larpcity/larp](https://eddietclee.github.io/ai-radar/repo/larpcity--larp.html)：15,844 顆星，HLSL。LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
+2. [tiann/iDroid](https://eddietclee.github.io/ai-radar/repo/tiann--iDroid.html)：6,546 顆星，C++。Open an app. You're in iOS.
+3. [HKUDS/Game-Anything](https://eddietclee.github.io/ai-radar/repo/HKUDS--Game-Anything.html)：6,049 顆星，JavaScript。Game-Anything: Play Games. Learn Anything
+4. [RitOnchain/awesome-claude-trading](https://eddietclee.github.io/ai-radar/repo/RitOnchain--awesome-claude-trading.html)：4,283 顆星，Python。Curated list of awesome Claude trading resources.
+5. [51bodila/quant-trading-math](https://eddietclee.github.io/ai-radar/repo/51bodila--quant-trading-math.html)：3,129 顆星，Python。The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
+6. [Covex-Code/covex-neuron](https://eddietclee.github.io/ai-radar/repo/Covex-Code--covex-neuron.html)：3,107 顆星，Python。Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
+7. [51bodila/all-uncensored-ai](https://eddietclee.github.io/ai-radar/repo/51bodila--all-uncensored-ai.html)：3,085 顆星，Python。Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+8. [MiniMax-AI/MFlashKV](https://eddietclee.github.io/ai-radar/repo/MiniMax-AI--MFlashKV.html)：2,952 顆星，C++。
+9. [sai2fast/zword](https://eddietclee.github.io/ai-radar/repo/sai2fast--zword.html)：2,387 顆星，Rust。The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+10. [Misakago/langcore-live2d-studio](https://eddietclee.github.io/ai-radar/repo/Misakago--langcore-live2d-studio.html)：2,319 顆星，TypeScript。Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
+11. [skuza-oss/vodka](https://eddietclee.github.io/ai-radar/repo/skuza-oss--vodka.html)：2,273 顆星，HLSL。VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+12. [QwenLM/Qwen-SVG](https://eddietclee.github.io/ai-radar/repo/QwenLM--Qwen-SVG.html)：2,205 顆星，未標語言。
+13. [QwinkleTee/fastsh](https://eddietclee.github.io/ai-radar/repo/QwinkleTee--fastsh.html)：1,942 顆星，Rust。Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
+14. [atomsprout/vphone-windows](https://eddietclee.github.io/ai-radar/repo/atomsprout--vphone-windows.html)：1,905 顆星，Swift。Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
+15. [google-deepmind/formal-papers](https://eddietclee.github.io/ai-radar/repo/google-deepmind--formal-papers.html)：1,494 顆星，Lean。Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+16. [liebridunin1973/meshmuse](https://eddietclee.github.io/ai-radar/repo/liebridunin1973--meshmuse.html)：1,430 顆星，未標語言。AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.
+17. [shengshu-ai/Vidu-S3](https://eddietclee.github.io/ai-radar/repo/shengshu-ai--Vidu-S3.html)：1,353 顆星，Python。The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.
+18. [anshpay/simbox](https://eddietclee.github.io/ai-radar/repo/anshpay--simbox.html)：1,293 顆星，Python。Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
+19. [Aditya1404Sal/wasmdroid](https://eddietclee.github.io/ai-radar/repo/Aditya1404Sal--wasmdroid.html)：1,266 顆星，JavaScript。📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.
+20. [facebookresearch/universal-brain](https://eddietclee.github.io/ai-radar/repo/facebookresearch--universal-brain.html)：1,255 顆星，Jupyter Notebook。Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
+21. [BilibiliSponsorBlock/plugin](https://eddietclee.github.io/ai-radar/repo/BilibiliSponsorBlock--plugin.html)：1,241 顆星，TypeScript。我将如闪电般空降！
+22. [anomalyco/tear](https://eddietclee.github.io/ai-radar/repo/anomalyco--tear.html)：1,213 顆星，TypeScript。Deterministic simulation and model-based testing. Verify your code.
+23. [RitOnchain/awesome-free-ai-apis](https://eddietclee.github.io/ai-radar/repo/RitOnchain--awesome-free-ai-apis.html)：809 顆星，Python。Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+24. [bunnymarcus/nano-banana-3-api](https://eddietclee.github.io/ai-radar/repo/bunnymarcus--nano-banana-3-api.html)：804 顆星，Python。🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.
+25. [vercel-labs/tui](https://eddietclee.github.io/ai-radar/repo/vercel-labs--tui.html)：792 顆星，TypeScript。Fast terminal apps in TypeScript, compiled to native
+26. [erkamyaman/sleepytoken](https://eddietclee.github.io/ai-radar/repo/erkamyaman--sleepytoken.html)：778 顆星，Rust。Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+27. [NVlabs/nanolize](https://eddietclee.github.io/ai-radar/repo/NVlabs--nanolize.html)：755 顆星，Python。Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
+28. [maobao-ai/banana3-25d-parallax](https://eddietclee.github.io/ai-radar/repo/maobao-ai--banana3-25d-parallax.html)：743 顆星，Python。Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)
+29. [onuncapca1973/patchmind-free-api-for-blender](https://eddietclee.github.io/ai-radar/repo/onuncapca1973--patchmind-free-api-for-blender.html)：715 顆星，未標語言。Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.
+30. [DominikScholz/walzer](https://eddietclee.github.io/ai-radar/repo/DominikScholz--walzer.html)：699 顆星，TypeScript。The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.
 
 ## 最新 AI 新聞
 
+- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)（TechCrunch，2026-12-11）
+- [After outcry, Chamberlain decides it doesn’t own your data](https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property)（The Verge，2026-12-11）
+- [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)（TechCrunch，2026-12-11）
+- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream)（Hugging Face，2026-12-11）
+- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)（TechCrunch，2026-12-10）
+- [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)（TechCrunch，2026-12-10）
+- [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)（Hugging Face，2026-12-10）
+- [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)（TechCrunch，2026-12-10）
+- [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)（Google AI，2026-12-10）
+- [Playground is expanding to more countries and languages around the world.](https://blog.google/innovation-and-ai/technology/ai/playground-expansion/)（Google AI，2026-12-10）
+- [Search Live adds new visual responses for your voice conversations.](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/)（Google AI，2026-12-10）
+- [The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)（The Verge，2026-12-10）
+- [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)（TechCrunch，2026-12-10）
+- [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)（The Verge，2026-12-10）
+- [Our work with the Farm Bureau to support U.S. farmers](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/)（Google AI，2026-12-10）
+- [Muse now integrates with Adobe, HubSpot, and more business platforms](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/)（TechCrunch，2026-12-10）
+- [Sunflower’s AI email app is designed to make your inbox a calmer place](https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/)（TechCrunch，2026-12-10）
+- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)（Hugging Face，2026-12-10）
+- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing)（OpenAI，2026-12-10）
+- [Nscale’s Anthropic data center on hold as Nvidia’s austerity bites](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)（TechCrunch，2026-12-10）
+- [Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model)（The Verge，2026-12-10）
+- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)（OpenAI，2026-12-10）
+- [Palantir alums hit $1.35B valuation betting on what AI coding tools miss](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)（TechCrunch，2026-12-10）
+- [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)（The Verge，2026-12-10）
+- [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information)（OpenAI，2026-12-10）
+- [Meet the man who designed Anthropic’s wild corporate structure](https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei)（The Verge，2026-12-10）
 - [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)（Hugging Face，2026-12-10）
+- [I wore Google’s trendy new AI glasses for a week](https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on)（The Verge，2026-12-10）
+- [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)（OpenAI，2026-12-10）
 - [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)（TechCrunch，2026-12-10）
 - [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)（TechCrunch，2026-12-10）
+- [Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages)（Hugging Face，2026-12-10）
+- [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech)（Hugging Face，2026-12-10）
+- [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office)（Hugging Face，2026-12-10）
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)（Google AI，2026-12-09）
 - [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)（TechCrunch，2026-12-09）
 - [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)（TechCrunch，2026-12-09）
@@ -58,37 +89,6 @@
 - [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)（Hugging Face，2026-12-09）
 - [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/)（Google AI，2026-12-09）
 - [Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses](https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/)（TechCrunch，2026-12-09）
-- [Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot](https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/)（TechCrunch，2026-12-09）
-- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)（OpenAI，2026-12-09）
-- [AgentPhone raises $4.5M to give AI agents their own phone numbers](https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/)（TechCrunch，2026-12-09）
-- [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)（MIT Tech Review，2026-12-09）
-- [Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/)（TechCrunch，2026-12-09）
-- [Fraud prevention as a catalyst for growth](https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/)（MIT Tech Review，2026-12-09）
-- [This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too](https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/)（TechCrunch，2026-12-09）
-- [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare)（The Verge，2026-12-09）
-- [The transition to post-quantum cryptography is urgent but confusing](https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing)（The Verge，2026-12-09）
-- [Reflection Robotics’ new model aims to one-shot electronics manufacturing](https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/)（TechCrunch，2026-12-09）
-- [Google is rolling out its Gemini AI agent for work](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis)（The Verge，2026-12-09）
-- [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)（OpenAI，2026-12-09）
-- [Universe](https://openai.com/index/universe)（OpenAI，2026-12-09）
-- [#Exploration: A study of count-based exploration for deep reinforcement learning](https://openai.com/index/exploration)（OpenAI，2026-12-09）
-- [OpenAI and Microsoft](https://openai.com/index/openai-and-microsoft)（OpenAI，2026-12-09）
-- [On the quantitative analysis of decoder-based generative models](https://openai.com/index/on-the-quantitative-analysis-of-decoder-based-generative-models)（OpenAI，2026-12-09）
-- [A connection between generative adversarial networks, inverse reinforcement learning, and energy-based models](https://openai.com/index/a-connection-between-generative-adversarial-networks-inverse-reinforcement-learning-and-energy-based-models)（OpenAI，2026-12-09）
-- [RL²: Fast reinforcement learning via slow reinforcement learning](https://openai.com/index/rl2)（OpenAI，2026-12-09）
-- [Variational lossy autoencoder](https://openai.com/index/variational-lossy-autoencoder)（OpenAI，2026-12-09）
-- [Extensions and limitations of the neural GPU](https://openai.com/index/extensions-and-limitations-of-the-neural-gpu)（OpenAI，2026-12-09）
-- [Semi-supervised knowledge transfer for deep learning from private training data](https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data)（OpenAI，2026-12-09）
-- [Report from the self-organizing conference](https://openai.com/index/report-from-the-self-organizing-conference)（OpenAI，2026-12-09）
-- [Transfer from simulation to real world through learning deep inverse dynamics model](https://openai.com/index/transfer-from-simulation-to-real-world-through-learning-deep-inverse-dynamics-model)（OpenAI，2026-12-09）
-- [Infrastructure for deep learning](https://openai.com/index/infrastructure-for-deep-learning)（OpenAI，2026-12-09）
-- [Machine Learning Unconference](https://openai.com/index/machine-learning-unconference)（OpenAI，2026-12-09）
-- [Team update](https://openai.com/index/team-update-august)（OpenAI，2026-12-09）
-- [Special projects](https://openai.com/index/special-projects)（OpenAI，2026-12-09）
-- [Concrete AI safety problems](https://openai.com/index/concrete-ai-safety-problems)（OpenAI，2026-12-09）
-- [OpenAI technical goals](https://openai.com/index/openai-technical-goals)（OpenAI，2026-12-09）
-- [Generative models](https://openai.com/index/generative-models)（OpenAI，2026-12-09）
-- [Adversarial training methods for semi-supervised text classification](https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification)（OpenAI，2026-12-09）
 
 ## 機器可讀資料
 
