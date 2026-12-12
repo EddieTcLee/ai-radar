@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>weightspacelabs/theta：Theta - a foundation model of neural net｜AI Radar</title>
+<meta name="description" content="weightspacelabs/theta：Theta - a foundation model of neural networks（本週 GitHub 熱門新專案第 30 名，688 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/weightspacelabs--theta.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="weightspacelabs/theta｜AI Radar">
+<meta property="og:description" content="weightspacelabs/theta：Theta - a foundation model of neural networks（本週 GitHub 熱門新專案第 30 名，688 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/weightspacelabs--theta.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/weightspacelabs/theta">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "weightspacelabs/theta", "description": "Theta - a foundation model of neural networks", "url": "https://eddietclee.github.io/ai-radar/repo/weightspacelabs--theta.html", "codeRepository": "https://github.com/weightspacelabs/theta", "programmingLanguage": "Python", "license": "MIT", "dateCreated": "2026-12-08", "keywords": "hugginface, latent-space, transformers, weight-space-learning, weight-space-programming"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "weightspacelabs/theta", "item": "https://eddietclee.github.io/ai-radar/repo/weightspacelabs--theta.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 30 名</p>
+  <h1>weightspacelabs/theta</h1>
+  <p class="lede">Theta - a foundation model of neural networks</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>688</dd></div>
+    <div><dt>Fork</dt><dd>74</dd></div>
+    <div><dt>主要語言</dt><dd>Python</dd></div>
+    <div><dt>授權</dt><dd>MIT</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-08">2026-12-08</time></dd></div>
+  </dl>
+  <div class="topics"><span>hugginface</span><span>latent-space</span><span>transformers</span><span>weight-space-learning</span><span>weight-space-programming</span></div>
+  <div class="actions"><a class="btn primary" href="https://github.com/weightspacelabs/theta" target="_blank" rel="noopener">到 GitHub 看原始碼</a><a class="btn" href="#" target="_blank" rel="noopener">專案官網</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div align="center" dir="auto">
+<div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Theta</h1><a id="user-content-theta" class="anchor" aria-label="Permalink: Theta" href="#theta"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>A foundation model of neural networks</strong></p>
+<p dir="auto">Encode model weights into a compact, differentiable latent space—and decode them back into functional networks.</p>
+<p dir="auto"><a href="https://weightspacelabs.ai/theta/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=theta-release" rel="nofollow">Blog</a> · <a href="https://huggingface.co/collections/weightspacelabs/theta" rel="nofollow">Models</a> · <a href="https://github.com/weightspacelabs/theta/blob/HEAD/notebooks/quickstart.ipynb">Quickstart</a></p>
+<p dir="auto"><a href="https://pypi.org/project/wsl-theta/" rel="nofollow"><img src="https://camo.githubusercontent.com/6c099f89cb25cc27f7a5c71bad323e93c1291f459baae38a008fd43919f8313d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507950492d77736c2d2d74686574612d626c7565" alt="PyPI" data-canonical-src="https://img.shields.io/badge/PyPI-wsl--theta-blue" style="max-width: 100%;"></a>
+<a href="https://pypi.org/project/wsl-theta/" rel="nofollow"><img src="https://camo.githubusercontent.com/9d294d713c3b88013dadbb4e728c30ec91839ac5bd41fe2e86c3c1a1cdeff046/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d332e31302532422d626c7565" alt="Python 3.10+" data-canonical-src="https://img.shields.io/badge/Python-3.10%2B-blue" style="max-width: 100%;"></a>
+<a href="https://github.com/weightspacelabs/theta/actions/workflows/tests.yml"><img src="https://github.com/weightspacelabs/theta/actions/workflows/tests.yml/badge.svg" alt="Tests" style="max-width: 100%;"></a>
+<a href="https://github.com/weightspacelabs/theta/blob/HEAD/LICENSE"><img src="https://camo.githubusercontent.com/c23127b34e5bdde22436e60aa41ec5fd4410967d31caefaa1ab8227d2af8dfe0/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c6963656e73652d4d49542d677265656e2e737667" alt="License: MIT" data-canonical-src="https://img.shields.io/badge/License-MIT-green.svg" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://huggingface.co/weightspacelabs/theta-200M" rel="nofollow"><img src="https://camo.githubusercontent.com/1b7b4d7f1e8cf94e5afc680114b06ce1bd2981093ad5376b45cece5e553ddd63/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2546302539462541342539372d54686574612532303230304d2d79656c6c6f77" alt="Theta 200M on Hugging Face" data-canonical-src="https://img.shields.io/badge/%F0%9F%A4%97-Theta%20200M-yellow" style="max-width: 100%;"></a>
+<a href="https://huggingface.co/weightspacelabs/theta-1B" rel="nofollow"><img src="https://camo.githubusercontent.com/be532f78b5e68c0a5bf85f3124c1f5b924a2d0620f368a21fcb86ff72b0fabb1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2546302539462541342539372d546865746125323031422d79656c6c6f77" alt="Theta 1B on Hugging Face" data-canonical-src="https://img.shields.io/badge/%F0%9F%A4%97-Theta%201B-yellow" style="max-width: 100%;"></a>
+<a href="https://huggingface.co/weightspacelabs/theta-3B" rel="nofollow"><img src="https://camo.githubusercontent.com/7146b49796ec9d8d0609aa5206c2622814707e3899a986ce8c9f5f6ca4f2a4ac/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2546302539462541342539372d546865746125323033422d79656c6c6f77" alt="Theta 3B on Hugging Face" data-canonical-src="https://img.shields.io/badge/%F0%9F%A4%97-Theta%203B-yellow" style="max-width: 100%;"></a></p>
+</div>
+<hr>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/weightspacelabs/theta/blob/HEAD/docs/assets/fig3_architecture.png"><img src="https://raw.githubusercontent.com/weightspacelabs/theta/HEAD/docs/assets/fig3_architecture.png" alt="Theta's architecture and the two signals that condition it" style="max-width: 100%;"></a></p>
+<p dir="auto"><em>A conditional VAE architecture of Theta. See <a href="https://weightspacelabs.ai/theta/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=theta-release" rel="nofollow">blog</a> for details.</em></p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Why weight space?</h2><a id="user-content-why-weight-space" class="anchor" aria-label="Permalink: Why weight space?" href="#why-weight-space"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Today's neural networks learn from text, images, or code.
+<strong>Theta</strong> learns from the networks themselves by encoding and decoding model weights directly.
+Its largest checkpoint is a <a href="https://huggingface.co/weightspacelabs/theta-3B" rel="nofollow">3B-parameter transformer</a>
+trained on <strong>50,000 open-weight models</strong>, curated from more than 3.2 million models on <a href="https://huggingface.co/" rel="nofollow">Hugging Face</a>.
+It compresses models into a compact latent space where they can be compared, refined, and optimized.
+Despite being trained only to reconstruct weights (not functions of weights),
+Theta already shows useful capabilities: related models fall together in the latent space; an ImageNet ResNet-50 reaches <strong>60.4% top-1 accuracy</strong> after reconstruction and <strong>67.4%</strong> after 10 refinement steps (original: 76.3%); and a small CIFAR-10 CNN reaches 66% test accuracy in <strong>2.8× fewer steps</strong> than Adam on its weights.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/weightspacelabs/theta/blob/HEAD/docs/assets/tldr_panels_0.5x.gif"><img src="https://raw.githubusercontent.com/weightspacelabs/theta/HEAD/docs/assets/tldr_panels_0.5x.gif" alt="What Theta can do today" data-animated-image="" style="max-width: 100%;"></a></p>
+<p dir="auto"><em>What Theta can do today.
+The diagram on the right shows CIFAR-10 test accuracy curves for one representative seed.
+Vertical markers show when each run crosses 66%.
+The 2.8× result is the median over 10 seeds;
+See the <a href="https://weightspacelabs.ai/theta/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=theta-release#res-lopt" rel="nofollow">blog post's experiment details</a>.</em></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Results</h2><a id="user-content-results" class="anchor" aria-label="Permalink: Results" href="#results"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Model</th>
+<th align="right">Reconstruction, top-1 ↑</th>
+<th align="right">After 10 refinement steps, top-1 ↑</th>
+<th align="right">Latent optimization, speedup over Adam ↑</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://huggingface.co/weightspacelabs/theta-200M" rel="nofollow"><img src="https://camo.githubusercontent.com/e347ab0fca47690d826bf88e2b0f7c60ae350af7700988a30df3599369cd8119/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2546302539462541342539372d74686574612d2d3230304d2d79656c6c6f77" alt="Theta 200M on Hugging Face" data-canonical-src="https://img.shields.io/badge/%F0%9F%A4%97-theta--200M-yellow" style="max-width: 100%;"></a></td>
+<td align="right">37.9%</td>
+<td align="right">44.6%</td>
+<td align="right">1.33×</td>
+</tr>
+<tr>
+<td><a href="https://huggingface.co/weightspacelabs/theta-1B" rel="nofollow"><img src="https://camo.githubusercontent.com/346cfef0242436589ac7a87170c21985ec8fc72ec9fe58ced00de783bc73c419/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2546302539462541342539372d74686574612d2d31422d79656c6c6f77" alt="Theta 1B on Hugging Face" data-canonical-src="https://img.shields.io/badge/%F0%9F%A4%97-theta--1B-yellow" style="max-width: 100%;"></a></td>
+<td align="right">47.7%</td>
+<td align="right">55.1%</td>
+<td align="right">1.23×</td>
+</tr>
+<tr>
+<td><a href="https://huggingface.co/weightspacelabs/theta-3B" rel="nofollow"><img src="https://camo.githubusercontent.com/74edcbd6cf533091bee71c66538e5a8d8b7c20e2e1ed566ceec7fdc6203e5126/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2546302539462541342539372d74686574612d2d33422d79656c6c6f77" alt="Theta 3B on Hugging Face" data-canonical-src="https://img.shields.io/badge/%F0%9F%A4%97-theta--3B-yellow" style="max-width: 100%;"></a></td>
+<td align="right"><strong>55.0%</strong></td>
+<td align="right"><strong>65.3%</strong></td>
+<td align="right"><strong>1.46×</strong></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Reconstruction: average top-1 accuracy of 6 networks decoded from Theta's latents (originals: 77.7%), before and after 10 latent refinement steps. Latent optimization: fewer steps to the same test accuracy than Adam on the weights, geometric mean over a CIFAR-10 CNN, a tiny ViT, and a Higgs MLP.
+Details in the <a href="https://weightspacelabs.ai/theta/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=theta-release" rel="nofollow">blog post</a>.</p>
+<details>
+<summary>Per network: reconstruction and refinement</summary>
+<p dir="auto">Top-1 accuracy from the encoder latents → after 10 refinement steps ("unseen": from our model zoos, not in Theta's training collection).</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Network</th>
+<th align="right">Original</th>
+<th align="right">Theta-200M</th>
+<th align="right">Theta-1B</th>
+<th align="right">Theta-3B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ResNet-18, CIFAR-10 (unseen)</td>
+<td align="right">86.3%</td>
+<td align="right">79.0 → 80.6%</td>
+<td align="right">82.0 → 82.7%</td>
+<td align="right">83.0 → 84.4%</td>
+</tr>
+<tr>
+<td>ResNet-18, CIFAR-100 (unseen)</td>
+<td align="right">69.6%</td>
+<td align="right">59.1 → 63.2%</td>
+<td align="right">58.2 → 65.9%</td>
+<td align="right">60.3 → 65.4%</td>
+</tr>
+<tr>
+<td>ViT-S, CIFAR-10 (unseen)</td>
+<td align="right">85.1%</td>
+<td align="right">39.2 → 60.9%</td>
+<td align="right">64.1 → 74.7%</td>
+<td align="right">73.3 → 81.8%</td>
+</tr>
+<tr>
+<td>ResNet-18, ImageNet</td>
+<td align="right">69.7%</td>
+<td align="right">34.0 → 42.6%</td>
+<td align="right">45.8 → 54.1%</td>
+<td align="right">52.3 → 62.4%</td>
+</tr>
+<tr>
+<td>ResNet-50, ImageNet</td>
+<td align="right">76.3%</td>
+<td align="right">16.2 → 19.9%</td>
+<td align="right">35.8 → 52.7%</td>
+<td align="right">60.4 → 67.4%</td>
+</tr>
+<tr>
+<td>ViT-S, ImageNet</td>
+<td align="right">79.4%</td>
+<td align="right">0.1 → 0.1%</td>
+<td align="right">0.3 → 0.6%</td>
+<td align="right">0.8 → 30.6%</td>
+</tr>
+<tr>
+<td><strong>Average</strong></td>
+<td align="right"><strong>77.7%</strong></td>
+<td align="right"><strong>37.9 → 44.6%</strong></td>
+<td align="right"><strong>47.7 → 55.1%</strong></td>
+<td align="right"><strong>55.0 → 65.3%</strong></td>
+</tr>
+<tr>
+<td>GPT-2 (6 layers × 128), LM1B: next-token loss ↓</td>
+<td align="right">4.75</td>
+<td align="right">7.69 → 6.28</td>
+<td align="right">7.55 → 6.21</td>
+<td align="right">6.49 → 5.75</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+</details>
+<details>
+<summary>Per task: latent optimization</summary>
+<p dir="auto">Steps to reach the same test accuracy (median of 10 seeds) and the speedup over Adam on the weights. Plain latent optimization, without the shell constraint.</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Task</th>
+<th align="right">Adam</th>
+<th align="right">Theta-200M</th>
+<th align="right">Theta-1B</th>
+<th align="right">Theta-3B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CIFAR-10 CNN (66% test accuracy)</td>
+<td align="right">7,934</td>
+<td align="right">3,534 (2.25×)</td>
+<td align="right">5,037 (1.58×)</td>
+<td align="right">3,766 (2.11×)</td>
+</tr>
+<tr>
+<td>Tiny ViT, CIFAR-10</td>
+<td align="right">3,060</td>
+<td align="right">2,860 (1.07×)</td>
+<td align="right">3,150 (0.97×)</td>
+<td align="right">2,540 (1.20×)</td>
+</tr>
+<tr>
+<td>Higgs MLP</td>
+<td align="right">1,730</td>
+<td align="right">1,780 (0.97×)</td>
+<td align="right">1,430 (1.21×)</td>
+<td align="right">1,400 (1.24×)</td>
+</tr>
+<tr>
+<td><strong>Geometric mean</strong></td>
+<td align="right"></td>
+<td align="right"><strong>1.33×</strong></td>
+<td align="right"><strong>1.23×</strong></td>
+<td align="right"><strong>1.46×</strong></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">On the CNN, Adam is at the published learning rate of the NiNo setup; on the other tasks, Adam is tuned. With the shell constraint, Theta-200M trains the CNN in 2,822 steps (2.81×).</p>
+</details>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Installation</h2><a id="user-content-installation" class="anchor" aria-label="Permalink: Installation" href="#installation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="pip install wsl-theta"><pre>pip install wsl-theta</pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Quickstart Guide</h2><a id="user-content-quickstart-guide" class="anchor" aria-label="Permalink: Quickstart Guide" href="#quickstart-guide"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Encode and decode</h3><a id="user-content-encode-and-decode" class="anchor" aria-label="Permalink: Encode and decode" href="#encode-and-decode"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Use Theta to obtain an embedding for a PyTorch model and decode it back into a PyTorch model.</p>
+<p dir="auto">Example roundtrip using a ViT (see <a href="https://github.com/weightspacelabs/theta/blob/HEAD/notebooks/quickstart.ipynb">the full example</a>):</p>
+<p dir="auto"><a href="https://colab.research.google.com/github/weightspacelabs/theta/blob/main/notebooks/quickstart.ipynb" rel="nofollow"><img src="https://camo.githubusercontent.com/bc9ece8f645afd1edbf69b3006353a59d93a267f24f566f7acf1460df39061bb/68747470733a2f2f636f6c61622e72657365617263682e676f6f676c652e636f6d2f6173736574732f636f6c61622d62616467652e737667" alt="Open In Colab" data-canonical-src="https://colab.research.google.com/assets/colab-badge.svg" style="max-width: 100%;"></a></p>
+<div class="highlight highlight-source-python notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="from theta import WeightSpacePipeline
+from torchvision.models import VisionTransformer
+
+
+def make_model() -&gt; VisionTransformer:
+    return VisionTransformer(
+        image_size=32,
+        patch_size=4,
+        num_layers=12,
+        num_heads=6,
+        hidden_dim=384,
+        mlp_dim=1536,
+        num_classes=10,
+    ).eval()
+
+
+pipeline = WeightSpacePipeline.from_pretrained(
+    &quot;weightspacelabs/theta-200M&quot;
+).to(&quot;cuda&quot;)
+
+input_model = make_model()
+encoded = pipeline.encode(input_model)
+decoded = pipeline.decode(encoded)
+state_dict = decoded.state_dict
+
+reconstructed_model = make_model()
+reconstructed_model.load_state_dict(state_dict)"><pre><span class="pl-k">from</span> <span class="pl-s1">theta</span> <span class="pl-k">import</span> <span class="pl-v">WeightSpacePipeline</span>
+<span class="pl-k">from</span> <span class="pl-s1">torchvision</span>.<span class="pl-s1">models</span> <span class="pl-k">import</span> <span class="pl-v">VisionTransformer</span>
+
+
+<span class="pl-k">def</span> <span class="pl-en">make_model</span>() <span class="pl-c1">-&gt;</span> <span class="pl-smi">VisionTransformer</span>:
+    <span class="pl-k">return</span> <span class="pl-en">VisionTransformer</span>(
+        <span class="pl-s1">image_size</span><span class="pl-c1">=</span><span class="pl-c1">32</span>,
+        <span class="pl-s1">patch_size</span><span class="pl-c1">=</span><span class="pl-c1">4</span>,
+        <span class="pl-s1">num_layers</span><span class="pl-c1">=</span><span class="pl-c1">12</span>,
+        <span class="pl-s1">num_heads</span><span class="pl-c1">=</span><span class="pl-c1">6</span>,
+        <span class="pl-s1">hidden_dim</span><span class="pl-c1">=</span><span class="pl-c1">384</span>,
+        <span class="pl-s1">mlp_dim</span><span class="pl-c1">=</span><span class="pl-c1">1536</span>,
+        <span class="pl-s1">num_classes</span><span class="pl-c1">=</span><span class="pl-c1">10</span>,
+    ).<span class="pl-c1">eval</span>()
+
+
+<span class="pl-s1">pipeline</span> <span class="pl-c1">=</span> <span class="pl-v">WeightSpacePipeline</span>.<span class="pl-c1">from_pretrained</span>(
+    <span class="pl-s">"weightspacelabs/theta-200M"</span>
+).<span class="pl-c1">to</span>(<span class="pl-s">"cuda"</span>)
+
+<span class="pl-s1">input_model</span> <span class="pl-c1">=</span> <span class="pl-en">make_model</span>()
+<span class="pl-s1">encoded</span> <span class="pl-c1">=</span> <span class="pl-s1">pipeline</span>.<span class="pl-c1">encode</span>(<span class="pl-s1">input_model</span>)
+<span class="pl-s1">decoded</span> <span class="pl-c1">=</span> <span class="pl-s1">pipeline</span>.<span class="pl-c1">decode</span>(<span class="pl-s1">encoded</span>)
+<span class="pl-s1">state_dict</span> <span class="pl-c1">=</span> <span class="pl-s1">decoded</span>.<span class="pl-c1">state_dict</span>
+
+<span class="pl-s1">reconstructed_model</span> <span class="pl-c1">=</span> <span class="pl-en">make_model</span>()
+<span class="pl-s1">reconstructed_model</span>.<span class="pl-c1">load_state_dict</span>(<span class="pl-s1">state_dict</span>)</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">LAPE and description conditioning</h3><a id="user-content-lape-and-description-conditioning" class="anchor" aria-label="Permalink: LAPE and description conditioning" href="#lape-and-description-conditioning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">LAPE provides layer-level context for custom architectures and a description guides the decoder toward the model's intended task and behavior. If omitted, the checkpoint's learned null description is used.</p>
+<p dir="auto">Each signal must be a finite 1D tensor with at least 512 values. Theta normalizes the first 512, so full 4096-dimensional <code>Qwen/Qwen3-Embedding-8B</code> outputs can be passed directly.</p>
+<div class="highlight highlight-source-python notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="encoded = pipeline.encode(input_model, lape=lape)
+decoded = pipeline.decode(encoded, lape=lape, description=description)"><pre><span class="pl-s1">encoded</span> <span class="pl-c1">=</span> <span class="pl-s1">pipeline</span>.<span class="pl-c1">encode</span>(<span class="pl-s1">input_model</span>, <span class="pl-s1">lape</span><span class="pl-c1">=</span><span class="pl-s1">lape</span>)
+<span class="pl-s1">decoded</span> <span class="pl-c1">=</span> <span class="pl-s1">pipeline</span>.<span class="pl-c1">decode</span>(<span class="pl-s1">encoded</span>, <span class="pl-s1">lape</span><span class="pl-c1">=</span><span class="pl-s1">lape</span>, <span class="pl-s1">description</span><span class="pl-c1">=</span><span class="pl-s1">description</span>)</pre></div>
+<p dir="auto">For custom architectures, <code>lape</code> maps every floating-point, non-empty state-dict key to a vector generated from its exact key and shape with Theta's LAPE prompt. Reuse the dictionary for encoding and decoding. The <a href="https://github.com/weightspacelabs/theta/blob/HEAD/notebooks/quickstart.ipynb">quickstart</a> demonstrates text descriptions and custom LAPE through Hugging Face inference (<code>HF_TOKEN</code> required).</p>
+<p dir="auto">LAPE embeddings are resolved in priority order:</p>
+<ul dir="auto">
+<li>An explicit <code>lape=</code> dictionary.</li>
+<li>The checkpoint's bundled store, searched by exact tensor name and shape.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Save and load a pipeline locally</h3><a id="user-content-save-and-load-a-pipeline-locally" class="anchor" aria-label="Permalink: Save and load a pipeline locally" href="#save-and-load-a-pipeline-locally"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-python notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="pipeline.save_pretrained(&quot;theta-pipeline&quot;)
+pipeline = WeightSpacePipeline.from_pretrained(&quot;theta-pipeline&quot;).to(&quot;cuda&quot;)"><pre><span class="pl-s1">pipeline</span>.<span class="pl-c1">save_pretrained</span>(<span class="pl-s">"theta-pipeline"</span>)
+<span class="pl-s1">pipeline</span> <span class="pl-c1">=</span> <span class="pl-v">WeightSpacePipeline</span>.<span class="pl-c1">from_pretrained</span>(<span class="pl-s">"theta-pipeline"</span>).<span class="pl-c1">to</span>(<span class="pl-s">"cuda"</span>)</pre></div>
+<p dir="auto">Local loading reads the model and bundled LAPE store directly from the saved directory without contacting the Hub.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Load the core model with Transformers</h3><a id="user-content-load-the-core-model-with-transformers" class="anchor" aria-label="Permalink: Load the core model with Transformers" href="#load-the-core-model-with-transformers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-python notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="from theta import ThetaModel
+
+model = ThetaModel.from_pretrained(&quot;weightspacelabs/theta-3B&quot;)"><pre><span class="pl-k">from</span> <span class="pl-s1">theta</span> <span class="pl-k">import</span> <span class="pl-v">ThetaModel</span>
+
+<span class="pl-s1">model</span> <span class="pl-c1">=</span> <span class="pl-v">ThetaModel</span>.<span class="pl-c1">from_pretrained</span>(<span class="pl-s">"weightspacelabs/theta-3B"</span>)</pre></div>
+<p dir="auto"><code>ThetaModel</code> selects the checkpoint's <code>model</code> subfolder automatically. For a standalone model directory, pass <code>subfolder=""</code>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Experiment demos</h2><a id="user-content-experiment-demos" class="anchor" aria-label="Permalink: Experiment demos" href="#experiment-demos"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The <a href="https://github.com/weightspacelabs/theta/blob/HEAD/notebooks/"><code>notebooks/</code></a> directory contains runnable experiments from the <a href="https://weightspacelabs.ai/theta/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=theta-release" rel="nofollow">blog</a>:</p>
+<ul dir="auto">
+<li><a href="https://github.com/weightspacelabs/theta/blob/HEAD/notebooks/embed.ipynb">Embed.ipynb</a> for <code>5.1 Embedding models</code>, including <a href="https://huggingface.co/datasets/weightspacelabs/theta-embeddings" rel="nofollow">50k model embeddings</a> · <a href="https://colab.research.google.com/github/weightspacelabs/theta/blob/main/notebooks/embed.ipynb" rel="nofollow"><img src="https://camo.githubusercontent.com/bc9ece8f645afd1edbf69b3006353a59d93a267f24f566f7acf1460df39061bb/68747470733a2f2f636f6c61622e72657365617263682e676f6f676c652e636f6d2f6173736574732f636f6c61622d62616467652e737667" alt="Open In Colab" data-canonical-src="https://colab.research.google.com/assets/colab-badge.svg" style="max-width: 100%;"></a></li>
+<li><a href="https://github.com/weightspacelabs/theta/blob/HEAD/notebooks/refine.ipynb">Refine.ipynb</a> for <code>5.2 Reconstruction</code> and <code>5.3 Latent refinement</code> · <a href="https://colab.research.google.com/github/weightspacelabs/theta/blob/main/notebooks/refine.ipynb" rel="nofollow"><img src="https://camo.githubusercontent.com/bc9ece8f645afd1edbf69b3006353a59d93a267f24f566f7acf1460df39061bb/68747470733a2f2f636f6c61622e72657365617263682e676f6f676c652e636f6d2f6173736574732f636f6c61622d62616467652e737667" alt="Open In Colab" data-canonical-src="https://colab.research.google.com/assets/colab-badge.svg" style="max-width: 100%;"></a></li>
+<li><a href="https://github.com/weightspacelabs/theta/blob/HEAD/notebooks/train.ipynb">Train.ipynb</a> for <code>5.4 Latent optimization</code> · <a href="https://colab.research.google.com/github/weightspacelabs/theta/blob/main/notebooks/train.ipynb" rel="nofollow"><img src="https://camo.githubusercontent.com/bc9ece8f645afd1edbf69b3006353a59d93a267f24f566f7acf1460df39061bb/68747470733a2f2f636f6c61622e72657365617263682e676f6f676c652e636f6d2f6173736574732f636f6c61622d62616467652e737667" alt="Open In Colab" data-canonical-src="https://colab.research.google.com/assets/colab-badge.svg" style="max-width: 100%;"></a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Evaluation model zoss</h2><a id="user-content-evaluation-model-zoss" class="anchor" aria-label="Permalink: Evaluation model zoss" href="#evaluation-model-zoss"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">We release our evaluation model zoos on <a href="https://huggingface.co/collections/weightspacelabs/eval-model-zoos" rel="nofollow">Hugging Face</a>,
+so that every result can be reproduced.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Related work</h2><a id="user-content-related-work" class="anchor" aria-label="Permalink: Related work" href="#related-work"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://arxiv.org/abs/2406.09997" rel="nofollow"><img src="https://camo.githubusercontent.com/2685c126bd9e027817d44e21d05720d4cfff448dcb3cbdedeea4dcddaccbdc07/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f53414e452d53636825433325424372686f6c742532306574253230616c2e2d6233316231622e737667" alt="SANE — Schürholt et al." data-canonical-src="https://img.shields.io/badge/SANE-Sch%C3%BCrholt%20et%20al.-b31b1b.svg" style="max-width: 100%;"></a>
+<a href="https://arxiv.org/abs/2510.02096" rel="nofollow"><img src="https://camo.githubusercontent.com/f809c35b90d5df41fdb7c95990ce07b4310c698d3435cacf7f940c91f40dc412/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f48756767696e6753414e452d46616c6b2532306574253230616c2e2d6233316231622e737667" alt="HuggingSANE — Falk et al." data-canonical-src="https://img.shields.io/badge/HuggingSANE-Falk%20et%20al.-b31b1b.svg" style="max-width: 100%;"></a>
+<a href="https://arxiv.org/abs/2603.23408" rel="nofollow"><img src="https://camo.githubusercontent.com/7101b1bbf149bf9d63b2af972ae10a2cc3ca58d6faaef7e8e08d46204f4b5ed0/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f47656f53414e452d48616e6e612532306574253230616c2e2d6233316231622e737667" alt="GeoSANE — Hanna et al." data-canonical-src="https://img.shields.io/badge/GeoSANE-Hanna%20et%20al.-b31b1b.svg" style="max-width: 100%;"></a>
+<a href="https://arxiv.org/abs/2607.03551" rel="nofollow"><img src="https://camo.githubusercontent.com/370212c949de33e8907db9320067efbb5f85a364e38d931740ada4f3be42deae/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f576569676874434c49502d4173656661772532306574253230616c2e2d6233316231622e737667" alt="WeightCLIP — Asefaw et al." data-canonical-src="https://img.shields.io/badge/WeightCLIP-Asefaw%20et%20al.-b31b1b.svg" style="max-width: 100%;"></a>
+<a href="https://arxiv.org/abs/2409.04434" rel="nofollow"><img src="https://camo.githubusercontent.com/2848903f222622166da140edef36339832bb09d28183bbea92ada9d3e2d5232a/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e694e6f2d4b6e79617a65762532306574253230616c2e2d6233316231622e737667" alt="NiNo — Knyazev et al." data-canonical-src="https://img.shields.io/badge/NiNo-Knyazev%20et%20al.-b31b1b.svg" style="max-width: 100%;"></a>
+<a href="https://arxiv.org/abs/2303.04143" rel="nofollow"><img src="https://camo.githubusercontent.com/f86a512c7095cc8f7d8f66a1476b73d31edd76947c82358dd7d57052c0129244/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f47484e2d2d332d4b6e79617a65762532306574253230616c2e2d6233316231622e737667" alt="GHN-3 — Knyazev et al." data-canonical-src="https://img.shields.io/badge/GHN--3-Knyazev%20et%20al.-b31b1b.svg" style="max-width: 100%;"></a>
+<a href="https://openreview.net/forum?id=r2QmG8OjJ9" rel="nofollow"><img src="https://camo.githubusercontent.com/1b4443b805d7a5f65eed58905a024e333268c17ffd993abe66a1f3516fd7d01b/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f57534c25323042656e63686d61726b696e672d4e6575724950532d626c75652e737667" alt="Weight Space Learning needs to unify benchmarking!" data-canonical-src="https://img.shields.io/badge/WSL%20Benchmarking-NeurIPS-blue.svg" style="max-width: 100%;"></a>
+<a href="https://arxiv.org/abs/2603.10090" rel="nofollow"><img src="https://camo.githubusercontent.com/723af7e8aa1a73553dd90bdae8269f759201b9fe6136f879231f4345b51b91a6/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f57534c2532305375727665792d48616e2532306574253230616c2e2d6233316231622e737667" alt="A Survey of Weight Space Learning — Han et al." data-canonical-src="https://img.shields.io/badge/WSL%20Survey-Han%20et%20al.-b31b1b.svg" style="max-width: 100%;"></a>
+<a href="https://github.com/Zehong-Wang/Awesome-Weight-Space-Learning"><img src="https://camo.githubusercontent.com/85a2709e48c9219b99853eae2dceda10b8790a42470852d60909ad24c1063e51/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f417765736f6d6525323057534c2d4769744875622d626c75652e737667" alt="Awesome Weight Space Learning" data-canonical-src="https://img.shields.io/badge/Awesome%20WSL-GitHub-blue.svg" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Citation</h2><a id="user-content-citation" class="anchor" aria-label="Permalink: Citation" href="#citation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-text-bibtex notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="@article{wsl2026theta,
+  author = {Knyazev, Boris and Lutz, Urban and Falk, Damian and Jin, David and Asefaw, Aron and Meynent, L{\'e}o and Gr{\&quot;a}vinghoff, Moritz and Ettling, Tobias and Tzevelekakis, Konstantinos and St{\&quot;a}deli, Rico and Borth, Damian},
+  title = {Theta: A Foundation Model of Neural Networks},
+  journal = {Weight Space Labs: Blog},
+  year = {2026},
+  note = {https://weightspacelabs.ai/theta/}
+}"><pre><span class="pl-k">@article</span>{<span class="pl-en">wsl2026theta</span>,
+  <span class="pl-s">author</span> = <span class="pl-s"><span class="pl-pds">{</span>Knyazev, Boris and Lutz, Urban and Falk, Damian and Jin, David and Asefaw, Aron and Meynent, L{\'e}o and Gr{\"a}vinghoff, Moritz and Ettling, Tobias and Tzevelekakis, Konstantinos and St{\"a}deli, Rico and Borth, Damian<span class="pl-pds">}</span></span>,
+  <span class="pl-s">title</span> = <span class="pl-s"><span class="pl-pds">{</span>Theta: A Foundation Model of Neural Networks<span class="pl-pds">}</span></span>,
+  <span class="pl-s">journal</span> = <span class="pl-s"><span class="pl-pds">{</span>Weight Space Labs: Blog<span class="pl-pds">}</span></span>,
+  <span class="pl-s">year</span> = <span class="pl-s"><span class="pl-pds">{</span>2026<span class="pl-pds">}</span></span>,
+  <span class="pl-s">note</span> = <span class="pl-s"><span class="pl-pds">{</span>https://weightspacelabs.ai/theta/<span class="pl-pds">}</span></span>
+}</pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contributing</h2><a id="user-content-contributing" class="anchor" aria-label="Permalink: Contributing" href="#contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Pull requests and github issues are welcome. For major changes, please open an issue first to discuss what you would like to change.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Code is released under the <a href="https://github.com/weightspacelabs/theta/blob/HEAD/LICENSE">MIT License</a>. Check the individual model cards for checkpoint-specific terms and notices.</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>
