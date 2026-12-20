@@ -1,44 +1,50 @@
 # AI Radar
 
-> 每天台北時間早上六點更新：本週 GitHub 熱門新專案 30 個、今天 AI 新聞 7 則，來源包含 OpenAI、Google AI、Hugging Face、TechCrunch 等。
+> 每天台北時間早上六點更新：本週 GitHub 熱門新專案 30 個、今天 AI 新聞 3 則，來源包含 OpenAI、Google AI、Hugging Face、TechCrunch 等。
 
-更新時間：2026-12-19 09:06（台北）
+更新時間：2026-12-20 08:37（台北）
 
 ## 本週 GitHub 熱門新專案（依星數）
 
-1. [walidboulanouar/freefall](https://eddietclee.github.io/ai-radar/repo/walidboulanouar--freefall.html)：30,685 顆星，Python。The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-2. [anthropics/rattle](https://eddietclee.github.io/ai-radar/repo/anthropics--rattle.html)：8,768 顆星，Rust。
-3. [saadkamal/opensky](https://eddietclee.github.io/ai-radar/repo/saadkamal--opensky.html)：5,690 顆星，JavaScript。The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
-4. [lymvista/DeskDive](https://eddietclee.github.io/ai-radar/repo/lymvista--DeskDive.html)：3,324 顆星，Rust。Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-5. [jonathanmuller/NoModem](https://eddietclee.github.io/ai-radar/repo/jonathanmuller--NoModem.html)：2,429 顆星，C。LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
-6. [anomalyco/blood](https://eddietclee.github.io/ai-radar/repo/anomalyco--blood.html)：2,389 顆星，未標語言。A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
-7. [azakhary/humanoit](https://eddietclee.github.io/ai-radar/repo/azakhary--humanoit.html)：2,201 顆星，JavaScript。Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
-8. [SirilLM/siri-llm](https://eddietclee.github.io/ai-radar/repo/SirilLM--siri-llm.html)：2,037 顆星，JavaScript。Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
-9. [nexu-io/opentv](https://eddietclee.github.io/ai-radar/repo/nexu-io--opentv.html)：1,468 顆星，TypeScript。🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
-10. [MeshInfiltratorGuide/Lossless-Scaling-2026](https://eddietclee.github.io/ai-radar/repo/MeshInfiltratorGuide--Lossless-Scaling-2026.html)：1,452 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-11. [MeshInfiltratorGuide/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/MeshInfiltratorGuide--Lossless-Scaling-Desktop.html)：1,361 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-12. [huami1314/Facet](https://eddietclee.github.io/ai-radar/repo/huami1314--Facet.html)：1,270 顆星，Swift。iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)
+1. [walidboulanouar/freefall](https://eddietclee.github.io/ai-radar/repo/walidboulanouar--freefall.html)：33,807 顆星，Python。The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+2. [anthropics/rattle](https://eddietclee.github.io/ai-radar/repo/anthropics--rattle.html)：20,955 顆星，Rust。
+3. [saadkamal/opensky](https://eddietclee.github.io/ai-radar/repo/saadkamal--opensky.html)：6,197 顆星，JavaScript。The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
+4. [jonathanmuller/NoModem](https://eddietclee.github.io/ai-radar/repo/jonathanmuller--NoModem.html)：5,438 顆星，C。LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+5. [azakhary/humanoit](https://eddietclee.github.io/ai-radar/repo/azakhary--humanoit.html)：4,141 顆星，JavaScript。Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
+6. [lymvista/DeskDive](https://eddietclee.github.io/ai-radar/repo/lymvista--DeskDive.html)：4,005 顆星，Rust。Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+7. [SirilLM/siri-llm](https://eddietclee.github.io/ai-radar/repo/SirilLM--siri-llm.html)：2,245 顆星，JavaScript。Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+8. [the-shop/mitnc](https://eddietclee.github.io/ai-radar/repo/the-shop--mitnc.html)：1,687 顆星，未標語言。MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+9. [nexu-io/opentv](https://eddietclee.github.io/ai-radar/repo/nexu-io--opentv.html)：1,621 顆星，TypeScript。🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
+10. [stefaniaeth2/uncensored-ai-photo-video-generator](https://eddietclee.github.io/ai-radar/repo/stefaniaeth2--uncensored-ai-photo-video-generator.html)：1,442 顆星，未標語言。Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com
+11. [51bodila/101-percent-of-astra-6.3](https://eddietclee.github.io/ai-radar/repo/51bodila--101-percent-of-astra-6.3.html)：1,275 顆星，PowerShell。unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install
+12. [Bndrwe/bob](https://eddietclee.github.io/ai-radar/repo/Bndrwe--bob.html)：1,220 顆星，Python。3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.
 13. [cayden970207/nb3-pixel-character-craft](https://eddietclee.github.io/ai-radar/repo/cayden970207--nb3-pixel-character-craft.html)：1,182 顆星，Python。Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
-14. [zhenbai123/GPT-code-video-skills](https://eddietclee.github.io/ai-radar/repo/zhenbai123--GPT-code-video-skills.html)：1,075 顆星，Python。GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
-15. [51bodila/101-percent-of-astra-6.3](https://eddietclee.github.io/ai-radar/repo/51bodila--101-percent-of-astra-6.3.html)：1,006 顆星，PowerShell。unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install
-16. [stefaniaeth2/uncensored-ai-photo-video-generator](https://eddietclee.github.io/ai-radar/repo/stefaniaeth2--uncensored-ai-photo-video-generator.html)：958 顆星，未標語言。Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com
-17. [TiElixir/blender-anything](https://eddietclee.github.io/ai-radar/repo/TiElixir--blender-anything.html)：892 顆星，Python。Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
-18. [hejingzhouai/geminidock](https://eddietclee.github.io/ai-radar/repo/hejingzhouai--geminidock.html)：888 顆星，Python。GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
-19. [xzx34/PaperDraw](https://eddietclee.github.io/ai-radar/repo/xzx34--PaperDraw.html)：876 顆星，Python。PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex
-20. [yushu-ing/MacOverseas](https://eddietclee.github.io/ai-radar/repo/yushu-ing--MacOverseas.html)：872 顆星，Swift。【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）
-21. [lovisdotio/cloud-lab](https://eddietclee.github.io/ai-radar/repo/lovisdotio--cloud-lab.html)：867 顆星，JavaScript。Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.
-22. [vanwayplus/open_solved_jepa](https://eddietclee.github.io/ai-radar/repo/vanwayplus--open_solved_jepa.html)：855 顆星，Python。Open 'Solved JEPA'
-23. [11charts/11charts-app](https://eddietclee.github.io/ai-radar/repo/11charts--11charts-app.html)：832 顆星，未標語言。Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.
-24. [Exploit-Garbage/Plumb](https://eddietclee.github.io/ai-radar/repo/Exploit-Garbage--Plumb.html)：818 顆星，Python。Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
-25. [MURAD135/AgeBloom](https://eddietclee.github.io/ai-radar/repo/MURAD135--AgeBloom.html)：810 顆星，HTML。A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.
-26. [web-casa/divemakeup](https://eddietclee.github.io/ai-radar/repo/web-casa--divemakeup.html)：767 顆星，Go。Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
-27. [IA-pour-adultes/ai-best-video-tool](https://eddietclee.github.io/ai-radar/repo/IA-pour-adultes--ai-best-video-tool.html)：755 顆星，未標語言。Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git
-28. [huizhi-ai/AI-IAM](https://eddietclee.github.io/ai-radar/repo/huizhi-ai--AI-IAM.html)：754 顆星，Java。Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
-29. [naklecha/caramel-2](https://eddietclee.github.io/ai-radar/repo/naklecha--caramel-2.html)：750 顆星，Python。Caramel-2, a voice model that runs on your MacBook
-30. [IdentityCop/car-negotiation-skill](https://eddietclee.github.io/ai-radar/repo/IdentityCop--car-negotiation-skill.html)：749 顆星，未標語言。
+14. [yushu-ing/MacOverseas](https://eddietclee.github.io/ai-radar/repo/yushu-ing--MacOverseas.html)：1,111 顆星，Swift。【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）
+15. [emberian/swarmholler](https://eddietclee.github.io/ai-radar/repo/emberian--swarmholler.html)：1,079 顆星，Python。Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.
+16. [web-casa/divemakeup](https://eddietclee.github.io/ai-radar/repo/web-casa--divemakeup.html)：1,040 顆星，Go。Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
+17. [TiElixir/blender-anything](https://eddietclee.github.io/ai-radar/repo/TiElixir--blender-anything.html)：1,024 顆星，Python。Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
+18. [IA-pour-adultes/ai-best-video-tool](https://eddietclee.github.io/ai-radar/repo/IA-pour-adultes--ai-best-video-tool.html)：997 顆星，未標語言。Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git
+19. [MURAD135/AgeBloom](https://eddietclee.github.io/ai-radar/repo/MURAD135--AgeBloom.html)：956 顆星，HTML。A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.
+20. [xzx34/PaperDraw](https://eddietclee.github.io/ai-radar/repo/xzx34--PaperDraw.html)：955 顆星，Python。PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex
+21. [vanwayplus/open_solved_jepa](https://eddietclee.github.io/ai-radar/repo/vanwayplus--open_solved_jepa.html)：869 顆星，Python。Open 'Solved JEPA'
+22. [huizhi-ai/AI-IAM](https://eddietclee.github.io/ai-radar/repo/huizhi-ai--AI-IAM.html)：826 顆星，Java。Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
+23. [naklecha/caramel-2](https://eddietclee.github.io/ai-radar/repo/naklecha--caramel-2.html)：790 顆星，Python。Caramel-2, a voice model that runs on your MacBook
+24. [IdentityCop/car-negotiation-skill](https://eddietclee.github.io/ai-radar/repo/IdentityCop--car-negotiation-skill.html)：779 顆星，未標語言。
+25. [ds-kimi/keytremor](https://eddietclee.github.io/ai-radar/repo/ds-kimi--keytremor.html)：757 顆星，Python。Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.
+26. [xuliang2024/lowb](https://eddietclee.github.io/ai-radar/repo/xuliang2024--lowb.html)：713 顆星，TypeScript。AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.
+27. [A7s-AI/a7s-builder](https://eddietclee.github.io/ai-radar/repo/A7s-AI--a7s-builder.html)：662 顆星，TypeScript。Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)
+28. [rustyardorg/rustyard](https://eddietclee.github.io/ai-radar/repo/rustyardorg--rustyard.html)：660 顆星，Rust。Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
+29. [jd-opensource/AnyDive](https://eddietclee.github.io/ai-radar/repo/jd-opensource--AnyDive.html)：654 顆星，Python。A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.
+30. [fundotinc/joyride](https://eddietclee.github.io/ai-radar/repo/fundotinc--joyride.html)：619 顆星，Kotlin。Skydive foreground prototype for stock Android
 
 ## 最新 AI 新聞
 
+- [Faulty reward functions in the wild](https://openai.com/index/faulty-reward-functions)（OpenAI，2026-12-20）
+- [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)（TechCrunch，2026-12-19）
+- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)（TechCrunch，2026-12-19）
+- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)（The Verge，2026-12-19）
+- [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)（The Verge，2026-12-19）
+- [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026)（The Verge，2026-12-19）
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)（TechCrunch，2026-12-18）
 - [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)（TechCrunch，2026-12-18）
 - [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)（TechCrunch，2026-12-18）
@@ -83,12 +89,6 @@
 - [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)（The Verge，2026-12-17）
 - [You can use Claude to dictate text in other apps and websites now](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation)（The Verge，2026-12-17）
 - [Signal’s Meredith Whittaker warns AI could end private messaging within two years](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption)（The Verge，2026-12-17）
-- [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)（MIT Tech Review，2026-12-17）
-- [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)（The Verge，2026-12-17）
-- [How Higgsfield built a fast-growing business around AI video](https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/)（TechCrunch，2026-12-17）
-- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)（TechCrunch，2026-12-17）
-- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)（TechCrunch，2026-12-17）
-- [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)（OpenAI，2026-12-17）
 
 ## 機器可讀資料
 
