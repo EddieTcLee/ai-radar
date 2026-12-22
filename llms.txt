@@ -1,46 +1,73 @@
 # AI Radar
 
-> 每天台北時間早上六點更新：本週 GitHub 熱門新專案 30 個、今天 AI 新聞 4 則，來源包含 OpenAI、Google AI、Hugging Face、TechCrunch 等。
+> 每天台北時間早上六點更新：本週 GitHub 熱門新專案 30 個、今天 AI 新聞 15 則，來源包含 OpenAI、Google AI、Hugging Face、TechCrunch 等。
 
-更新時間：2026-12-21 09:02（台北）
+更新時間：2026-12-22 11:10（台北）
 
 ## 本週 GitHub 熱門新專案（依星數）
 
-1. [walidboulanouar/freefall](https://eddietclee.github.io/ai-radar/repo/walidboulanouar--freefall.html)：36,160 顆星，Python。The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-2. [anthropics/rattle](https://eddietclee.github.io/ai-radar/repo/anthropics--rattle.html)：25,786 顆星，Rust。
-3. [the-shop/mitnc](https://eddietclee.github.io/ai-radar/repo/the-shop--mitnc.html)：12,404 顆星，未標語言。MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
-4. [jonathanmuller/NoModem](https://eddietclee.github.io/ai-radar/repo/jonathanmuller--NoModem.html)：7,644 顆星，C。LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
-5. [saadkamal/opensky](https://eddietclee.github.io/ai-radar/repo/saadkamal--opensky.html)：6,197 顆星，JavaScript。The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
-6. [azakhary/humanoit](https://eddietclee.github.io/ai-radar/repo/azakhary--humanoit.html)：5,431 顆星，JavaScript。Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
-7. [lymvista/DeskDive](https://eddietclee.github.io/ai-radar/repo/lymvista--DeskDive.html)：4,519 顆星，Rust。Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+1. [anthropics/rattle](https://eddietclee.github.io/ai-radar/repo/anthropics--rattle.html)：29,959 顆星，Rust。
+2. [the-shop/mitnc](https://eddietclee.github.io/ai-radar/repo/the-shop--mitnc.html)：19,881 顆星，未標語言。MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+3. [jonathanmuller/NoModem](https://eddietclee.github.io/ai-radar/repo/jonathanmuller--NoModem.html)：9,678 顆星，C。LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+4. [azakhary/humanoit](https://eddietclee.github.io/ai-radar/repo/azakhary--humanoit.html)：5,431 顆星，JavaScript。Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
+5. [lymvista/DeskDive](https://eddietclee.github.io/ai-radar/repo/lymvista--DeskDive.html)：4,519 顆星，Rust。Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+6. [Bndrwe/bob](https://eddietclee.github.io/ai-radar/repo/Bndrwe--bob.html)：2,851 顆星，Python。3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.
+7. [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://eddietclee.github.io/ai-radar/repo/GuangYiDing--OPPO-Pad-Mini-macOS-Release.html)：2,804 顆星，C++。Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides
 8. [ChipBeeRegister/Lossless-Scaling-2026](https://eddietclee.github.io/ai-radar/repo/ChipBeeRegister--Lossless-Scaling-2026.html)：2,773 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-9. [SirilLM/siri-llm](https://eddietclee.github.io/ai-radar/repo/SirilLM--siri-llm.html)：2,391 顆星，JavaScript。Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
-10. [Bndrwe/bob](https://eddietclee.github.io/ai-radar/repo/Bndrwe--bob.html)：2,382 顆星，Python。3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.
-11. [emberian/swarmholler](https://eddietclee.github.io/ai-radar/repo/emberian--swarmholler.html)：2,017 顆星，Python。Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.
-12. [nexu-io/opentv](https://eddietclee.github.io/ai-radar/repo/nexu-io--opentv.html)：1,621 顆星，TypeScript。🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
-13. [khanhduytran0/3uFPSync](https://eddietclee.github.io/ai-radar/repo/khanhduytran0--3uFPSync.html)：1,620 顆星，Python。Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
-14. [TiElixir/blender-anything](https://eddietclee.github.io/ai-radar/repo/TiElixir--blender-anything.html)：1,612 顆星，Python。Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
-15. [stefaniaeth2/uncensored-ai-photo-video-generator](https://eddietclee.github.io/ai-radar/repo/stefaniaeth2--uncensored-ai-photo-video-generator.html)：1,445 顆星，未標語言。Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com
-16. [51bodila/101-percent-of-astra-6.3](https://eddietclee.github.io/ai-radar/repo/51bodila--101-percent-of-astra-6.3.html)：1,433 顆星，PowerShell。unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install
-17. [web-casa/divemakeup](https://eddietclee.github.io/ai-radar/repo/web-casa--divemakeup.html)：1,184 顆星，Go。Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
-18. [yushu-ing/MacOverseas](https://eddietclee.github.io/ai-radar/repo/yushu-ing--MacOverseas.html)：1,170 顆星，Swift。【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）
-19. [RitOnchain/opentick](https://eddietclee.github.io/ai-radar/repo/RitOnchain--opentick.html)：1,016 顆星，HTML。Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.
-20. [IA-pour-adultes/ai-best-video-tool](https://eddietclee.github.io/ai-radar/repo/IA-pour-adultes--ai-best-video-tool.html)：997 顆星，未標語言。Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git
-21. [xzx34/PaperDraw](https://eddietclee.github.io/ai-radar/repo/xzx34--PaperDraw.html)：993 顆星，Python。PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex
-22. [MURAD135/AgeBloom](https://eddietclee.github.io/ai-radar/repo/MURAD135--AgeBloom.html)：957 顆星，HTML。A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.
-23. [huizhi-ai/AI-IAM](https://eddietclee.github.io/ai-radar/repo/huizhi-ai--AI-IAM.html)：874 顆星，Java。Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
-24. [vanwayplus/open_solved_jepa](https://eddietclee.github.io/ai-radar/repo/vanwayplus--open_solved_jepa.html)：869 顆星，Python。Open 'Solved JEPA'
-25. [TestingSpecialist999/Global-AI-API-Gateway-Rankings](https://eddietclee.github.io/ai-radar/repo/TestingSpecialist999--Global-AI-API-Gateway-Rankings.html)：868 顆星，未標語言。关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · 
-26. [Sudhendra/pretrain-index](https://eddietclee.github.io/ai-radar/repo/Sudhendra--pretrain-index.html)：861 顆星，TypeScript。Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
-27. [xuliang2024/lowb](https://eddietclee.github.io/ai-radar/repo/xuliang2024--lowb.html)：851 顆星，TypeScript。AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.
-28. [IdentityCop/car-negotiation-skill](https://eddietclee.github.io/ai-radar/repo/IdentityCop--car-negotiation-skill.html)：833 顆星，未標語言。
-29. [naklecha/caramel-2](https://eddietclee.github.io/ai-radar/repo/naklecha--caramel-2.html)：808 顆星，Python。Caramel-2, a voice model that runs on your MacBook
-30. [ds-kimi/keytremor](https://eddietclee.github.io/ai-radar/repo/ds-kimi--keytremor.html)：757 顆星，Python。Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.
+9. [SirilLM/siri-llm](https://eddietclee.github.io/ai-radar/repo/SirilLM--siri-llm.html)：2,521 顆星，JavaScript。Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+10. [emberian/swarmholler](https://eddietclee.github.io/ai-radar/repo/emberian--swarmholler.html)：2,307 顆星，Python。Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.
+11. [julianpatrick73/Anime-AI-Image-Video-Generator](https://eddietclee.github.io/ai-radar/repo/julianpatrick73--Anime-AI-Image-Video-Generator.html)：2,228 顆星，Python。Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss
+12. [khanhduytran0/3uFPSync](https://eddietclee.github.io/ai-radar/repo/khanhduytran0--3uFPSync.html)：1,984 顆星，Python。Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+13. [TiElixir/blender-anything](https://eddietclee.github.io/ai-radar/repo/TiElixir--blender-anything.html)：1,868 顆星，Python。Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
+14. [Sudhendra/pretrain-index](https://eddietclee.github.io/ai-radar/repo/Sudhendra--pretrain-index.html)：1,666 顆星，TypeScript。Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
+15. [51bodila/101-percent-of-astra-6.3](https://eddietclee.github.io/ai-radar/repo/51bodila--101-percent-of-astra-6.3.html)：1,511 顆星，PowerShell。unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install
+16. [stefaniaeth2/uncensored-ai-photo-video-generator](https://eddietclee.github.io/ai-radar/repo/stefaniaeth2--uncensored-ai-photo-video-generator.html)：1,449 顆星，未標語言。Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com
+17. [erlansandi76/AI-Futa-Manhwa-Generator](https://eddietclee.github.io/ai-radar/repo/erlansandi76--AI-Futa-Manhwa-Generator.html)：1,303 顆星，Python。Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn
+18. [arkanapatrick/AI-Waifu-Generator](https://eddietclee.github.io/ai-radar/repo/arkanapatrick--AI-Waifu-Generator.html)：1,298 顆星，Python。AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss
+19. [yushu-ing/MacOverseas](https://eddietclee.github.io/ai-radar/repo/yushu-ing--MacOverseas.html)：1,295 顆星，Swift。【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)
+20. [web-casa/divemakeup](https://eddietclee.github.io/ai-radar/repo/web-casa--divemakeup.html)：1,290 顆星，Go。Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
+21. [RitOnchain/opentick](https://eddietclee.github.io/ai-radar/repo/RitOnchain--opentick.html)：1,271 顆星，HTML。Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.
+22. [xzx34/PaperDraw](https://eddietclee.github.io/ai-radar/repo/xzx34--PaperDraw.html)：1,053 顆星，Python。PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex
+23. [MURAD135/AgeBloom](https://eddietclee.github.io/ai-radar/repo/MURAD135--AgeBloom.html)：957 顆星，HTML。A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.
+24. [soci-art/3uFPSync-iOS](https://eddietclee.github.io/ai-radar/repo/soci-art--3uFPSync-iOS.html)：890 顆星，Swift。移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。
+25. [xuliang2024/lowb](https://eddietclee.github.io/ai-radar/repo/xuliang2024--lowb.html)：883 顆星，TypeScript。AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.
+26. [huizhi-ai/AI-IAM](https://eddietclee.github.io/ai-radar/repo/huizhi-ai--AI-IAM.html)：839 顆星，Java。Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
+27. [LEXUGE/robotic](https://eddietclee.github.io/ai-radar/repo/LEXUGE--robotic.html)：836 顆星，未標語言。Block known Anthropic source networks
+28. [naklecha/caramel-2](https://eddietclee.github.io/ai-radar/repo/naklecha--caramel-2.html)：831 顆星，Python。Caramel-2, a voice model that runs on your MacBook
+29. [fundotinc/joyride](https://eddietclee.github.io/ai-radar/repo/fundotinc--joyride.html)：802 顆星，Kotlin。Skydive foreground prototype for stock Android
+30. [TestingSpecialist999/Global-AI-API-Gateway-Rankings](https://eddietclee.github.io/ai-radar/repo/TestingSpecialist999--Global-AI-API-Gateway-Rankings.html)：793 顆星，未標語言。关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · 
 
 ## 最新 AI 新聞
 
+- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)（TechCrunch，2026-12-21）
+- [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)（TechCrunch，2026-12-21）
+- [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)（TechCrunch，2026-12-21）
+- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)（TechCrunch，2026-12-21）
+- [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)（MIT Tech Review，2026-12-21）
+- [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)（TechCrunch，2026-12-21）
+- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)（Hugging Face，2026-12-21）
+- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)（TechCrunch，2026-12-21）
+- [Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia)（The Verge，2026-12-21）
+- [Proton takes on Google Translate with a privacy-focused translation service](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)（TechCrunch，2026-12-21）
+- [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)（Hugging Face，2026-12-21）
+- [Earendil releases Pi Roam, an open source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)（TechCrunch，2026-12-21）
+- [OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)（TechCrunch，2026-12-21）
+- [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)（Google AI，2026-12-21）
+- [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)（TechCrunch，2026-12-21）
+- [OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)（TechCrunch，2026-12-21）
+- [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)（The Verge，2026-12-21）
+- [Introducing OpenAI Voyager](https://openai.com/index/voyager)（OpenAI，2026-12-21）
+- [Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)（The Verge，2026-12-21）
+- [Instinct is the first AI agent given access to Amazon listings](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration)（The Verge，2026-12-21）
+- [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know)（The Verge，2026-12-21）
+- [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)（OpenAI，2026-12-21）
+- [The next generation of game development](https://openai.com/index/next-generation-game-development)（OpenAI，2026-12-21）
+- [In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)（TechCrunch，2026-12-21）
+- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)（OpenAI，2026-12-21）
+- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)（OpenAI，2026-12-21）
 - [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)（TechCrunch，2026-12-20）
 - [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)（TechCrunch，2026-12-20）
+- [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)（The Verge，2026-12-20）
 - [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)（TechCrunch，2026-12-20）
 - [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)（TechCrunch，2026-12-20）
 - [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)（The Verge，2026-12-20）
@@ -62,33 +89,6 @@
 - [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)（OpenAI，2026-12-18）
 - [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)（OpenAI，2026-12-18）
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)（Hugging Face，2026-12-18）
-- [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)（TechCrunch，2026-12-18）
-- [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)（TechCrunch，2026-12-18）
-- [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors)（OpenAI，2026-12-18）
-- [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo)（OpenAI，2026-12-18）
-- [Market beyond your means](https://openai.com/index/market-beyond-your-means)（OpenAI，2026-12-18）
-- [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched)（OpenAI，2026-12-18）
-- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)（Hugging Face，2026-12-18）
-- [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)（Hugging Face，2026-12-17）
-- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)（TechCrunch，2026-12-17）
-- [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)（The Verge，2026-12-17）
-- [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)（TechCrunch，2026-12-17）
-- [Lutnick stands by embattled Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/)（TechCrunch，2026-12-17）
-- [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/)（TechCrunch，2026-12-17）
-- [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)（TechCrunch，2026-12-17）
-- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)（Hugging Face，2026-12-17）
-- [Mistral takes aim at China’s open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)（TechCrunch，2026-12-17）
-- [Lovable now lets you vibe-code native iOS and Android apps](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)（TechCrunch，2026-12-17）
-- [Meta’s Muse wants to be the voice of your app](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/)（TechCrunch，2026-12-17）
-- [Claude will now let you trigger tasks and write emails by voice](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/)（TechCrunch，2026-12-17）
-- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)（Hugging Face，2026-12-17）
-- [Nvidia’s board told to testify publicly about chip smuggling next year](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/)（TechCrunch，2026-12-17）
-- [Global post-election report](https://openai.com/index/global-post-election-report)（OpenAI，2026-12-17）
-- [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)（Google AI，2026-12-17）
-- [Try the new Google Finance app on iOS for real-time market data and instant insights.](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)（Google AI，2026-12-17）
-- [Pocket says it has sold 600k devices as it preps to launch an agent for work automation](https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/)（TechCrunch，2026-12-17）
-- [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)（The Verge，2026-12-17）
-- [Frontier labs aren’t opening up AI chatbots for user safety testing](https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/)（TechCrunch，2026-12-17）
 
 ## 機器可讀資料
 
