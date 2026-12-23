@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>shellus/phonelink：用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-host｜AI Radar</title>
+<meta name="description" content="shellus/phonelink：用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.（本週 GitHub 熱門新專案第 29 名，706 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/shellus--phonelink.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="shellus/phonelink｜AI Radar">
+<meta property="og:description" content="shellus/phonelink：用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.（本週 GitHub 熱門新專案第 29 名，706 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/shellus--phonelink.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/shellus/phonelink">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "shellus/phonelink", "description": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.", "url": "https://eddietclee.github.io/ai-radar/repo/shellus--phonelink.html", "codeRepository": "https://github.com/shellus/phonelink", "programmingLanguage": "Java", "license": "MIT", "dateCreated": "2026-12-18", "keywords": "android, esim, pwa, self-hosted, sms, webrtc"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "shellus/phonelink", "item": "https://eddietclee.github.io/ai-radar/repo/shellus--phonelink.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 29 名</p>
+  <h1>shellus/phonelink</h1>
+  <p class="lede">用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>706</dd></div>
+    <div><dt>Fork</dt><dd>126</dd></div>
+    <div><dt>主要語言</dt><dd>Java</dd></div>
+    <div><dt>授權</dt><dd>MIT</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-18">2026-12-18</time></dd></div>
+  </dl>
+  <div class="topics"><span>android</span><span>esim</span><span>pwa</span><span>self-hosted</span><span>sms</span><span>webrtc</span></div>
+  <div class="actions"><a class="btn primary" href="https://github.com/shellus/phonelink" target="_blank" rel="noopener">到 GitHub 看原始碼</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">PhoneLink</h1><a id="user-content-phonelink" class="anchor" aria-label="Permalink: PhoneLink" href="#phonelink"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>把备用机上的手机卡，变成主力机里随时可用的第二部手机。</strong></p>
+<p dir="auto">国内号、海外号、多张 eSIM 插在家里一台备用 Android 手机上，主力机装一个 PhoneLink 客户端，在任何网络下都能用这些号码接打电话、收发短信。来电时锁屏全屏响铃，接起来就是正常通话；验证码短信到了点一下就复制；要用哪个 eSIM 号，远程切过去即可。</p>
+<p dir="auto">服务端、托管端、客户端全部自建，不依赖第三方转发服务、FCM 推送或 <code>ntfy</code>。</p>
+<p align="center" dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/architecture.svg"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/architecture.svg" width="100%" alt="PhoneLink 全链路自托管架构图" style="max-width: 100%;"></a>
+</p>
+<p align="center" dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/demo-call.gif"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/demo-call.gif" width="240" alt="来电接听、免提与挂断" data-animated-image="" style="max-width: 100%;"></a>
+   
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/demo-sms.gif"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/demo-sms.gif" width="240" alt="验证码短信到达、复制与回复" data-animated-image="" style="max-width: 100%;"></a>
+   
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/demo-esim-switch.gif"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/demo-esim-switch.gif" width="240" alt="远程切换 eSIM" data-animated-image="" style="max-width: 100%;"></a>
+</p>
+<p align="center" dir="auto"><sub>来电接听 · 免提 · 挂断　｜　验证码到达即复制 · 会话内回复　｜　远程切换 eSIM（2 倍速）</sub></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">能做什么</h2><a id="user-content-能做什么" class="anchor" aria-label="Permalink: 能做什么" href="#能做什么"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">用备用机的号码打真电话</h3><a id="user-content-用备用机的号码打真电话" class="anchor" aria-label="Permalink: 用备用机的号码打真电话" href="#用备用机的号码打真电话"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">不是“来电提醒”，而是真正的双向通话：对方打进备用机的号码，主力机响铃、接听、说话，和用本机打电话一样；也可以在主力机上选好卡直接拨出。</p>
+<ul dir="auto">
+<li>语音走公网 WebRTC/Opus，经自建 coturn 中继，5G、Wi-Fi、外地都能用。</li>
+<li>托管端在系统层采集和注入通话音轨（<code>AudioPolicyRoute</code> / <code>INCALL_MUSIC</code>），对方听到的就是普通手机通话。</li>
+<li>按 <code>TelephonyRegistry</code> 精确通话状态控制麦克风，对方真正接通前不开麦；音频全程不落盘。</li>
+<li>通话中可切换听筒/免提、静音；挂断后音频模式立即复位，不会压低后续铃声和短信提示音。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">锁屏也能接到来电</h3><a id="user-content-锁屏也能接到来电" class="anchor" aria-label="Permalink: 锁屏也能接到来电" href="#锁屏也能接到来电"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">客户端常驻一条前台通知维持 WSS 长连接（25 秒心跳、网络切换与链路变化主动防抖重连、Doze 休眠闹钟唤醒重连、15 分钟系统 <code>JobScheduler</code> 自愈看门狗、亮屏/解锁通知自愈），实测日常耗电只增加约 1%～3%。</p>
+<ul dir="auto">
+<li>锁屏时亮屏弹出<strong>全屏来电界面并外放响铃</strong>，解锁状态下顶部横幅弹出；</li>
+<li>点击短信通知直达对应会话，点击来电通知直接接听；</li>
+<li>内置 Android 全品牌保活引导（自动识别小米 HyperOS/MIUI、华为 HarmonyOS/EMUI、荣耀 MagicOS、OPPO/一加/realme ColorOS、vivo/iQOO OriginOS、三星 One UI、魅族 Flyme 与原生 Android，直达对应省电策略、自启动/后台管理、锁屏/悬浮窗与全屏通知设置，并核验电池无限制、小米 <code>MILLET_NO_RESTRICT_APP</code> 与系统后台限制状态），展示 Android 11+ 历史退出原因诊断，并提供“5 秒后触发锁屏来电”自测按钮。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">一台备用机，管多张卡</h3><a id="user-content-一台备用机管多张卡" class="anchor" aria-label="Permalink: 一台备用机，管多张卡" href="#一台备用机管多张卡"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>实体卡与 eSIM 混用，每张卡都有自己的号码、信号格数 / dBm、蜂窝制式、IMS 与 Wi-Fi Calling 状态；托管机电量和充电状态一并上报。</li>
+<li><strong>远程切换 eSIM</strong>：在主力机上点“切换”，托管机自动亮屏、通过 SIM 卡 STK 菜单启用目标配置、切完息屏，并核实目标 ICCID 已激活、网络已注册后才报告成功。</li>
+<li>每条短信和通话都记录当时使用的本机号码；未激活的卡禁止发信和拨号，避免静默换成另一张卡发送或拨出、产生意外扣费。</li>
+<li>支持多台托管机（多线路），数据、接口与实时事件按线路完全隔离。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">像原生 App 一样顺手</h3><a id="user-content-像原生-app-一样顺手" class="anchor" aria-label="Permalink: 像原生 App 一样顺手" href="#像原生-app-一样顺手"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>底部四个 Tab：电话 / 短信 / 通话 / 设置；单层页头，无双顶栏。</li>
+<li>短信按号码聚合成会话，验证码自动识别为胶囊，一点即复制。</li>
+<li>会话、写短信、编辑号码等二级页都写入历史记录，系统返回键行为符合预期。</li>
+<li>浅色 / 深色主题，与 Android 状态栏同步；设置页内检查更新、一键下载新版客户端。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">界面预览</h2><a id="user-content-界面预览" class="anchor" aria-label="Permalink: 界面预览" href="#界面预览"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th align="center">拨号</th>
+<th align="center">短信会话</th>
+<th align="center">对话详情</th>
+<th align="center">通话记录</th>
+<th align="center">设备与 SIM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/dialer.png"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/dialer.png" width="160" alt="拨号" style="max-width: 100%;"></a></td>
+<td align="center"><a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/sms-list.png"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/sms-list.png" width="160" alt="短信会话" style="max-width: 100%;"></a></td>
+<td align="center"><a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/sms-thread.png"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/sms-thread.png" width="160" alt="对话详情" style="max-width: 100%;"></a></td>
+<td align="center"><a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/calls.png"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/calls.png" width="160" alt="通话记录" style="max-width: 100%;"></a></td>
+<td align="center"><a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/settings.png"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/settings.png" width="160" alt="设备与 SIM" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td align="center"><a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/dialer-dark.png"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/dialer-dark.png" width="160" alt="拨号（深色）" style="max-width: 100%;"></a></td>
+<td align="center"><a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/sms-list-dark.png"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/sms-list-dark.png" width="160" alt="短信会话（深色）" style="max-width: 100%;"></a></td>
+<td align="center"><a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/sms-thread-dark.png"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/sms-thread-dark.png" width="160" alt="对话详情（深色）" style="max-width: 100%;"></a></td>
+<td align="center"><a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/calls-dark.png"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/calls-dark.png" width="160" alt="通话记录（深色）" style="max-width: 100%;"></a></td>
+<td align="center"><a target="_blank" rel="noopener noreferrer" href="https://github.com/shellus/phonelink/blob/HEAD/docs/screenshots/settings-dark.png"><img src="https://raw.githubusercontent.com/shellus/phonelink/HEAD/docs/screenshots/settings-dark.png" width="160" alt="设备与 SIM（深色）" style="max-width: 100%;"></a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<blockquote>
+<p dir="auto">截图与动图均为脱敏演示数据，由 <code>scripts/capture-readme-media.mjs</code> 生成。锁屏全屏来电为 Android 原生界面，未包含在浏览器录制中。</p>
+</blockquote>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">仓库结构</h2><a id="user-content-仓库结构" class="anchor" aria-label="Permalink: 仓库结构" href="#仓库结构"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="server/            Node.js 服务端（ESM + node:sqlite + ws + @roamhq/wrtc）
+src/               React 19 + Vite PWA 前端（单层页头 + 四 Tab 原生移动交互、全屏二级页、深浅色主题）
+host/              Android 托管 APK Gradle 工程（app.phonelink.host，插卡备用机特权进程）
+client/            Android 主力机保活壳 APK Gradle 工程（app.phonelink.client，WSS 保活 + 锁屏来电 + WebView 桥接）
+bridge/telephony/  托管 APK 特权进程复用的 Android 精确信令与通话音频逻辑
+scripts/           host/client APK 构建、有线激活、ABI 校验、无 SIM TURN 双向媒体验证与 README 演示素材录制脚本
+deploy/            Docker Compose 部署模板与 systemd 服务单元模板（根目录 Dockerfile 构建服务端镜像）
+tests/             Node 后端/鉴权/多卡测试与 Java AudioPolicyRoute 单元测试"><pre lang="text" class="notranslate"><code>server/            Node.js 服务端（ESM + node:sqlite + ws + @roamhq/wrtc）
+src/               React 19 + Vite PWA 前端（单层页头 + 四 Tab 原生移动交互、全屏二级页、深浅色主题）
+host/              Android 托管 APK Gradle 工程（app.phonelink.host，插卡备用机特权进程）
+client/            Android 主力机保活壳 APK Gradle 工程（app.phonelink.client，WSS 保活 + 锁屏来电 + WebView 桥接）
+bridge/telephony/  托管 APK 特权进程复用的 Android 精确信令与通话音频逻辑
+scripts/           host/client APK 构建、有线激活、ABI 校验、无 SIM TURN 双向媒体验证与 README 演示素材录制脚本
+deploy/            Docker Compose 部署模板与 systemd 服务单元模板（根目录 Dockerfile 构建服务端镜像）
+tests/             Node 后端/鉴权/多卡测试与 Java AudioPolicyRoute 单元测试
+</code></pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">快速安装与配置（推荐：预构建镜像与安装包）</h2><a id="user-content-快速安装与配置推荐预构建镜像与安装包" class="anchor" aria-label="Permalink: 快速安装与配置（推荐：预构建镜像与安装包）" href="#快速安装与配置推荐预构建镜像与安装包"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">无需安装 Node.js、JDK 或 Android SDK，直接使用 <a href="https://github.com/shellus/phonelink/releases/latest">GitHub Releases</a> 的预构建安装包与 GHCR 多架构 Docker 镜像（<code>linux/amd64</code> + <code>linux/arm64</code>，已内置最新版客户端 APK）即可完成部署。</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">1. 启动服务端（Docker Compose）</h3><a id="user-content-1-启动服务端docker-compose" class="anchor" aria-label="Permalink: 1. 启动服务端（Docker Compose）" href="#1-启动服务端docker-compose"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="mkdir -p /opt/phonelink/config /opt/phonelink/data &amp;&amp; cd /opt/phonelink
+curl -fsSL https://raw.githubusercontent.com/shellus/phonelink/main/deploy/docker-compose.yml -o docker-compose.yml
+curl -fsSL https://raw.githubusercontent.com/shellus/phonelink/main/config.example.yaml -o config/config.yaml
+# 编辑 config/config.yaml：填写真实 admin.password、auth.apiToken、telephony.iceServers 与 hosts[]，
+# 并将 server.host 改为 0.0.0.0、stateDbPath 改为 /data/phonelink.db
+chown -R 1000:1000 config data
+docker compose pull &amp;&amp; docker compose up -d
+curl -fsS http://127.0.0.1:8080/health"><pre>mkdir -p /opt/phonelink/config /opt/phonelink/data <span class="pl-k">&amp;&amp;</span> <span class="pl-c1">cd</span> /opt/phonelink
+curl -fsSL https://raw.githubusercontent.com/shellus/phonelink/main/deploy/docker-compose.yml -o docker-compose.yml
+curl -fsSL https://raw.githubusercontent.com/shellus/phonelink/main/config.example.yaml -o config/config.yaml
+<span class="pl-c"><span class="pl-c">#</span> 编辑 config/config.yaml：填写真实 admin.password、auth.apiToken、telephony.iceServers 与 hosts[]，</span>
+<span class="pl-c"><span class="pl-c">#</span> 并将 server.host 改为 0.0.0.0、stateDbPath 改为 /data/phonelink.db</span>
+chown -R 1000:1000 config data
+docker compose pull <span class="pl-k">&amp;&amp;</span> docker compose up -d
+curl -fsS http://127.0.0.1:8080/health</pre></div>
+<ul dir="auto">
+<li><code>config/</code> 需以目录挂载：将 <code>admin.password</code> 填为明文密码（UTF-8 不超过 72 字节）后启动，服务端会自动以 bcrypt cost 12 哈希原子写回原字段（保留注释与其他配置）；改密码同样改回明文后重启即可。</li>
+<li>网页登录默认下发 7 天 <code>HttpOnly</code> / <code>SameSite=Lax</code> / HTTPS <code>Secure</code> 会话 Cookie；原生客户端自动换取 365 天设备会话 Token。</li>
+<li>TURN 中继（如 <code>coturn</code>）需要宿主机网络与 UDP 端口段，建议直接运行在宿主机，并将公网地址与凭据填入 <code>telephony.iceServers</code>。</li>
+<li>不使用容器时，也可参考 <code>deploy/phonelink.service</code> 以 systemd 运行。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">配置 HTTPS 反向代理</h4><a id="user-content-配置-https-反向代理" class="anchor" aria-label="Permalink: 配置 HTTPS 反向代理" href="#配置-https-反向代理"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">服务需要可从手机访问的域名与受信任的 HTTPS 证书。以下 Nginx 片段适用于直接接收客户端连接的 HTTPS <code>server</code> 块（网页与两个 WebSocket 路径共用同一域名）：</p>
+<div class="highlight highlight-source-nginx notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="location / {
+    proxy_pass http://127.0.0.1:8080;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection &quot;upgrade&quot;;
+    proxy_read_timeout 3600s;
+    proxy_buffering off;
+}"><pre><span class="pl-c1">location</span> / <span class="pl-c1">{</span>
+    <span class="pl-c1">proxy_pass</span> <span class="pl-c1">http</span>://<span class="pl-c1">127.0.0.1:8080</span><span class="pl-c1">;</span>
+    <span class="pl-c1">proxy_http_version</span> 1.1<span class="pl-c1">;</span>
+    <span class="pl-c1">proxy_set_header</span> Host <span class="pl-v">$host</span><span class="pl-c1">;</span>
+    <span class="pl-c1">proxy_set_header</span> X-Forwarded-Proto <span class="pl-v">$scheme</span><span class="pl-c1">;</span>
+    <span class="pl-c1">proxy_set_header</span> X-Forwarded-For <span class="pl-v">$remote_addr</span><span class="pl-c1">;</span>
+    <span class="pl-c1">proxy_set_header</span> Upgrade <span class="pl-v">$http_upgrade</span><span class="pl-c1">;</span>
+    <span class="pl-c1">proxy_set_header</span> Connection <span class="pl-s">"upgrade"</span><span class="pl-c1">;</span>
+    <span class="pl-c1">proxy_read_timeout</span> <span class="pl-c1">3600s</span><span class="pl-c1">;</span>
+    <span class="pl-c1">proxy_buffering</span> off<span class="pl-c1">;</span>
+<span class="pl-c1">}</span></pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">2. 安装并激活备用机托管端 APK（插卡备用机）</h3><a id="user-content-2-安装并激活备用机托管端-apk插卡备用机" class="anchor" aria-label="Permalink: 2. 安装并激活备用机托管端 APK（插卡备用机）" href="#2-安装并激活备用机托管端-apk插卡备用机"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">从 <a href="https://github.com/shellus/phonelink/releases/latest">GitHub Releases</a> 下载 <code>phonelink-host-v*.apk</code> 与 <code>activate-host.sh</code>（支持 <code>arm64-v8a</code> Android 12+ 设备）：</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="adb install -r phonelink-host-v*.apk"><pre>adb install -r phonelink-host-v<span class="pl-k">*</span>.apk</pre></div>
+<p dir="auto">首次打开托管端 App，填写服务端地址、<code>hostId</code> 与对应的 <code>token</code>（与 <code>config.yaml</code> 中 <code>hosts[]</code> 一致），然后通过 USB 执行有线激活命令，激活完成后即可拔线运行（手机每次重启后需重新执行一次激活）：</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="adb shell &quot;$(cat activate-host.sh)&quot;"><pre>adb shell <span class="pl-s"><span class="pl-pds">"</span><span class="pl-s"><span class="pl-pds">$(</span>cat activate-host.sh<span class="pl-pds">)</span></span><span class="pl-pds">"</span></span></pre></div>
+<p dir="auto">激活命令会同时授予 Android 13+ 通知权限。若需使用远程 STK 切卡，建议关闭托管机锁屏密码以支持息屏自动唤醒切卡。常用维护命令：</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="adb shell content call --uri content://app.phonelink.host.bridge --method status
+adb shell content call --uri content://app.phonelink.host.bridge --method deactivate"><pre>adb shell content call --uri content://app.phonelink.host.bridge --method status
+adb shell content call --uri content://app.phonelink.host.bridge --method deactivate</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">3. 安装主力机保活客户端 APK</h3><a id="user-content-3-安装主力机保活客户端-apk" class="anchor" aria-label="Permalink: 3. 安装主力机保活客户端 APK" href="#3-安装主力机保活客户端-apk"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">面向各类 Android 主力机（自动适配小米、华为、荣耀、OPPO/一加/realme、vivo/iQOO、三星、魅族及原生 Android）：</p>
+<ul dir="auto">
+<li>直接从 <a href="https://github.com/shellus/phonelink/releases/latest">GitHub Releases</a> 下载 <code>phonelink-client-v*.apk</code> 安装；</li>
+<li>或用浏览器登录已部署的网页控制台，进入底部「设置 → 下载 Android 保活客户端」直接下载（GHCR 镜像已内置对应版本 APK，后续可在「设置 → 检查更新」一键覆盖升级）。</li>
+</ul>
+<p dir="auto">首次打开客户端输入服务端地址与管理员账号密码登录；随后进入底部「设置 → 后台保活与锁屏来电引导」按当前机型完成 4 项系统保活配置（电池无限制、自启动/后台管理、锁屏显示或悬浮窗、全屏来电通知），并在最近任务中锁定应用，最后点击「5 秒后触发锁屏来电测试」锁屏验证即可。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">从源码开发、构建与 API</h2><a id="user-content-从源码开发构建与-api" class="anchor" aria-label="Permalink: 从源码开发、构建与 API" href="#从源码开发构建与-api"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">本地调试、从源码构建 APK / Docker 镜像、单元测试以及完整的 HTTP API / WebSocket 协议说明请参见 <a href="https://github.com/shellus/phonelink/blob/HEAD/docs/DEVELOPMENT.md">docs/DEVELOPMENT.md</a>。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">首次验收</h2><a id="user-content-首次验收" class="anchor" aria-label="Permalink: 首次验收" href="#首次验收"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ol dir="auto">
+<li>登录后在「设置」页确认托管机在线，核对每个卡槽对应的本机号码；系统读不到号码时可手动绑定。多台托管机分别检查。</li>
+<li>用自己的测试号码验证短信收件归属与原卡回复，通话时确认两端都能听到对方声音。</li>
+<li>远程切换 eSIM 前确认托管机已解锁（或未设锁屏密码）、无通话、Wi-Fi 稳定且目标 ICCID 正确。切换时两张卡都可能重新注册网络；超时后先查看实际激活状态，不要连续重复操作。</li>
+<li>停用时执行上文的 <code>deactivate</code> 命令并在应用中停止托管。不要把 <code>config.yaml</code>、数据库、调试日志、密钥或预置了凭据的 APK 发布出去。</li>
+</ol>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">兼容性与使用条件</h2><a id="user-content-兼容性与使用条件" class="anchor" aria-label="Permalink: 兼容性与使用条件" href="#兼容性与使用条件"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>能力</th>
+<th>使用条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>双向通话</td>
+<td>依赖系统电话信令与通话音频路由，不同厂商、ROM 与版本可能有差异，建议先在自己的设备上测试双向人声。</td>
+</tr>
+<tr>
+<td>收发短信</td>
+<td>需要运营商开通对应业务。系统读不到本机号码时，可在「设置」页手动绑定。</td>
+</tr>
+<tr>
+<td>远程切换 eSIM</td>
+<td>通过 SIM 卡 STK 菜单切换，已在 Redmi K40（HyperOS / Android 13）+ BeeSIM V1.3.6 上实测往返切换；需托管机已解锁且菜单匹配，切卡时可能短暂断网。</td>
+</tr>
+<tr>
+<td>Wi-Fi Calling</td>
+<td>可查看注册状态，实际能否使用取决于运营商、设备与网络。</td>
+</tr>
+<tr>
+<td>实时提醒</td>
+<td>安装 Android 客户端并完成保活设置后可锁屏接收；仅使用网页时需页面保持连接。</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<blockquote>
+<p dir="auto">只在自己拥有或获准管理的设备上使用。托管机通过 ADB 激活具有 shell 权限的进程，服务端能读取短信并处理通话音频，请使用可信服务器并妥善保管凭据。电话、短信与漫游仍按运营商套餐计费。</p>
+</blockquote>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">与同类方案对比</h2><a id="user-content-与同类方案对比" class="anchor" aria-label="Permalink: 与同类方案对比" href="#与同类方案对比"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th></th>
+<th align="center">PhoneLink</th>
+<th align="center"><a href="https://github.com/pppscn/SmsForwarder">SmsForwarder</a></th>
+<th align="center"><a href="https://github.com/capcom6/android-sms-gateway">SMS Gateway for Android</a></th>
+<th align="center"><a href="https://kdeconnect.kde.org/" rel="nofollow">KDE Connect</a></th>
+<th align="center"><a href="https://support.microsoft.com/help/4531605" rel="nofollow">Microsoft 手机连接</a></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>远程收发短信</td>
+<td align="center">✅</td>
+<td align="center">✅ 转发 + 远程发信</td>
+<td align="center">✅ API</td>
+<td align="center">✅ 同一局域网</td>
+<td align="center">✅</td>
+</tr>
+<tr>
+<td>跨公网双向语音通话</td>
+<td align="center">✅</td>
+<td align="center">❌ 仅来电提醒</td>
+<td align="center">❌</td>
+<td align="center">❌ 仅来电提醒</td>
+<td align="center"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> 需蓝牙近距离</td>
+</tr>
+<tr>
+<td>主力机锁屏全屏来电</td>
+<td align="center">✅</td>
+<td align="center">❌</td>
+<td align="center">❌</td>
+<td align="center">— 桌面端</td>
+<td align="center">— 桌面端</td>
+</tr>
+<tr>
+<td>远程切换 eSIM</td>
+<td align="center">✅</td>
+<td align="center">❌</td>
+<td align="center">❌</td>
+<td align="center">❌</td>
+<td align="center">❌</td>
+</tr>
+<tr>
+<td>完全自建、无第三方推送</td>
+<td align="center">✅</td>
+<td align="center"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> 依赖所选推送渠道</td>
+<td align="center">✅ 本地模式</td>
+<td align="center">✅</td>
+<td align="center">❌</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">PhoneLink 只做双向短信和真人双向通话，不做通知转发、邮件推送或 AI 代接；需要把短信转发到 IM / Webhook 的场景，SmsForwarder 更合适。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">兼容性反馈与许可证</h2><a id="user-content-兼容性反馈与许可证" class="anchor" aria-label="Permalink: 兼容性反馈与许可证" href="#兼容性反馈与许可证"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">在其他机型上跑通后，欢迎<a href="https://github.com/shellus/phonelink/issues">提交兼容性反馈</a>，附上机型、Android / ROM 版本，以及收发短信、双向人声与切卡各自的测试结果；提交前请移除手机号、短信正文、卡片标识与令牌。</p>
+<p dir="auto">PhoneLink 原创代码采用 <a href="https://github.com/shellus/phonelink/blob/HEAD/LICENSE">MIT 许可证</a>。随仓库分发的 Gradle Wrapper 采用 <a href="https://github.com/shellus/phonelink/blob/HEAD/LICENSES/Apache-2.0.txt">Apache-2.0</a>，其他依赖各自遵循上游许可证。</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>

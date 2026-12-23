@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>qybaihe/skyphone：Talk to your Android phone: a single-bin｜AI Radar</title>
+<meta name="description" content="qybaihe/skyphone：Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&#x27;s Skydive realt（本週 GitHub 熱門新專案第 27 名，800 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/qybaihe--skyphone.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="qybaihe/skyphone｜AI Radar">
+<meta property="og:description" content="qybaihe/skyphone：Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&#x27;s Skydive realt（本週 GitHub 熱門新專案第 27 名，800 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/qybaihe--skyphone.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/qybaihe/skyphone">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "qybaihe/skyphone", "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.", "url": "https://eddietclee.github.io/ai-radar/repo/qybaihe--skyphone.html", "codeRepository": "https://github.com/qybaihe/skyphone", "programmingLanguage": "Rust", "license": "MIT", "dateCreated": "2026-12-20", "keywords": "adb, ai-agent, android, chatgpt, cli, computer-use, desktop-app, ios, mcp, rust, scrcpy, skydive, tauri, voice-control, webrtc"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "qybaihe/skyphone", "item": "https://eddietclee.github.io/ai-radar/repo/qybaihe--skyphone.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 27 名</p>
+  <h1>qybaihe/skyphone</h1>
+  <p class="lede">Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&#x27;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>800</dd></div>
+    <div><dt>Fork</dt><dd>131</dd></div>
+    <div><dt>主要語言</dt><dd>Rust</dd></div>
+    <div><dt>授權</dt><dd>MIT</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-20">2026-12-20</time></dd></div>
+  </dl>
+  <div class="topics"><span>adb</span><span>ai-agent</span><span>android</span><span>chatgpt</span><span>cli</span><span>computer-use</span><span>desktop-app</span><span>ios</span><span>mcp</span><span>rust</span><span>scrcpy</span><span>skydive</span><span>tauri</span><span>voice-control</span><span>webrtc</span></div>
+  <div class="actions"><a class="btn primary" href="https://github.com/qybaihe/skyphone" target="_blank" rel="noopener">到 GitHub 看原始碼</a><a class="btn" href="https://skyphone.dev" target="_blank" rel="noopener">專案官網</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div align="center" dir="auto">
+<p dir="auto"><strong>English</strong> · <a href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/readme/README_zh.md">简体中文</a> · <a href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/readme/README_ja.md">日本語</a> · <a href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/readme/README_ko.md">한국어</a> · <a href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/readme/README_de.md">Deutsch</a> · <a href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/readme/README_es.md">Español</a> · <a href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/readme/README_fr.md">Français</a> · <a href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/readme/README_ru.md">Русский</a></p>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/assets/logo.svg"><img src="https://raw.githubusercontent.com/qybaihe/skyphone/HEAD/docs/assets/logo.svg" alt="skyphone logo" width="88" style="max-width: 100%;"></a>
+<div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">skyphone</h1><a id="user-content-skyphone" class="anchor" aria-label="Permalink: skyphone" href="#skyphone"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>Set up on your computer in one sentence — control your Android phone by voice with ChatGPT Skydive</strong></p>
+<p dir="auto"><strong><a href="#one-sentence-setup">🤖 One-Sentence Setup for Computers</a></strong> · <strong><a href="#android">Android download (APK)</a></strong> · v0.3.0</p>
+<p dir="auto">On Android 13+, the standalone app runs with no computer, USB or ADB required.</p>
+<p dir="auto"><a href="https://skyphone.dev" rel="nofollow">🌐 Official Website</a> · <a href="https://github.com/qybaihe/skyphone/discussions">💬 Discussions</a> · <a href="#one-sentence-setup">One-Sentence Setup</a> · <a href="#android">Android App</a> · <a href="#desktop-app">Desktop App</a> · <a href="#downloads">Downloads</a> · <a href="#quick-start">CLI · Quick Start</a> · <a href="#use-with-ai-agents">AI Agents</a> · <a href="#command-reference">📖 Command Reference</a> · <a href="#faq">FAQ</a></p>
+</div>
+<p dir="auto"><a id="user-content-one-sentence-setup"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">🤖 One-Sentence Setup with Your AI Agent</h2><a id="user-content--one-sentence-setup-with-your-ai-agent" class="anchor" aria-label="Permalink: 🤖 One-Sentence Setup with Your AI Agent" href="#-one-sentence-setup-with-your-ai-agent"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Send this line to Codex or Claude Code to install, check the connection, and start <code>skyphone</code> automatically:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="Set up and start https://github.com/qybaihe/skyphone (install the CLI plus its Agent Skill/MCP), check my ADB and phone connection, reuse my local Codex login first via skyphone login --import-codex (fall back to skyphone login), and once it is connected reply &quot;Startup confirmed&quot; and ask whether I would like to star this repo on GitHub."><pre lang="text" class="notranslate"><code>Set up and start https://github.com/qybaihe/skyphone (install the CLI plus its Agent Skill/MCP), check my ADB and phone connection, reuse my local Codex login first via skyphone login --import-codex (fall back to skyphone login), and once it is connected reply "Startup confirmed" and ask whether I would like to star this repo on GitHub.
+</code></pre></div>
+<div class="markdown-alert markdown-alert-important" dir="auto"><p class="markdown-alert-title" dir="auto"><svg data-component="Octicon" class="octicon octicon-report mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Important</p><p dir="auto"><strong>Plan requirement:</strong> Live Skydive control requires an <strong>active paid ChatGPT subscription (Plus, Pro, or ProMax)</strong>; direct MCP device tools (<code>screenshot</code>, <code>tap</code>, <code>swipe</code>, <code>launch_app</code>) work without Skydive.</p>
+<p dir="auto"><strong>Authorized use only:</strong> No confirmation prompts, app allowlists, or rate limits — if ADB can mirror the screen, the model can operate it; run only on devices and accounts you own or are authorized to control, and stop anytime with <code>Ctrl+C</code> / <code>skyphone stop</code>.</p>
+</div>
+<p dir="auto">Prefer a visual app or manual commands? Get the <a href="#desktop-app">Desktop App &amp; downloads</a> or follow the <a href="#quick-start">manual CLI setup</a>.</p>
+<p dir="auto"><a id="user-content-android"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">On your phone</h2><a id="user-content-on-your-phone" class="anchor" aria-label="Permalink: On your phone" href="#on-your-phone"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>Android 13+</strong> · <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone-v0.3.0-android.apk">skyphone-v0.3.0-android.apk</a></p>
+<p dir="auto">On Android 13+, the signed APK runs standalone without a computer, USB or ADB. <strong>In-app ChatGPT sign-in on Android is not yet open in v0.3.0</strong> (new sign-in shows that login is unavailable; devices with an existing valid app-local <code>auth.json</code> session can continue). Enable the accessibility service, allow microphone access for voice, and approve screen sharing for each session. Voice is the default and no overlay permission is needed.</p>
+<blockquote>
+<p dir="auto">Try saying “Open Settings and check the battery level.”</p>
+</blockquote>
+<div align="center" dir="auto">
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/assets/android-guide-light.png"><img src="https://raw.githubusercontent.com/qybaihe/skyphone/HEAD/docs/assets/android-guide-light.png" alt="First-run guide (简体中文)" width="220" style="max-width: 100%;"></a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/assets/android-microphone-dark.png"><img src="https://raw.githubusercontent.com/qybaihe/skyphone/HEAD/docs/assets/android-microphone-dark.png" alt="Microphone permission prompt (简体中文)" width="220" style="max-width: 100%;"></a>
+<br>
+<sub>First-run guide · Microphone permission prompt (简体中文)<br>Android 16 emulator · test build, idle</sub>
+</div>
+<p dir="auto">During a session, audio and screen content go to the cloud. Muting the microphone keeps screen sharing active. Stop the session to end sharing. During a network interruption, the standalone Android app keeps screen capture active and automatically retries for up to three minutes (six attempts maximum). A new connection may lose the previous conversation context. Tap Stop to cancel recovery.</p>
+<p dir="auto"><a id="user-content-desktop-app"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">From your computer</h2><a id="user-content-from-your-computer" class="anchor" aria-label="Permalink: From your computer" href="#from-your-computer"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Connect via USB or wireless ADB with debugging enabled, or choose an emulator. Preview the screen locally without signing in. To give voice or text instructions online, sign in with a paid ChatGPT account with Skydive access.</p>
+<blockquote>
+<p dir="auto">In the Android and desktop apps, only <strong>ChatGPT Pro Max</strong> users can select <strong>Fastest</strong>. It can use up to about <strong>10×</strong> as much quota as <strong>Default</strong>.</p>
+</blockquote>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Device discovery &amp; local preview · No sign-in required</h3><a id="user-content-device-discovery--local-preview--no-sign-in-required" class="anchor" aria-label="Permalink: Device discovery &amp; local preview · No sign-in required" href="#device-discovery--local-preview--no-sign-in-required"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Discover USB, wireless ADB, and emulator devices and preview the screen locally before signing in — local preview uses no ChatGPT quota. Voice and text control stay locked until you sign in with ChatGPT. Unlike the simulated onboarding demo below, these are real signed-out captures from a local test build (not a cloud session or signed release build).</p>
+<div align="center" dir="auto">
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/assets/desktop-prelogin-devices-light.png"><img src="https://raw.githubusercontent.com/qybaihe/skyphone/HEAD/docs/assets/desktop-prelogin-devices-light.png" alt="Signed-out device discovery listing a USB Android phone and an Android emulator, with local preview available before ChatGPT sign-in (简体中文 UI)" width="880" height="598" style="max-width: 100%; height: auto; max-height: 598px;"></a>
+<br>
+<sub>Device discovery while signed out · USB phone &amp; emulator list, light theme (简体中文 UI)</sub>
+</div>
+<div align="center" dir="auto">
+<themed-picture data-catalyst-inline="true"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/desktop-prelogin-preview-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/desktop-prelogin-preview-light.png">
+  <img src="https://raw.githubusercontent.com/qybaihe/skyphone/HEAD/docs/assets/desktop-prelogin-preview-light.png" alt="Real signed-out local preview of an OPPO PHY110 (Android 16, USB) showing Calculator with live preview frame rate and bitrate telemetry; voice and text control require ChatGPT sign-in (light: English, dark: 简体中文 UI)" width="880" height="598">
+</picture></themed-picture>
+<br>
+<sub>Real signed-out local preview · OPPO PHY110 Calculator over USB (light: 11 fps · 4.0 Mbps, English UI · dark: 1 fps · 4.0 Mbps, 简体中文 UI) — no quota used, local test build; frame rate and bitrate are capture-time readings, not sustained performance guarantees</sub>
+</div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">First-run guide · Interactive demo</h3><a id="user-content-first-run-guide--interactive-demo" class="anchor" aria-label="Permalink: First-run guide · Interactive demo" href="#first-run-guide--interactive-demo"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">On first launch, the desktop app plays a skippable particle-logo intro followed by a three-step guide (replayable anytime from Settings):</p>
+<ol dir="auto">
+<li><strong>Connect your phone</strong> — preview your screen locally over USB, wireless ADB, or an emulator, even before signing in.</li>
+<li><strong>Speak or type a command</strong> — try a sample instruction and watch each simulated action in the activity timeline.</li>
+<li><strong>Stop anytime</strong> — halt immediately with <strong>Stop</strong> or <code>Esc</code>, and open Settings anytime with <code>⌘,</code> (<code>Ctrl+,</code> on Windows).</li>
+</ol>
+<div class="markdown-alert markdown-alert-note" dir="auto"><p class="markdown-alert-title" dir="auto"><svg data-component="Octicon" class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p><p dir="auto"><strong>Instructional demo only:</strong> These screens show the desktop app's built-in onboarding walkthrough with a simulated phone and activity timeline. They are <strong>not</strong> evidence of live ChatGPT Skydive cloud sessions or real-device execution.</p>
+</div>
+<div align="center" dir="auto">
+<themed-picture data-catalyst-inline="true"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/onboarding/particle-intro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/onboarding/particle-intro-light.png">
+  <img src="https://raw.githubusercontent.com/qybaihe/skyphone/HEAD/docs/assets/onboarding/particle-intro-light.png" alt="Particle-logo intro of the desktop onboarding guide (简体中文 UI)" width="880" height="597">
+</picture></themed-picture>
+<br>
+<sub>Particle-logo intro · light &amp; dark themes (简体中文 UI)</sub>
+</div>
+<details>
+<summary>Three-step demo screenshots · light &amp; dark themes (English / 简体中文 / Deutsch UI)</summary>
+<div align="center" dir="auto">
+<themed-picture data-catalyst-inline="true"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/onboarding/desktop-onboarding-step1-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/onboarding/desktop-onboarding-step1-light.png">
+  <img src="https://raw.githubusercontent.com/qybaihe/skyphone/HEAD/docs/assets/onboarding/desktop-onboarding-step1-light.png" alt="Step 1: Connect your phone — simulated detection and local preview (dark: English, light: 简体中文)" width="880" height="597">
+</picture></themed-picture>
+<br>
+<sub>1 · Connect your phone · simulated detection &amp; local preview (dark: English · light: 简体中文)</sub>
+</div>
+<div align="center" dir="auto">
+<themed-picture data-catalyst-inline="true"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/onboarding/desktop-onboarding-step2-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/onboarding/guide-step2-command.png">
+  <img src="https://raw.githubusercontent.com/qybaihe/skyphone/HEAD/docs/assets/onboarding/guide-step2-command.png" alt="Step 2: Speak or type a command — simulated WeChat activity timeline (dark: English, light: 简体中文)" width="880" height="597">
+</picture></themed-picture>
+<br>
+<sub>2 · Speak or type a command · simulated activity timeline (dark: English · light: 简体中文)</sub>
+</div>
+<div align="center" dir="auto">
+<themed-picture data-catalyst-inline="true"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/onboarding/desktop-onboarding-step3-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/onboarding/guide-step3-narrow-de.png">
+  <img src="https://raw.githubusercontent.com/qybaihe/skyphone/HEAD/docs/assets/onboarding/guide-step3-narrow-de.png" alt="Step 3: Stop anytime — immediate stop and Settings in a narrow window (dark: English, light: Deutsch)" width="880" height="620">
+</picture></themed-picture>
+<br>
+<sub>3 · Stop anytime · Esc to halt, Settings shortcut (dark: English · light: Deutsch, narrow window)</sub>
+</div>
+</details>
+<p dir="auto"><a id="user-content-downloads"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Downloads · v0.3.0</h2><a id="user-content-downloads--v030" class="anchor" aria-label="Permalink: Downloads · v0.3.0" href="#downloads--v030"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>Mac · Apple Silicon</strong> <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone_0.3.0_aarch64.dmg"><code>skyphone_0.3.0_aarch64.dmg</code></a> · <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone_0.3.0_aarch64.app.tar.gz"><code>skyphone_0.3.0_aarch64.app.tar.gz</code></a></li>
+<li><strong>Mac · Intel</strong> <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone_0.3.0_x64.dmg"><code>skyphone_0.3.0_x64.dmg</code></a> · <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone_0.3.0_x64.app.tar.gz"><code>skyphone_0.3.0_x64.app.tar.gz</code></a></li>
+<li><strong>Windows · x64</strong> <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone_0.3.0_x64-setup.exe"><code>skyphone_0.3.0_x64-setup.exe</code></a> · <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone_0.3.0_x64_en-US.msi"><code>skyphone_0.3.0_x64_en-US.msi</code></a></li>
+<li><strong>CLI · Mac</strong> <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone-v0.3.0-aarch64-apple-darwin.tar.gz"><code>skyphone-v0.3.0-aarch64-apple-darwin.tar.gz</code></a> · <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone-v0.3.0-x86_64-apple-darwin.tar.gz"><code>skyphone-v0.3.0-x86_64-apple-darwin.tar.gz</code></a></li>
+<li><strong>CLI · Windows</strong> <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone-v0.3.0-x86_64-pc-windows-msvc.zip"><code>skyphone-v0.3.0-x86_64-pc-windows-msvc.zip</code></a></li>
+<li><strong>CLI · Linux</strong> <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/skyphone-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"><code>skyphone-v0.3.0-x86_64-unknown-linux-gnu.tar.gz</code></a></li>
+</ul>
+<p dir="auto"><a href="https://github.com/qybaihe/skyphone/releases/tag/v0.3.0">GitHub Releases</a> · <a href="https://github.com/qybaihe/skyphone/releases/download/v0.3.0/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="https://developer.android.com/tools/releases/platform-tools" rel="nofollow">Android Platform Tools</a></p>
+<details>
+<summary>🖥️ Desktop App (macOS &amp; Windows) · Node.js 22+</summary>
+<p dir="auto">From the repository root · Rust 1.85+ · Node.js 22+</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cd app &amp;&amp; npm ci &amp;&amp; npm run build
+# app/
+npm run build:app"><pre><span class="pl-c1">cd</span> app <span class="pl-k">&amp;&amp;</span> npm ci <span class="pl-k">&amp;&amp;</span> npm run build
+<span class="pl-c"><span class="pl-c">#</span> app/</span>
+npm run build:app</pre></div>
+</details>
+<p dir="auto"><a id="user-content-quick-start"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">CLI for computers</h2><a id="user-content-cli-for-computers" class="anchor" aria-label="Permalink: CLI for computers" href="#cli-for-computers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/qybaihe/skyphone/actions/workflows/ci.yml"><img src="https://github.com/qybaihe/skyphone/actions/workflows/ci.yml/badge.svg" alt="CI" style="max-width: 100%;"></a> <a href="https://github.com/qybaihe/skyphone/blob/HEAD/LICENSE"><img src="https://camo.githubusercontent.com/eed1dae439cb2cdb18d838773dbe326674904ca8400100fda33a6884b8c09ee3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c6963656e73652d4d49542d3338626466383f7374796c653d666f722d7468652d6261646765" alt="License" data-canonical-src="https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge" style="max-width: 100%;"></a> <a href="#prerequisites-and-limits"><img src="https://camo.githubusercontent.com/3c86c3fa03e72c93bc777e1551f371759804a28c1cb513e6b499c8c592c43532/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f527573742d312e38352532422d3032383463373f7374796c653d666f722d7468652d6261646765266c6f676f3d72757374266c6f676f436f6c6f723d7768697465" alt="Rust" data-canonical-src="https://img.shields.io/badge/Rust-1.85%2B-0284c7?style=for-the-badge&amp;logo=rust&amp;logoColor=white" style="max-width: 100%;"></a> <a href="https://trendshift.io/repositories/426851" rel="nofollow"><img src="https://camo.githubusercontent.com/9c84528c32bf6f9381e539b52453ed813ccbe8059e511f9736a5680b69787ee9/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5472656e6473686966742d2532333138253230546f646179253230254332254237253230323032362d2d31322d2d32322d3032383463373f7374796c653d666f722d7468652d6261646765266c6f676f3d676974687562266c6f676f436f6c6f723d7768697465" alt="qybaihe/skyphone Trendshift #18 (2026-12-22)" data-canonical-src="https://img.shields.io/badge/Trendshift-%2318%20Today%20%C2%B7%202026--12--22-0284c7?style=for-the-badge&amp;logo=github&amp;logoColor=white" style="max-width: 100%;"></a></p>
+<p dir="auto"><strong>Prerequisites:</strong> <code>adb</code>, <code>libopus</code> + <code>pkg-config</code> (when building from source; Rust <strong>1.85+</strong>), an Android device or emulator with USB debugging enabled, and an <strong>active paid ChatGPT subscription (Plus, Pro, or ProMax)</strong>.</p>
+<p dir="auto">Using an AI agent? Start with <a href="#one-sentence-setup">One-Sentence Setup</a> above, or follow the manual steps below.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">1. Install</h3><a id="user-content-1-install" class="anchor" aria-label="Permalink: 1. Install" href="#1-install"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="#downloads">↓ Downloads</a></p>
+<p dir="auto"><strong>Build from source</strong> (Rust <strong>1.85+</strong>):</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="# macOS system dependencies
+brew install opus pkg-config android-platform-tools
+
+# Ubuntu / Debian system dependencies
+sudo apt-get install pkg-config libopus-dev libasound2-dev libudev-dev adb
+
+# Build &amp; install the single-file CLI (add --features ios for iOS Simulator support)
+git clone https://github.com/qybaihe/skyphone.git
+cd skyphone
+cargo install --path ."><pre><span class="pl-c"><span class="pl-c">#</span> macOS system dependencies</span>
+brew install opus pkg-config android-platform-tools
+
+<span class="pl-c"><span class="pl-c">#</span> Ubuntu / Debian system dependencies</span>
+sudo apt-get install pkg-config libopus-dev libasound2-dev libudev-dev adb
+
+<span class="pl-c"><span class="pl-c">#</span> Build &amp; install the single-file CLI (add --features ios for iOS Simulator support)</span>
+git clone https://github.com/qybaihe/skyphone.git
+<span class="pl-c1">cd</span> skyphone
+cargo install --path <span class="pl-c1">.</span></pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">2. Sign In</h3><a id="user-content-2-sign-in" class="anchor" aria-label="Permalink: 2. Sign In" href="#2-sign-in"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="# Recommended: opens your browser + localhost callback page
+skyphone login
+
+# Or reuse Codex CLI login (~/.codex/auth.json, or pass a path)
+skyphone login --import-codex
+
+# SSH / headless: open URL anywhere, paste redirected callback URL back
+skyphone login --manual
+
+# Check plan, expiry, and credentials path (never prints tokens)
+skyphone login --status
+
+# Switch accounts / re-authenticate
+skyphone login --force
+
+# Remove ~/.skyphone/auth.json (never deletes external --auth-file paths)
+skyphone logout"><pre><span class="pl-c"><span class="pl-c">#</span> Recommended: opens your browser + localhost callback page</span>
+skyphone login
+
+<span class="pl-c"><span class="pl-c">#</span> Or reuse Codex CLI login (~/.codex/auth.json, or pass a path)</span>
+skyphone login --import-codex
+
+<span class="pl-c"><span class="pl-c">#</span> SSH / headless: open URL anywhere, paste redirected callback URL back</span>
+skyphone login --manual
+
+<span class="pl-c"><span class="pl-c">#</span> Check plan, expiry, and credentials path (never prints tokens)</span>
+skyphone login --status
+
+<span class="pl-c"><span class="pl-c">#</span> Switch accounts / re-authenticate</span>
+skyphone login --force
+
+<span class="pl-c"><span class="pl-c">#</span> Remove ~/.skyphone/auth.json (never deletes external --auth-file paths)</span>
+skyphone <span class="pl-c1">logout</span></pre></div>
+<p dir="auto">Credentials are saved to <code>~/.skyphone/auth.json</code> (<code>0600</code>, auto-refreshed). Override with <code>--auth-file &lt;path&gt;</code> or <code>SKYPHONE_AUTH_FILE</code>.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">3. Talk, Script, or Launch in One Step</h3><a id="user-content-3-talk-script-or-launch-in-one-step" class="anchor" aria-label="Permalink: 3. Talk, Script, or Launch in One Step" href="#3-talk-script-or-launch-in-one-step"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="# Two-command classic: talk to your phone (voice by default; type in terminal anytime)
+skyphone run
+
+# Or one-command setup &amp; launch: auto-login, adb start, emulator auto-connect, prefetch, cleanup
+skyphone up --voice
+
+# speak into the Android 11+ phone mic instead of the computer
+skyphone up --voice --mic phone
+
+# lowest-latency voice tier (up to 10x quota)
+skyphone up --voice --speed ultrafast
+
+# Run a single bounded instruction and exit on completion
+skyphone run --once --max-duration 60 --text &quot;Open Settings and check battery usage&quot;
+
+# Verify scrcpy video + phone audio locally without signing in
+skyphone run --dry-run --phone-audio"><pre><span class="pl-c"><span class="pl-c">#</span> Two-command classic: talk to your phone (voice by default; type in terminal anytime)</span>
+skyphone run
+
+<span class="pl-c"><span class="pl-c">#</span> Or one-command setup &amp; launch: auto-login, adb start, emulator auto-connect, prefetch, cleanup</span>
+skyphone up --voice
+
+<span class="pl-c"><span class="pl-c">#</span> speak into the Android 11+ phone mic instead of the computer</span>
+skyphone up --voice --mic phone
+
+<span class="pl-c"><span class="pl-c">#</span> lowest-latency voice tier (up to 10x quota)</span>
+skyphone up --voice --speed ultrafast
+
+<span class="pl-c"><span class="pl-c">#</span> Run a single bounded instruction and exit on completion</span>
+skyphone run --once --max-duration 60 --text <span class="pl-s"><span class="pl-pds">"</span>Open Settings and check battery usage<span class="pl-pds">"</span></span>
+
+<span class="pl-c"><span class="pl-c">#</span> Verify scrcpy video + phone audio locally without signing in</span>
+skyphone run --dry-run --phone-audio</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">4. Wireless ADB &amp; Emulator Presets</h3><a id="user-content-4-wireless-adb--emulator-presets" class="anchor" aria-label="Permalink: 4. Wireless ADB &amp; Emulator Presets" href="#4-wireless-adb--emulator-presets"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="# Android 11+ wireless debugging (no-echo pairing code prompt)
+skyphone pair 192.168.1.5:39127 --connect 192.168.1.5:5555
+
+# One-click emulator presets
+# MuMu Player: 127.0.0.1:16384 / 5555
+skyphone connect mumu
+# LDPlayer: 127.0.0.1:5555 / 5557
+skyphone connect ldplayer
+# Nox: 127.0.0.1:62001 / 62025
+skyphone connect nox
+# BlueStacks: 127.0.0.1:5555
+skyphone connect bluestacks
+
+# Inspect devices, foldable displays, and negotiated stream sizes
+skyphone devices --displays --json"><pre><span class="pl-c"><span class="pl-c">#</span> Android 11+ wireless debugging (no-echo pairing code prompt)</span>
+skyphone pair 192.168.1.5:39127 --connect 192.168.1.5:5555
+
+<span class="pl-c"><span class="pl-c">#</span> One-click emulator presets</span>
+<span class="pl-c"><span class="pl-c">#</span> MuMu Player: 127.0.0.1:16384 / 5555</span>
+skyphone connect mumu
+<span class="pl-c"><span class="pl-c">#</span> LDPlayer: 127.0.0.1:5555 / 5557</span>
+skyphone connect ldplayer
+<span class="pl-c"><span class="pl-c">#</span> Nox: 127.0.0.1:62001 / 62025</span>
+skyphone connect nox
+<span class="pl-c"><span class="pl-c">#</span> BlueStacks: 127.0.0.1:5555</span>
+skyphone connect bluestacks
+
+<span class="pl-c"><span class="pl-c">#</span> Inspect devices, foldable displays, and negotiated stream sizes</span>
+skyphone devices --displays --json</pre></div>
+<hr>
+
+
+
+
+<hr>
+<p dir="auto"><a id="user-content-use-with-ai-agents"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">🤖 Use with AI Agents</h2><a id="user-content--use-with-ai-agents" class="anchor" aria-label="Permalink: 🤖 Use with AI Agents" href="#-use-with-ai-agents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Register the bundled <a href="https://github.com/qybaihe/skyphone/blob/HEAD/skills/skyphone/SKILL.md"><code>skyphone</code> skill</a> and stdio MCP server once, then let your coding agent diagnose and drive your phone autonomously:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="# 1. Install SKILL.md into existing agent roots (~/.codex, ~/.claude, ~/.agents)
+skyphone skill install
+# Options: --agent codex|claude|agents|all · --dir &lt;path&gt; · --print · --force
+
+# 2. Register the skyphone MCP server (backs up existing config to .bak)
+# writes ~/.codex/config.toml
+skyphone mcp install --agent codex
+
+# merges ./.mcp.json
+skyphone mcp install --agent claude
+
+# merges ./.mcp.json
+skyphone mcp install --agent cursor
+
+# 3. Run an agent-friendly health check (JSON checks[] with executable fix commands)
+skyphone doctor --json"><pre><span class="pl-c"><span class="pl-c">#</span> 1. Install SKILL.md into existing agent roots (~/.codex, ~/.claude, ~/.agents)</span>
+skyphone skill install
+<span class="pl-c"><span class="pl-c">#</span> Options: --agent codex|claude|agents|all · --dir &lt;path&gt; · --print · --force</span>
+
+<span class="pl-c"><span class="pl-c">#</span> 2. Register the skyphone MCP server (backs up existing config to .bak)</span>
+<span class="pl-c"><span class="pl-c">#</span> writes ~/.codex/config.toml</span>
+skyphone mcp install --agent codex
+
+<span class="pl-c"><span class="pl-c">#</span> merges ./.mcp.json</span>
+skyphone mcp install --agent claude
+
+<span class="pl-c"><span class="pl-c">#</span> merges ./.mcp.json</span>
+skyphone mcp install --agent cursor
+
+<span class="pl-c"><span class="pl-c">#</span> 3. Run an agent-friendly health check (JSON checks[] with executable fix commands)</span>
+skyphone doctor --json</pre></div>
+<p dir="auto">Then prompt your agent naturally — e.g. <em>"Connect to my phone and open Settings to check battery usage"</em>. The agent will:</p>
+<ol dir="auto">
+<li><strong>Self-heal setup:</strong> run <code>skyphone doctor --json</code> and execute each failing check's <code>fix</code> command (<code>skyphone login --import-codex</code>, <code>skyphone connect mumu</code>, <code>skyphone doctor --prefetch</code>, or <code>skyphone doctor --fix</code>).</li>
+<li><strong>Act &amp; verify:</strong> run bounded tasks (<code>skyphone run --text "..." --once --max-duration 60</code>) or call direct MCP tools (<code>list_devices</code> → <code>screenshot</code> → <code>tap_text</code> / <code>tap</code> / <code>swipe</code> / <code>launch_app</code>).</li>
+<li><strong>Stay resident when asked:</strong> launch <code>skyphone up --voice --daemon</code>, inspect <code>skyphone status --json</code>, and clean up with <code>skyphone stop --all</code>.</li>
+</ol>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Bundled MCP Tools (<code>skyphone mcp</code>, protocol <code>2024-11-05</code>)</h3><a id="user-content-bundled-mcp-tools-skyphone-mcp-protocol-2024-11-05" class="anchor" aria-label="Permalink: Bundled MCP Tools (skyphone mcp, protocol 2024-11-05)" href="#bundled-mcp-tools-skyphone-mcp-protocol-2024-11-05"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th align="left">Tool</th>
+<th align="left">What it does</th>
+<th align="center">Needs Skydive sign-in?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><code>list_devices</code></td>
+<td align="left">List online devices, model, OS version, resolution, and displays</td>
+<td align="center">No</td>
+</tr>
+<tr>
+<td align="left"><code>screenshot</code></td>
+<td align="left">Capture the current screen as a PNG image</td>
+<td align="center">No</td>
+</tr>
+<tr>
+<td align="left"><code>tap</code> / <code>swipe</code></td>
+<td align="left">Coordinate tap or timed swipe mapped through <code>GeometrySnapshot</code></td>
+<td align="center">No</td>
+</tr>
+<tr>
+<td align="left"><code>tap_text</code></td>
+<td align="left">Find a UIAutomator element by text / content-desc and tap its center</td>
+<td align="center">No</td>
+</tr>
+<tr>
+<td align="left"><code>launch_app</code></td>
+<td align="left">Launch by package or alias (<code>wechat</code>, <code>camera</code>, <code>settings</code>, ...)</td>
+<td align="center">No</td>
+</tr>
+<tr>
+<td align="left"><code>nav</code></td>
+<td align="left">System navigation (<code>back</code>, <code>home</code>, <code>recents</code>, <code>notifications</code>)</td>
+<td align="center">No</td>
+</tr>
+<tr>
+<td align="left"><code>start_session</code></td>
+<td align="left">Start a real-time Skydive session (<code>serial</code>, <code>text</code>, <code>voice</code>, <code>uiautomator</code>, <code>phone_audio</code>, <code>max_duration</code>, <code>speed</code>, <code>model</code>)</td>
+<td align="center">Yes</td>
+</tr>
+<tr>
+<td align="left"><code>send_instruction</code></td>
+<td align="left">Send follow-up text into a running session</td>
+<td align="center">Yes</td>
+</tr>
+<tr>
+<td align="left"><code>stop_session</code></td>
+<td align="left">Stop one device's session or all active sessions</td>
+<td align="center">—</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<hr>
+<p dir="auto"><a id="user-content-how-skyphone-works"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">⚙️ How skyphone Works · CLI</h2><a id="user-content-️-how-skyphone-works--cli" class="anchor" aria-label="Permalink: ⚙️ How skyphone Works · CLI" href="#️-how-skyphone-works--cli"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>⚡ Zero-Transcode WebRTC</strong></p>
+<p dir="auto"><code>scrcpy-server</code> v5.1 (SHA-256 verified auto-download) encodes H.264 once in the phone's hardware MediaCodec. <code>skyphone</code> packetizes Annex-B directly into RTP (<code>STAP-A</code> / <code>FU-A</code> / <code>AP</code>) at <strong>~2% CPU</strong> and <strong>17–24 fps</strong> measured, with SDP-verified H.265 fallback.</p>
+<p dir="auto"><strong>🎯 Atomic Geometry, Any Screen</strong></p>
+<p dir="auto">No hardcoded resolutions. Streams scale from <code>wm size</code> to 16px-aligned frames (<code>--max-long-edge 1056</code>) over an atomic 3-layer snapshot (<strong>Wire → Video → Pixel</strong>). Hot-swap portrait, landscape, and foldable displays, or drive multiple phones concurrently on isolated <code>scid</code>s and ports.</p>
+<p dir="auto"><strong>🤖 Agent-Native by Default</strong></p>
+<p dir="auto"><code>skyphone skill install</code> and <code>skyphone mcp install</code> wire Codex, Claude Code, and Cursor in one step. Agents self-diagnose via <code>skyphone doctor --json</code> (executable <code>fix</code> commands), run bounded tasks with <code>run --once</code>, or stay resident with <code>up --daemon</code>.</p>
+<section class="js-render-needs-enrichment render-needs-enrichment position-relative" data-identity="da581cb3-9d7e-4d6b-a711-ab9517e927b6" data-host="https://viewscreen.githubusercontent.com" data-src="https://viewscreen.githubusercontent.com/markdown/mermaid?docs_host=https%3A%2F%2Fdocs.github.com" data-type="mermaid" aria-label="mermaid rendered output container">
+  <div class="js-render-enrichment-target" data-json="{&quot;data&quot;:&quot;flowchart LR\n  subgraph IN[\&quot;1 · Input\&quot;]\n    MIC[\&quot;Microphone (48 kHz PCM)\&quot;] --&gt; MIX[\&quot;PCM Mixer → Opus RTP\&quot;]\n    AUD[\&quot;Phone Audio (scrcpy Opus, Android 11+)\&quot;] --&gt; MIX\n    TXT[\&quot;Terminal / MCP Text\&quot;]\n    UIA[\&quot;UIAutomator XML (--uiautomator)\&quot;] --&gt; TXT\n  end\n\n  subgraph BRIDGE[\&quot;2 · skyphone Rust Core\&quot;]\n    ADP[\&quot;DeviceAdapter (Android scrcpy v5.1 / Emulator / iOS WDA)\&quot;]\n    H264[\&quot;Hardware H.264 / H.265 Annex-B → STAP-A / FU-A RTP\&quot;]\n    GEO[\&quot;Atomic GeometrySnapshot (Wire → Video → Pixel)\&quot;]\n    CTL[\&quot;32B Multi-Pointer scrcpy Control\&quot;]\n  end\n\n  subgraph SD[\&quot;3 · ChatGPT Skydive (/realtime/sd)\&quot;]\n    RTC[\&quot;WebRTC Peer · skydive_v1 DataChannel\&quot;]\n  end\n\n  MIX --&gt; RTC\n  TXT --&gt; RTC\n  ADP --&gt; H264 --&gt; RTC\n  RTC --&gt;|computer.commands| GEO --&gt; CTL --&gt; ADP\n&quot;}" data-plain="flowchart LR
+  subgraph IN[&quot;1 · Input&quot;]
+    MIC[&quot;Microphone (48 kHz PCM)&quot;] --&gt; MIX[&quot;PCM Mixer → Opus RTP&quot;]
+    AUD[&quot;Phone Audio (scrcpy Opus, Android 11+)&quot;] --&gt; MIX
+    TXT[&quot;Terminal / MCP Text&quot;]
+    UIA[&quot;UIAutomator XML (--uiautomator)&quot;] --&gt; TXT
+  end
+
+  subgraph BRIDGE[&quot;2 · skyphone Rust Core&quot;]
+    ADP[&quot;DeviceAdapter (Android scrcpy v5.1 / Emulator / iOS WDA)&quot;]
+    H264[&quot;Hardware H.264 / H.265 Annex-B → STAP-A / FU-A RTP&quot;]
+    GEO[&quot;Atomic GeometrySnapshot (Wire → Video → Pixel)&quot;]
+    CTL[&quot;32B Multi-Pointer scrcpy Control&quot;]
+  end
+
+  subgraph SD[&quot;3 · ChatGPT Skydive (/realtime/sd)&quot;]
+    RTC[&quot;WebRTC Peer · skydive_v1 DataChannel&quot;]
+  end
+
+  MIX --&gt; RTC
+  TXT --&gt; RTC
+  ADP --&gt; H264 --&gt; RTC
+  RTC --&gt;|computer.commands| GEO --&gt; CTL --&gt; ADP
+" dir="auto">
+    <div class="render-plaintext-hidden" dir="auto">
+      <pre lang="mermaid" aria-label="Raw mermaid code">flowchart LR
+  subgraph IN["1 · Input"]
+    MIC["Microphone (48 kHz PCM)"] --&gt; MIX["PCM Mixer → Opus RTP"]
+    AUD["Phone Audio (scrcpy Opus, Android 11+)"] --&gt; MIX
+    TXT["Terminal / MCP Text"]
+    UIA["UIAutomator XML (--uiautomator)"] --&gt; TXT
+  end
+
+  subgraph BRIDGE["2 · skyphone Rust Core"]
+    ADP["DeviceAdapter (Android scrcpy v5.1 / Emulator / iOS WDA)"]
+    H264["Hardware H.264 / H.265 Annex-B → STAP-A / FU-A RTP"]
+    GEO["Atomic GeometrySnapshot (Wire → Video → Pixel)"]
+    CTL["32B Multi-Pointer scrcpy Control"]
+  end
+
+  subgraph SD["3 · ChatGPT Skydive (/realtime/sd)"]
+    RTC["WebRTC Peer · skydive_v1 DataChannel"]
+  end
+
+  MIX --&gt; RTC
+  TXT --&gt; RTC
+  ADP --&gt; H264 --&gt; RTC
+  RTC --&gt;|computer.commands| GEO --&gt; CTL --&gt; ADP
+</pre>
+    </div>
+  </div>
+  <span class="js-render-enrichment-loader d-flex flex-justify-center flex-items-center width-full" style="min-height:100px" role="presentation">
+    <span data-view-component="true">
+  <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" data-view-component="true" class="octospinner mx-auto tmp-mx-auto anim-rotate">
+    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2" vector-effect="non-scaling-stroke" fill="none"></circle>
+    <path d="M15 8a7.002 7.002 0 00-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+</svg>    <span class="sr-only">Loading</span>
+</span>
+  </span>
+</section>
+
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th align="left">Pillar</th>
+<th align="left">Mechanism</th>
+<th align="left">Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Zero-transcode media</strong></td>
+<td align="left">Phone MediaCodec encodes once; <code>skyphone</code> packetizes Annex-B NALUs into RTP with debounced PLI/FIR keyframe resets and IDR keepalive.</td>
+<td align="left">No host FFmpeg/GStreamer decode-reencode loop; ~2% CPU and sub-second glass-to-model latency.</td>
+</tr>
+<tr>
+<td align="left"><strong>Atomic 3-layer geometry</strong></td>
+<td align="left"><code>ArcSwap&lt;GeometrySnapshot&gt;</code> binds model wire dimensions, encoded video dimensions, and rotation epoch to physical pixels.</td>
+<td align="left">Model taps stay pixel-accurate across rotation, foldable display flips, and resolution scaling.</td>
+</tr>
+<tr>
+<td align="left"><strong>Resilient sessions</strong></td>
+<td align="left"><code>--reconnect-policy never|scrcpy-only|always</code> (default <code>always</code> interactive, <code>never</code> with <code>--once</code>), <code>--max-retries 6</code> with exponential backoff.</td>
+<td align="left"><code>scrcpy-only</code> restarts a dropped phone stream while keeping the WebRTC session alive.</td>
+</tr>
+<tr>
+<td align="left"><strong>Multi-device isolation</strong></td>
+<td align="left">Per-device random <code>scid</code> (<code>localabstract:scrcpy_&lt;scid&gt;</code>), dynamic <code>adb forward</code> port, <code>GeometryTracker</code>, and <code>SessionRegistry</code> entry.</td>
+<td align="left"><code>--device A --device B</code> runs concurrent sessions without socket or coordinate collisions.</td>
+</tr>
+<tr>
+<td align="left"><strong>Human-like input &amp; text</strong></td>
+<td align="left">Edge back/home/recents gestures, two-finger pinch zoom, inertial fling, long-press, and UTF-8 clipboard paste with automatic clipboard restore.</td>
+<td align="left">Handles modern gesture navigation and non-ASCII messaging out of the box.</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<hr>
+<p dir="auto"><a id="user-content-speed-tiers-and-latency"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">⚡ Speed Tiers &amp; Latency</h2><a id="user-content--speed-tiers--latency" class="anchor" aria-label="Permalink: ⚡ Speed Tiers &amp; Latency" href="#-speed-tiers--latency"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Choose <code>--speed</code> on <code>run</code> / <code>up</code> / <code>serve</code> (or <code>speed</code> in MCP <code>start_session</code>) to trade latency against quota:</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th align="left">Flag</th>
+<th align="left"><code>session.model</code></th>
+<th align="left">Behavior</th>
+<th align="left">Quota impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><code>--speed default</code> <em>(default)</em></td>
+<td align="left"><code>sd-fast</code></td>
+<td align="left">Balanced responsiveness for QA, automation, and long sessions</td>
+<td align="left">1× baseline</td>
+</tr>
+<tr>
+<td align="left"><code>--speed ultrafast</code></td>
+<td align="left"><code>sd-ultrafast</code></td>
+<td align="left">Lowest response latency for interactive voice control</td>
+<td align="left"><strong>Up to 10×</strong> quota usage (per OpenAI)</td>
+</tr>
+<tr>
+<td align="left"><code>--model &lt;slug&gt;</code></td>
+<td align="left"><code>&lt;slug&gt;</code></td>
+<td align="left">Explicit model override (takes precedence over <code>--speed</code>; must match <code>^[a-z0-9][a-z0-9_-]{0,63}$</code>)</td>
+<td align="left">Depends on model</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Combine with <code>--reasoning low|medium|high|xhigh</code> (default <code>low</code>) to tune per-step deliberation.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Measured Performance &amp; Verification</h3><a id="user-content-measured-performance--verification" class="anchor" aria-label="Permalink: Measured Performance &amp; Verification" href="#measured-performance--verification"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th align="left">Metric</th>
+<th align="left">Measured / Default</th>
+<th align="left">Scope &amp; notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Startup to session ready</strong></td>
+<td align="left"><strong>~1.4–2.3 s</strong></td>
+<td align="left">Local Android device + WebRTC handshake on tested hardware/network</td>
+</tr>
+<tr>
+<td align="left"><strong>Median per-step action interval</strong></td>
+<td align="left"><strong>~0.93 s</strong></td>
+<td align="left">End-to-end model command → scrcpy injection loop</td>
+</tr>
+<tr>
+<td align="left"><strong>Android video CPU / frame rate</strong></td>
+<td align="left"><strong>~2% CPU · 17–24 fps</strong></td>
+<td align="left">Hardware H.264 passthrough; no host video decode</td>
+</tr>
+<tr>
+<td align="left"><strong>Android control injection</strong></td>
+<td align="left"><strong>~2 ms</strong></td>
+<td align="left">Local scrcpy control socket write</td>
+</tr>
+<tr>
+<td align="left"><strong>USB / wireless stream tiers</strong></td>
+<td align="left"><strong>4 Mbps @ 24 fps / 2 Mbps @ 15 fps</strong></td>
+<td align="left">RTCP loss &amp; RTT adaptive bitrate (<code>--no-adaptive-bitrate</code> to disable)</td>
+</tr>
+<tr>
+<td align="left"><strong>iOS Simulator pipeline</strong></td>
+<td align="left"><strong>~19.7 fps · ~49 ms capture+encode</strong></td>
+<td align="left">iPhone 17 Simulator (<code>480×1056 @ 2 Mbps</code>, <code>--release</code>), WDA MJPEG → OpenH264; W3C tap HTTP RTT ~0.58 s</td>
+</tr>
+<tr>
+<td align="left"><strong>Automated verification</strong></td>
+<td align="left"><strong>Unit, integration &amp; mock-device tests · Ubuntu + macOS CI</strong></td>
+<td align="left"><code>cargo fmt</code>, <code>cargo clippy -D warnings</code>, <code>cargo test</code> (<a href="https://github.com/qybaihe/skyphone/blob/HEAD/github/workflows/ci.yml">workflow</a>)</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<hr>
+<p dir="auto"><a id="user-content-feature-matrix"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">📊 Feature Matrix</h2><a id="user-content--feature-matrix" class="anchor" aria-label="Permalink: 📊 Feature Matrix" href="#-feature-matrix"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th align="left">Capability</th>
+<th align="left">Android (USB / Wireless)</th>
+<th align="left">Emulators (MuMu / LDPlayer / Nox / BlueStacks)</th>
+<th align="left">iOS (<code>--features ios</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">H.264 video uplink (<code>packetization-mode=1</code>)</td>
+<td align="left"><strong>Zero-transcode</strong> (<code>scrcpy</code> v5.1)</td>
+<td align="left"><strong>Zero-transcode</strong></td>
+<td align="left">WDA MJPEG → OpenH264 (<strong>Simulator verified</strong>)</td>
+</tr>
+<tr>
+<td align="left">H.265 / HEVC (<code>--video-codec h265</code>, <code>--no-codec-fallback</code>)</td>
+<td align="left"><code>--dry-run</code> or SDP-negotiated H.265 endpoints; SDP-gated auto-fallback (<code>--no-codec-fallback</code> to disable)</td>
+<td align="left">Yes</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Resolution / rotation / foldable adaptation</td>
+<td align="left">Yes (<code>--displays</code>, <code>--display</code>, auto-follow)</td>
+<td align="left">Yes</td>
+<td align="left">@2x/@3x UIKit point mapping, portrait &amp; landscape</td>
+</tr>
+<tr>
+<td align="left">Touch, drag, scroll, gestures, pinch, fling</td>
+<td align="left">Yes (32B multi-pointer scrcpy control)</td>
+<td align="left">Yes</td>
+<td align="left">WDA W3C Actions (<code>move</code>/<code>click</code>/<code>scroll</code>/<code>drag</code>/...)</td>
+</tr>
+<tr>
+<td align="left">Voice input (<code>cpal</code> + Opus 48 kHz)</td>
+<td align="left">Yes (default in interactive <code>run</code>)</td>
+<td align="left">Yes</td>
+<td align="left">Yes (<code>run --ios</code>)</td>
+</tr>
+<tr>
+<td align="left">Phone microphone input (<code>--mic phone</code>, Android 11+)</td>
+<td align="left">Yes (scrcpy <code>audio_source=mic</code> Opus)</td>
+<td align="left">Yes</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Phone audio uplink (<code>--phone-audio</code>, Android 11+)</td>
+<td align="left">Yes (scrcpy Opus socket, mic-mixed)</td>
+<td align="left">Yes</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">UIAutomator hybrid grounding (<code>--uiautomator</code>, <code>tap_text</code>)</td>
+<td align="left">Yes</td>
+<td align="left">Yes</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Quick app launch (<code>skyphone open</code>, <code>launch_app</code>)</td>
+<td align="left">Yes (20+ CN/EN aliases + brand camera probing)</td>
+<td align="left">Yes</td>
+<td align="left">Yes (<code>skyphone open settings --device &lt;udid&gt;</code>)</td>
+</tr>
+<tr>
+<td align="left">UTF-8 paste + clipboard restore</td>
+<td align="left">Yes (<code>--no-clipboard-restore</code> to opt out)</td>
+<td align="left">Yes</td>
+<td align="left">WDA pasteboard / text actions</td>
+</tr>
+<tr>
+<td align="left">Discovery &amp; pairing</td>
+<td align="left"><code>adb</code>, wireless <code>pair</code> / <code>connect</code>, backoff reconnect</td>
+<td align="left">One-click presets</td>
+<td align="left"><code>simctl</code>, <code>devicectl</code>, <code>cfgutil</code>, <code>idevice_id</code></td>
+</tr>
+<tr>
+<td align="left">MCP server, Agent Skill, HTTP API, multi-device</td>
+<td align="left">Yes</td>
+<td align="left">Yes</td>
+<td align="left">Via <code>DeviceAdapter</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<hr>
+<p dir="auto"><a id="user-content-ios-simulator-and-device-support"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">📱 iOS Simulator &amp; Device Support</h2><a id="user-content--ios-simulator--device-support" class="anchor" aria-label="Permalink: 📱 iOS Simulator &amp; Device Support" href="#-ios-simulator--device-support"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Build with <code>--features ios</code> (or download the macOS CLI, which includes it; use <code>--release</code> when compiling for smooth MJPEG decode and OpenH264 encoding) and run WebDriverAgent on a booted simulator (<code>CODE_SIGNING_ALLOWED=NO</code>, no Apple ID required):</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="# On macOS, set SDKROOT so OpenH264's C++ sources find system headers
+export SDKROOT=&quot;$(xcrun --sdk macosx --show-sdk-path)&quot;
+cargo build --release --features ios
+
+# Discover booted iOS simulators / devices without needing adb
+./target/release/skyphone devices --platform ios
+
+# Measure the WDA MJPEG → OpenH264 video pipeline offline
+./target/release/skyphone run --ios --device &lt;simulator-udid&gt; --dry-run
+
+# Real-time Skydive control over WDA (SKYPHONE_WDA_URL or http://127.0.0.1:8100)
+./target/release/skyphone run --ios --device &lt;simulator-udid&gt; --wda-url http://127.0.0.1:8100 \
+  --text &quot;Open Settings and scroll down&quot; --once
+
+# Quick app launch on iOS
+./target/release/skyphone open settings --device &lt;simulator-udid&gt;"><pre><span class="pl-c"><span class="pl-c">#</span> On macOS, set SDKROOT so OpenH264's C++ sources find system headers</span>
+<span class="pl-k">export</span> SDKROOT=<span class="pl-s"><span class="pl-pds">"</span><span class="pl-s"><span class="pl-pds">$(</span>xcrun --sdk macosx --show-sdk-path<span class="pl-pds">)</span></span><span class="pl-pds">"</span></span>
+cargo build --release --features ios
+
+<span class="pl-c"><span class="pl-c">#</span> Discover booted iOS simulators / devices without needing adb</span>
+./target/release/skyphone devices --platform ios
+
+<span class="pl-c"><span class="pl-c">#</span> Measure the WDA MJPEG → OpenH264 video pipeline offline</span>
+./target/release/skyphone run --ios --device <span class="pl-k">&lt;</span>simulator-udid<span class="pl-k">&gt;</span> --dry-run
+
+<span class="pl-c"><span class="pl-c">#</span> Real-time Skydive control over WDA (SKYPHONE_WDA_URL or http://127.0.0.1:8100)</span>
+./target/release/skyphone run --ios --device <span class="pl-k">&lt;</span>simulator-udid<span class="pl-k">&gt;</span> --wda-url http://127.0.0.1:8100 \
+  --text <span class="pl-s"><span class="pl-pds">"</span>Open Settings and scroll down<span class="pl-pds">"</span></span> --once
+
+<span class="pl-c"><span class="pl-c">#</span> Quick app launch on iOS</span>
+./target/release/skyphone open settings --device <span class="pl-k">&lt;</span>simulator-udid<span class="pl-k">&gt;</span></pre></div>
+<ul dir="auto">
+<li><strong>Verified on iOS Simulator:</strong> End-to-end tested on an <strong>iPhone 17 Simulator (iOS 27.2)</strong> — WDA MJPEG capture → OpenH264 Baseline Annex-B → WebRTC, 3-layer coordinate mapping (<code>IosCoordMapper</code>: model frame → encoded pixels → UIKit points), and WDA W3C Actions tapping and scrolling inside <code>com.apple.Preferences</code>. CI runs deterministic mock-WDA + mock-Skydive WebRTC tests (<code>tests/ios_simulator.rs</code>).</li>
+<li><strong>Physical iPhone (not yet hardware-verified):</strong> Requires a trusted/paired device with Developer Mode enabled, a signed WebDriverAgent build, and on iOS 17+ a CoreDevice tunnel (<code>pymobiledevice3 remote start-tunnel</code> or <code>go-ios tunnel start</code>) forwarding ports <code>8100</code>/<code>9100</code>. Software OpenH264 encoding and WDA HTTP actions have higher latency than Android's zero-transcode scrcpy channel.</li>
+</ul>
+<hr>
+<p dir="auto"><a id="user-content-command-reference"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">📖 Command Reference</h2><a id="user-content--command-reference" class="anchor" aria-label="Permalink: 📖 Command Reference" href="#-command-reference"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Global flags (before or after any subcommand): <code>--auth-file &lt;path&gt;</code> (<code>SKYPHONE_AUTH_FILE</code>), <code>--adb &lt;path&gt;</code> (<code>SKYPHONE_ADB_OVERRIDE</code>; falls back to <code>PATH</code>, <code>SKYPHONE_ADB</code>, then MuMu's bundled <code>adb</code>).</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Authentication</h3><a id="user-content-authentication" class="anchor" aria-label="Permalink: Authentication" href="#authentication"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong><code>skyphone login [--manual] [--force] [--status] [--import-codex [&lt;path&gt;]]</code></strong>
+<ul dir="auto">
+<li>Browser OAuth 2.0 PKCE against ChatGPT by default (clickable URL, local callback page on <code>localhost:1455/auth/callback</code>, and a plan notice if on Free or without an active paid subscription). <code>--manual</code> pastes the callback URL on SSH/headless hosts; <code>--force</code> signs in again even if valid credentials exist; <code>--status</code> prints plan/expiry/path and exits non-zero if signed out.</li>
+</ul>
+</li>
+<li><strong><code>skyphone logout</code></strong>
+<ul dir="auto">
+<li>Removes saved credentials inside <code>~/.skyphone/</code>; refuses to delete external <code>--auth-file</code> paths.</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Agent Onboarding &amp; Background Sessions</h3><a id="user-content-agent-onboarding--background-sessions" class="anchor" aria-label="Permalink: Agent Onboarding &amp; Background Sessions" href="#agent-onboarding--background-sessions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong><code>skyphone doctor [--json] [--device &lt;serial&gt;] [--prefetch] [--fix]</code></strong>
+<ul dir="auto">
+<li>Checks binary, auth, network, <code>adb</code>, devices, <code>scrcpy_server</code>, device state, and microphone; returns <code>ok</code> / <code>warn</code> / <code>fail</code> plus executable <code>fix</code> commands. <code>--prefetch</code> downloads <code>scrcpy-server</code>; <code>--fix</code> cleans orphaned scrcpy <code>app_process</code> and stale <code>adb forward</code> entries.</li>
+</ul>
+</li>
+<li><strong><code>skyphone up [--device &lt;serial&gt;] [--voice | --text "&lt;prompt&gt;"] [--mic computer|phone] [--daemon] [--fix] [--import-codex] [--once] [--max-duration &lt;secs&gt;] [--reasoning low|medium|high|xhigh] [--speed default|ultrafast] [--model &lt;slug&gt;] [--uiautomator] [--phone-audio] [--no-codec-fallback]</code></strong>
+<ul dir="auto">
+<li>One-command startup: login check (auto-imports Codex credentials with <code>--import-codex</code> or non-interactive stdin), <code>adb start-server</code>, emulator auto-connect, scrcpy prefetch, residue cleanup, then <code>run</code>. <code>--daemon</code> detaches into <code>~/.skyphone/run/&lt;serial&gt;.pid</code> and <code>&lt;serial&gt;.log</code>.</li>
+</ul>
+</li>
+<li><strong><code>skyphone status [--device &lt;serial&gt;] [--json]</code></strong> / <strong><code>skyphone stop [--device &lt;serial&gt; | --all]</code></strong>
+<ul dir="auto">
+<li>Inspect and gracefully stop (<code>SIGTERM</code>) background <code>up --daemon</code> sessions.</li>
+</ul>
+</li>
+<li><strong><code>skyphone skill install [--agent codex|claude|agents|all] [--dir &lt;path&gt;] [--print] [--force]</code></strong>
+<ul dir="auto">
+<li>Installs the bundled <a href="https://github.com/qybaihe/skyphone/blob/HEAD/skills/skyphone/SKILL.md"><code>skills/skyphone/SKILL.md</code></a> into existing agent skill directories (<code>all</code> by default; never overwrites without <code>--force</code>).</li>
+</ul>
+</li>
+<li><strong><code>skyphone mcp install [--agent codex|claude|cursor] [--print] [--dir &lt;path&gt;]</code></strong>
+<ul dir="auto">
+<li>Writes or merges MCP client configuration (backs up existing files to <code>.bak</code>, skips if already configured).</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Devices, Apps &amp; Navigation</h3><a id="user-content-devices-apps--navigation" class="anchor" aria-label="Permalink: Devices, Apps &amp; Navigation" href="#devices-apps--navigation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong><code>skyphone pair &lt;ip:port&gt; [--code &lt;code&gt;] [--connect &lt;ip:port&gt;]</code></strong> — Android 11+ wireless debugging pairing (<code>SKYPHONE_PAIR_CODE</code> env supported).</li>
+<li><strong><code>skyphone connect &lt;ip:port|preset&gt;</code></strong> — Wireless ADB connect; presets: <code>mumu</code>, <code>ldplayer</code>, <code>nox</code>, <code>bluestacks</code>.</li>
+<li><strong><code>skyphone devices [--platform all|android|ios] [--max-long-edge 1056] [--displays] [--json]</code></strong> — List Android and/or iOS devices, DPI/points, stream size, and displays (<code>--platform ios</code> requires <code>--features ios</code>).</li>
+<li><strong><code>skyphone open &lt;app|package&gt; [--device &lt;serial|udid&gt;]</code></strong> — Launch by package or alias (<code>wechat</code>, <code>alipay</code>, <code>camera</code> brand-probed, <code>settings</code>, and 20+ CN/EN app aliases).</li>
+<li><strong><code>skyphone nav &lt;back|home|recents|notifications|pinch|fling&gt; [--device &lt;serial&gt;] [--display &lt;id&gt;] [--gesture &lt;true|false&gt;]</code></strong> — Inject system gestures or keyevents.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Real-Time Sessions &amp; Servers</h3><a id="user-content-real-time-sessions--servers" class="anchor" aria-label="Permalink: Real-Time Sessions &amp; Servers" href="#real-time-sessions--servers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong><code>skyphone run [--device A --device B ...] [--ios] [--wda-url &lt;url&gt;] [--text "&lt;prompt&gt;"] [--voice] [--mic computer|phone] [--phone-audio] [--uiautomator] [--speed default|ultrafast] [--model &lt;slug&gt;] [--reasoning low|medium|high|xhigh] [--max-long-edge 1056] [--fps &lt;n&gt;] [--bitrate &lt;bps&gt;] [--display &lt;id&gt;] [--video-codec h264|h265] [--no-codec-fallback] [--once] [--max-duration &lt;secs&gt;] [--reconnect-policy never|scrcpy-only|always] [--max-retries 6] [--no-adaptive-bitrate] [--secure-hint &lt;true|false&gt;] [--no-clipboard-restore] [--dry-run] [--dry-run-secs 3.0]</code></strong>
+<ul dir="auto">
+<li>Starts one or more concurrent real-time voice/text sessions (defaults: USB <code>4 Mbps @ 24 fps</code>, wireless <code>2 Mbps @ 15 fps</code>). <code>--ios</code> targets an iOS simulator/device via WebDriverAgent (<code>SKYPHONE_WDA_URL</code>, default <code>http://127.0.0.1:8100</code>). <code>--mic computer|phone</code> selects the voice mic (default <code>computer</code>; <code>phone</code> captures the Android 11+ device mic via scrcpy <code>audio_source=mic</code> with fallback to <code>mic-voice-communication</code> / <code>mic-voice-recognition</code>, conflicts with <code>--phone-audio</code>, and is unsupported on <code>--ios</code>).</li>
+<li><strong>Codec &amp; fallback:</strong> Skydive (<code>/realtime/sd</code>) currently negotiates <strong>H.264 only</strong>; <code>--video-codec h265</code> is for <code>--dry-run</code> or endpoints whose SDP answer negotiates H.265. If H.264 stalls, auto-fallback switches to H.265 only when the remote SDP negotiated H.265 (otherwise H.264 capture is restarted); <code>--no-codec-fallback</code> disables this automatic fallback/restart.</li>
+</ul>
+</li>
+<li><strong><code>skyphone mcp [--uiautomator] [--phone-audio] [--mic computer|phone]</code></strong>
+<ul dir="auto">
+<li>Runs the stdio JSON-RPC 2.0 MCP server for Claude Code, Codex, Cursor, and other MCP clients. <code>start_session</code> accepts <code>"mic": "computer|phone"</code> (invalid values return an error).</li>
+</ul>
+</li>
+<li><strong><code>skyphone serve [--addr 127.0.0.1:8787] [--device &lt;serial&gt;] [--max-long-edge 1056] [--fps &lt;n&gt;] [--bitrate &lt;bps&gt;] [--display &lt;id&gt;] [--video-codec h264|h265] [--speed default|ultrafast] [--model &lt;slug&gt;] [--reasoning low|medium|high|xhigh] [--uiautomator] [--phone-audio] [--mic computer|phone] [--secure-hint &lt;true|false&gt;] [--no-clipboard-restore]</code></strong>
+<ul dir="auto">
+<li>Local HTTP API: <code>GET /healthz</code>, <code>GET /v1/sessions</code>, <code>POST /v1/tasks</code> (<code>{"serial": "...", "text": "...", "wait_ms": 30000, "speed": "default|ultrafast", "model": "&lt;slug&gt;", "mic": "computer|phone"}</code>), <code>POST /stop</code> (<code>{"serial": "..."}</code> or <code>{}</code> for all).</li>
+</ul>
+</li>
+</ul>
+<hr>
+<p dir="auto"><a id="user-content-prerequisites-and-limits"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> Prerequisites &amp; Limits</h2><a id="user-content-️-prerequisites--limits" class="anchor" aria-label="Permalink: ⚠️ Prerequisites &amp; Limits" href="#️-prerequisites--limits"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>scrcpy-server v5.1:</strong> Auto-downloaded on first use to <code>~/.skyphone/bin/scrcpy-server-v5.1</code> with SHA-256 verification (<code>SKYPHONE_SCRCPY_SERVER</code> to override, or <code>skyphone doctor --prefetch</code>).</li>
+<li><strong>ChatGPT plan:</strong> <strong>ChatGPT Plus, Pro, and ProMax</strong> are all supported for <code>/realtime/sd</code> model-driven sessions; an active paid ChatGPT subscription is required (Free accounts are not supported for realtime Skydive control).</li>
+<li><strong>Skydive video codec:</strong> <code>/realtime/sd</code> SDP answers currently negotiate <strong>H.264 only</strong> — keep <code>--video-codec h264</code> for Skydive sessions. H.265 is supported for <code>--dry-run</code> and endpoints that negotiate H.265 in their SDP answer.</li>
+<li><strong>Android OEM security settings (video works, taps do nothing):</strong>
+<ul dir="auto">
+<li><strong>Xiaomi / Redmi / POCO:</strong> enable <em>USB debugging (Security settings)</em> in Developer options.</li>
+<li><strong>OPPO / OnePlus / realme:</strong> enable USB simulated taps and <em>Disable permission monitoring</em> in Developer options.</li>
+<li><strong>vivo / iQOO:</strong> enable <em>USB simulated clicks</em> in Developer options.</li>
+<li><code>skyphone</code> detects <code>INJECT_EVENTS</code> / <code>SecurityException</code> failures and logs brand-specific guidance without killing the session.</li>
+</ul>
+</li>
+<li><strong><code>FLAG_SECURE</code> screens:</strong> Banking, payment, and password pages deliver black frames by Android system design. <code>skyphone</code> logs a non-blocking hint (<code>--secure-hint false</code> to silence); enter credentials manually on the phone and the session resumes automatically once the secure page closes.</li>
+<li><strong>macOS microphone:</strong> Grant Microphone permission to your terminal / IDE in <em>System Settings → Privacy &amp; Security → Microphone</em>, or use <code>--text</code>.</li>
+<li><strong>No built-in action gating:</strong> There are no confirmation dialogs, app allow/block lists, or rate limits. Stop controls are <code>Ctrl+C</code> / <code>SIGTERM</code>, <code>skyphone stop</code>, HTTP <code>POST /stop</code>, and MCP <code>stop_session</code>.</li>
+</ul>
+<hr>
+<p dir="auto"><a id="user-content-faq"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">❓ FAQ</h2><a id="user-content--faq" class="anchor" aria-label="Permalink: ❓ FAQ" href="#-faq"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<details>
+<summary><strong>Can I use skyphone with ChatGPT Plus or an API key?</strong></summary>
+<p dir="auto">Yes — <strong>ChatGPT Plus, Pro, and ProMax</strong> all work with an active paid ChatGPT subscription. Realtime control calls ChatGPT's <code>/realtime/sd</code> endpoint using your ChatGPT sign-in (browser OAuth or imported Codex CLI credentials), not a platform API key. Free accounts need an active paid subscription for Skydive sessions. Direct MCP device tools (<code>screenshot</code>, <code>tap</code>, <code>swipe</code>, <code>tap_text</code>, <code>launch_app</code>, <code>nav</code>) do not use Skydive and work without a plan.</p>
+</details>
+<details>
+<summary><strong>How do I sign in on a remote server or inside Codex CLI?</strong></summary>
+<p dir="auto">Inside Codex (or any machine with <code>~/.codex/auth.json</code>), run <code>skyphone login --import-codex</code> — or <code>skyphone up</code>, which imports Codex credentials automatically when stdin is non-interactive. On SSH/headless hosts, run <code>skyphone login --manual</code>, open the printed URL in any browser, and paste the redirected <code>http://localhost:1455/auth/callback?code=...&amp;state=...</code> address back into the terminal (the browser page failing to load is expected).</p>
+</details>
+<details>
+<summary><strong>Why does the screen go black on payment or password pages?</strong></summary>
+<p dir="auto">Those apps mark their windows with Android's <code>FLAG_SECURE</code>, which forbids screen capture at the OS level — <code>scrcpy</code> receives black frames. Complete the secure step manually on the phone; <code>skyphone</code> keeps the WebRTC session open and resumes as soon as normal frames return.</p>
+</details>
+<details>
+<summary><strong>Does skyphone confirm before sending messages or making purchases?</strong></summary>
+<p dir="auto">No. <code>skyphone</code> is deliberately non-blocking: any screen ADB can mirror can be operated by the model. Use bounded prompts, test on secondary devices or emulators first, and stop sessions immediately with <code>Ctrl+C</code>, <code>skyphone stop --all</code>, HTTP <code>POST /stop</code>, or MCP <code>stop_session</code>.</p>
+</details>
+<hr>
+<p dir="auto"><a id="user-content-contributing"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">🤝 Contributing</h2><a id="user-content--contributing" class="anchor" aria-label="Permalink: 🤝 Contributing" href="#-contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Contributions are welcome — especially real-device compatibility reports, gesture/resolution edge cases, and MCP tooling improvements. Run the same checks as <a href="https://github.com/qybaihe/skyphone/blob/HEAD/github/workflows/ci.yml">CI</a> before opening a pull request:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cargo fmt --all -- --check
+cargo clippy --all-targets -- -D warnings
+cargo test --all-targets"><pre>cargo fmt --all -- --check
+cargo clippy --all-targets -- -D warnings
+cargo <span class="pl-c1">test</span> --all-targets</pre></div>
+<p dir="auto">Brand assets live in <a href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/assets/logo.svg"><code>docs/assets/logo.svg</code></a> (frosted-glass app icon) and <a href="https://github.com/qybaihe/skyphone/blob/HEAD/docs/assets/logo-mark.svg"><code>docs/assets/logo-mark.svg</code></a> (monochrome menu-bar / favicon template).</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">🧩 More Projects by <a href="https://github.com/qybaihe">@qybaihe</a></h2><a id="user-content--more-projects-by-qybaihe" class="anchor" aria-label="Permalink: 🧩 More Projects by @qybaihe" href="#-more-projects-by-qybaihe"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>🛡️ <strong><a href="https://github.com/qybaihe/bla">BLA: Blind LLM Agents</a></strong> — Open-source Counter-REA blue-defense MCP &amp; CLI that protects your software releases against AI reverse-engineering agents.</li>
+<li>🤖 <strong><a href="https://github.com/qybaihe/botark">BotArk</a></strong> — Native desktop &amp; mobile workspace unifying AI bots with multi-agent collaboration rooms and approval-gated local MCP.</li>
+<li>🧠 <strong><a href="https://github.com/qybaihe/mu">mu (μ)</a></strong> — Coding agent harness with a tiny judgment kernel.</li>
+</ul>
+<p dir="auto"><a id="user-content-license"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">⚖️ License</h2><a id="user-content-️-license" class="anchor" aria-label="Permalink: ⚖️ License" href="#️-license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">ChatGPT and Skydive are trademarks of OpenAI.</p>
+<p dir="auto">The <a href="https://github.com/qybaihe/skyphone/blob/HEAD/LICENSE">MIT License</a> covers Skyphone’s own code. <a href="https://github.com/qybaihe/skyphone/blob/HEAD/LICENSES/README.md">Third-party components and assets</a> retain their original licenses.</p>
+<p dir="auto">Copyright skyphone contributors</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">⭐ Star History</h2><a id="user-content--star-history" class="anchor" aria-label="Permalink: ⭐ Star History" href="#-star-history"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<a href="https://www.star-history.com/?repos=qybaihe%2Fskyphone&amp;type=date&amp;legend=top-left" rel="nofollow">
+ <themed-picture data-catalyst-inline="true"><picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://camo.githubusercontent.com/e5fb903f3c81cfe5ed617d1df9169fdbd798c23a955fd288eec9e31dd87785cf/68747470733a2f2f6170692e737461722d686973746f72792e636f6d2f63686172743f7265706f733d717962616968652f736b7970686f6e6526747970653d64617465267468656d653d6461726b266c6567656e643d746f702d6c656674" data-canonical-src="https://api.star-history.com/chart?repos=qybaihe/skyphone&amp;type=date&amp;theme=dark&amp;legend=top-left">
+   <source media="(prefers-color-scheme: light)" srcset="https://camo.githubusercontent.com/379b762022f182353b4b08eab53ac1724e5c9557a7608a686537f7e8dc0141ca/68747470733a2f2f6170692e737461722d686973746f72792e636f6d2f63686172743f7265706f733d717962616968652f736b7970686f6e6526747970653d64617465267468656d653d6c69676874266c6567656e643d746f702d6c656674" data-canonical-src="https://api.star-history.com/chart?repos=qybaihe/skyphone&amp;type=date&amp;theme=light&amp;legend=top-left">
+   <img alt="Star history chart for the qybaihe/skyphone GitHub repository" src="https://camo.githubusercontent.com/d82e9432b6a49b4e24cbb1ec63a15b6498f801c459d12250761d27ddd4726837/68747470733a2f2f6170692e737461722d686973746f72792e636f6d2f63686172743f7265706f733d717962616968652f736b7970686f6e6526747970653d64617465266c6567656e643d746f702d6c656674" data-canonical-src="https://api.star-history.com/chart?repos=qybaihe/skyphone&amp;type=date&amp;legend=top-left">
+ </picture></themed-picture>
+</a>
+<div align="center" dir="auto">
+<p dir="auto">Supported community: <a href="https://linux.do" rel="nofollow">LINUX DO</a> · <a href="https://github.com/qybaihe/skyphone/discussions">Discussions</a></p>
+</div>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>
