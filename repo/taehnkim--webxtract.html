@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>taehnkim/webxtract：99KB ML model for extracting fields from｜AI Radar</title>
+<meta name="description" content="taehnkim/webxtract：99KB ML model for extracting fields from HTML（本週 GitHub 熱門新專案第 21 名，799 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/taehnkim--webxtract.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="taehnkim/webxtract｜AI Radar">
+<meta property="og:description" content="taehnkim/webxtract：99KB ML model for extracting fields from HTML（本週 GitHub 熱門新專案第 21 名，799 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/taehnkim--webxtract.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/taehnkim/webxtract">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "taehnkim/webxtract", "description": "99KB ML model for extracting fields from HTML", "url": "https://eddietclee.github.io/ai-radar/repo/taehnkim--webxtract.html", "codeRepository": "https://github.com/taehnkim/webxtract", "programmingLanguage": "JavaScript", "license": "MIT", "dateCreated": "2026-12-21", "keywords": "html, ml, parser"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "taehnkim/webxtract", "item": "https://eddietclee.github.io/ai-radar/repo/taehnkim--webxtract.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 21 名</p>
+  <h1>taehnkim/webxtract</h1>
+  <p class="lede">99KB ML model for extracting fields from HTML</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>799</dd></div>
+    <div><dt>Fork</dt><dd>58</dd></div>
+    <div><dt>主要語言</dt><dd>JavaScript</dd></div>
+    <div><dt>授權</dt><dd>MIT</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-21">2026-12-21</time></dd></div>
+  </dl>
+  <div class="topics"><span>html</span><span>ml</span><span>parser</span></div>
+  <div class="actions"><a class="btn primary" href="https://github.com/taehnkim/webxtract" target="_blank" rel="noopener">到 GitHub 看原始碼</a><a class="btn" href="https://webxtract.taekim.dev" target="_blank" rel="noopener">專案官網</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><p align="center" dir="auto">
+  <themed-picture data-catalyst-inline="true"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/logo-light.svg">
+    <img alt="Webxtract ML extractor for raw HTML" src="https://raw.githubusercontent.com/taehnkim/webxtract/HEAD/docs/logo-light.svg" width="420">
+  </picture></themed-picture>
+</p>
+<p align="center" dir="auto">
+  <strong>Extract article metadata, text and Markdown from raw HTML.</strong><br>
+  JavaScript · Zero runtime dependencies · Node and browser bundles under 100 KB gzipped.
+</p>
+<p align="center" dir="auto">
+  <a href="https://webxtract.taekim.dev" rel="nofollow"><img src="https://camo.githubusercontent.com/930de2f8079dff58fac0cf83c702b7e147974e203e65b6dd5da6751440050741/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f64656d6f2d7765627874726163742e7461656b696d2e6465762d3030366665363f7374796c653d666c61742d737175617265" alt="Live demo" data-canonical-src="https://img.shields.io/badge/demo-webxtract.taekim.dev-006fe6?style=flat-square" style="max-width: 100%;"></a>
+  <a href="https://www.npmjs.com/package/webxtract" rel="nofollow"><img src="https://camo.githubusercontent.com/4c809501a7d10e01cad0fccbbd80943a9673f42b5f6a3223ccfc359f35377745/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6e706d2d7765627874726163742d6362333833373f7374796c653d666c61742d737175617265266c6f676f3d6e706d" alt="npm" data-canonical-src="https://img.shields.io/badge/npm-webxtract-cb3837?style=flat-square&amp;logo=npm" style="max-width: 100%;"></a>
+  <a href="https://webxtract.taekim.dev/#benchmarks" rel="nofollow"><img src="https://camo.githubusercontent.com/a05506da341e976d3815f6f318e11d316066fa07d6c9779389a7197729a80803/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f62656e63686d61726b732d616363757261637925323025323625323073706565642d3137386334373f7374796c653d666c61742d737175617265" alt="Benchmarks" data-canonical-src="https://img.shields.io/badge/benchmarks-accuracy%20%26%20speed-178c47?style=flat-square" style="max-width: 100%;"></a>
+  <a href="https://github.com/taehnkim/webxtract/blob/HEAD/LICENSE"><img src="https://camo.githubusercontent.com/9ac365c9039ac7f611aa11de7758d4d04426fa9ca88d33910ae625c1bb492c95/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c6963656e73652d4d49542d3732373336623f7374796c653d666c61742d737175617265" alt="MIT License" data-canonical-src="https://img.shields.io/badge/license-MIT-72736b?style=flat-square" style="max-width: 100%;"></a>
+</p>
+<hr>
+<p align="center" dir="auto">
+  <a href="https://webxtract.taekim.dev" rel="nofollow">
+    <img width="2000" height="1231" alt="Webxtract live browser playground highlighting extracted Title, Authors, Date, and Body boxes" src="https://private-user-images.githubusercontent.com/5335438/750998324-15a95bac-047c-491a-a8db-83a5a1abb607.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTgwNzkwOTAsIm5iZiI6MTc5ODA3ODc5MCwicGF0aCI6Ii81MzM1NDM4Lzc1MDk5ODMyNC0xNWE5NWJhYy0wNDdjLTQ5MWEtYThkYi04M2E1YTFhYmI2MDcucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIyNCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMjRUMDIxOTUwWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9N2I5MGRkNTM1MGRjZjdiZmZlNTY3ZTllYTIzMjcwYTlhYjgzY2NlNWVkM2ZjNjg1N2UyYjI4MWVhMDllZjFjNCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.k5gPMpQQ5f9_tsk5gHrhZFI6DTnsp5c_ypjVLLZMhc0" secured-asset-link="" style="max-width: 100%; height: auto; max-height: 1231px;; aspect-ratio: 2000 / 1231; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback">
+  </a>
+</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Install</h2><a id="user-content-install" class="anchor" aria-label="Permalink: Install" href="#install"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://www.npmjs.com/package/webxtract/v/0.0.6" rel="nofollow">Webxtract v0.0.6</a> supports JavaScript and TypeScript. Python support is unreleased.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="npm install webxtract"><pre>npm install webxtract</pre></div>
+<p dir="auto">Use ES modules with Node.js 20+ or a browser bundler that supports the browser export condition, top-level await and <code>DecompressionStream</code>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Quick start</h2><a id="user-content-quick-start" class="anchor" aria-label="Permalink: Quick start" href="#quick-start"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-js notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="import { extract } from 'webxtract'
+
+const html = `&lt;article&gt;
+  &lt;h1&gt;Why we batched our writes&lt;/h1&gt;
+  &lt;a rel=&quot;author&quot;&gt;Tae Kim&lt;/a&gt;
+  &lt;time datetime=&quot;2026-05-04&quot;&gt;May 4, 2026&lt;/time&gt;
+  &lt;p&gt;Our crawler used to write one row per request. Most of its time went into waiting for the database to reply.&lt;/p&gt;
+  &lt;p&gt;We grouped the rows into batches of &lt;strong&gt;100&lt;/strong&gt;. Each worker could now save a hundred articles in a single round trip.&lt;/p&gt;
+&lt;/article&gt;`
+
+const article = await extract(html)
+console.log(article.title)       // &quot;Why we batched our writes&quot;
+console.log(article.authors)     // [&quot;Tae Kim&quot;]
+console.log(article.publishedAt) // &quot;2026-05-04&quot;
+console.log(article.bodyText)"><pre><span class="pl-k">import</span> <span class="pl-kos">{</span> <span class="pl-s1">extract</span> <span class="pl-kos">}</span> <span class="pl-k">from</span> <span class="pl-s">'webxtract'</span>
+
+<span class="pl-k">const</span> <span class="pl-s1">html</span> <span class="pl-c1">=</span> <span class="pl-s">`&lt;article&gt;</span>
+<span class="pl-s">  &lt;h1&gt;Why we batched our writes&lt;/h1&gt;</span>
+<span class="pl-s">  &lt;a rel="author"&gt;Tae Kim&lt;/a&gt;</span>
+<span class="pl-s">  &lt;time datetime="2026-05-04"&gt;May 4, 2026&lt;/time&gt;</span>
+<span class="pl-s">  &lt;p&gt;Our crawler used to write one row per request. Most of its time went into waiting for the database to reply.&lt;/p&gt;</span>
+<span class="pl-s">  &lt;p&gt;We grouped the rows into batches of &lt;strong&gt;100&lt;/strong&gt;. Each worker could now save a hundred articles in a single round trip.&lt;/p&gt;</span>
+<span class="pl-s">&lt;/article&gt;`</span>
+
+<span class="pl-k">const</span> <span class="pl-s1">article</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-en">extract</span><span class="pl-kos">(</span><span class="pl-s1">html</span><span class="pl-kos">)</span>
+<span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s1">article</span><span class="pl-kos">.</span><span class="pl-c1">title</span><span class="pl-kos">)</span>       <span class="pl-c">// "Why we batched our writes"</span>
+<span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s1">article</span><span class="pl-kos">.</span><span class="pl-c1">authors</span><span class="pl-kos">)</span>     <span class="pl-c">// ["Tae Kim"]</span>
+<span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s1">article</span><span class="pl-kos">.</span><span class="pl-c1">publishedAt</span><span class="pl-kos">)</span> <span class="pl-c">// "2026-05-04"</span>
+<span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s1">article</span><span class="pl-kos">.</span><span class="pl-c1">bodyText</span><span class="pl-kos">)</span></pre></div>
+<p dir="auto">Pass the HTML string directly. If you know the source URL, use <code>extract(html, { url })</code> to resolve relative links and supply metadata hints. Webxtract runs locally without fetching the page or executing its scripts. Input must be nonempty HTML up to 10 MiB.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Choose your output formats</h2><a id="user-content-choose-your-output-formats" class="anchor" aria-label="Permalink: Choose your output formats" href="#choose-your-output-formats"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Pass a nonempty <code>formats</code> array to choose which body fields to return. Combine formats in any order. Repeating a format has no effect.</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Requested formats</th>
+<th>Body fields</th>
+<th>Additional data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Omitted or <code>['text']</code></td>
+<td><code>bodyText</code></td>
+<td>Article metadata and confidence scores</td>
+</tr>
+<tr>
+<td><code>['markdown']</code></td>
+<td><code>markdown</code></td>
+<td>Metadata and structured media</td>
+</tr>
+<tr>
+<td><code>['html']</code></td>
+<td><code>html</code></td>
+<td>Metadata and structured media</td>
+</tr>
+<tr>
+<td><code>['text', 'markdown']</code></td>
+<td><code>bodyText</code>, <code>markdown</code></td>
+<td>Metadata and structured media</td>
+</tr>
+<tr>
+<td><code>['text', 'markdown', 'html']</code></td>
+<td>All three</td>
+<td>Metadata and structured media</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">All results include <code>isArticle</code>, <code>title</code>, <code>authors</code>, <code>publishedAt</code> and confidence scores. Missing authors return <code>[]</code>. Missing titles, dates and requested plain text return <code>null</code>. Unrequested body fields are absent.</p>
+<p dir="auto">For month-only dates like <code>January 2012</code>, <code>publishedAt</code> defaults to <code>2012-01-01</code> and <code>publishedAtRaw</code> keeps the original text.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Markdown and HTML</h3><a id="user-content-markdown-and-html" class="anchor" aria-label="Permalink: Markdown and HTML" href="#markdown-and-html"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Use the same HTML from the quick start.</p>
+<div class="highlight highlight-source-js notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="const post = await extract(html, { formats: ['markdown'] })
+console.log(post.markdown)      // Includes **100**
+console.log(post.images)        // [] for this example
+console.log('html' in post)     // false
+console.log('bodyText' in post) // false
+
+const page = await extract(html, { formats: ['text', 'markdown', 'html'] })
+console.log(page.bodyText, page.markdown, page.html)
+console.log(page.images, page.embeds, page.codeBlocks, page.footnotes)"><pre><span class="pl-k">const</span> <span class="pl-s1">post</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-en">extract</span><span class="pl-kos">(</span><span class="pl-s1">html</span><span class="pl-kos">,</span> <span class="pl-kos">{</span> <span class="pl-c1">formats</span>: <span class="pl-kos">[</span><span class="pl-s">'markdown'</span><span class="pl-kos">]</span> <span class="pl-kos">}</span><span class="pl-kos">)</span>
+<span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s1">post</span><span class="pl-kos">.</span><span class="pl-c1">markdown</span><span class="pl-kos">)</span>      <span class="pl-c">// Includes **100**</span>
+<span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s1">post</span><span class="pl-kos">.</span><span class="pl-c1">images</span><span class="pl-kos">)</span>        <span class="pl-c">// [] for this example</span>
+<span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s">'html'</span> <span class="pl-k">in</span> <span class="pl-s1">post</span><span class="pl-kos">)</span>     <span class="pl-c">// false</span>
+<span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s">'bodyText'</span> <span class="pl-k">in</span> <span class="pl-s1">post</span><span class="pl-kos">)</span> <span class="pl-c">// false</span>
+
+<span class="pl-k">const</span> <span class="pl-s1">page</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-en">extract</span><span class="pl-kos">(</span><span class="pl-s1">html</span><span class="pl-kos">,</span> <span class="pl-kos">{</span> <span class="pl-c1">formats</span>: <span class="pl-kos">[</span><span class="pl-s">'text'</span><span class="pl-kos">,</span> <span class="pl-s">'markdown'</span><span class="pl-kos">,</span> <span class="pl-s">'html'</span><span class="pl-kos">]</span> <span class="pl-kos">}</span><span class="pl-kos">)</span>
+<span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s1">page</span><span class="pl-kos">.</span><span class="pl-c1">bodyText</span><span class="pl-kos">,</span> <span class="pl-s1">page</span><span class="pl-kos">.</span><span class="pl-c1">markdown</span><span class="pl-kos">,</span> <span class="pl-s1">page</span><span class="pl-kos">.</span><span class="pl-c1">html</span><span class="pl-kos">)</span>
+<span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s1">page</span><span class="pl-kos">.</span><span class="pl-c1">images</span><span class="pl-kos">,</span> <span class="pl-s1">page</span><span class="pl-kos">.</span><span class="pl-c1">embeds</span><span class="pl-kos">,</span> <span class="pl-s1">page</span><span class="pl-kos">.</span><span class="pl-c1">codeBlocks</span><span class="pl-kos">,</span> <span class="pl-s1">page</span><span class="pl-kos">.</span><span class="pl-c1">footnotes</span><span class="pl-kos">)</span></pre></div>
+<p dir="auto">Text alone uses the fast article path. Check <code>isArticle</code> before indexing. Requesting Markdown or HTML enables experimental rich extraction, including on documentation, discussions and short pages where <code>isArticle</code> may be false. It can select a different region, so the plain text can change when you combine formats. Sanitize untrusted HTML, links and Markdown before rendering.</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Rich fields</th>
+<th>What they contain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>image</code>, <code>images</code>, <code>embeds</code></td>
+<td>Lead image URL, images with alt text and embedded media links</td>
+</tr>
+<tr>
+<td><code>codeBlocks</code>, <code>equations</code>, <code>footnotes</code>, <code>charts</code></td>
+<td>Structured content when present</td>
+</tr>
+<tr>
+<td><code>site</code>, <code>domain</code>, <code>language</code>, <code>description</code>, <code>favicon</code></td>
+<td>Page metadata</td>
+</tr>
+<tr>
+<td><code>schemaOrgData</code>, <code>metaTags</code></td>
+<td>Source metadata</td>
+</tr>
+<tr>
+<td><code>wordCount</code>, <code>parseTime</code>, <code>extractorType</code></td>
+<td>Word count, elapsed milliseconds and detected content type</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">TypeScript infers the returned fields from literal formats. For shared options, use <code>const options = { formats: ['markdown'] } as const</code>. Check field presence for a dynamic list. The optional <code>webxtract/schema.json</code> describes individual results.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Upgrading from v0.0.4</h3><a id="user-content-upgrading-from-v004" class="anchor" aria-label="Permalink: Upgrading from v0.0.4" href="#upgrading-from-v004"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><code>extract(html)</code> is unchanged. The <code>mode</code> option was removed. Replace <code>mode: 'text'</code> with <code>formats: ['text']</code> or omit it. Replace <code>mode: 'rich'</code> with <code>formats: ['text', 'markdown', 'html']</code> to keep all previous fields. Both batch APIs accept the same format lists.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Batch extraction</h2><a id="user-content-batch-extraction" class="anchor" aria-label="Permalink: Batch extraction" href="#batch-extraction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-js notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="import { extractMany } from 'webxtract'
+
+const batch = await extractMany([html, '&lt;main&gt;Another page&lt;/main&gt;'], { formats: ['markdown'] })
+for (const item of batch.results) {
+  if (item.status === 'ok') console.log(item.result.markdown)
+  else console.error(item.error.code, item.error.message)
+}"><pre><span class="pl-k">import</span> <span class="pl-kos">{</span> <span class="pl-s1">extractMany</span> <span class="pl-kos">}</span> <span class="pl-k">from</span> <span class="pl-s">'webxtract'</span>
+
+<span class="pl-k">const</span> <span class="pl-s1">batch</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-en">extractMany</span><span class="pl-kos">(</span><span class="pl-kos">[</span><span class="pl-s1">html</span><span class="pl-kos">,</span> <span class="pl-s">'&lt;main&gt;Another page&lt;/main&gt;'</span><span class="pl-kos">]</span><span class="pl-kos">,</span> <span class="pl-kos">{</span> <span class="pl-c1">formats</span>: <span class="pl-kos">[</span><span class="pl-s">'markdown'</span><span class="pl-kos">]</span> <span class="pl-kos">}</span><span class="pl-kos">)</span>
+<span class="pl-k">for</span> <span class="pl-kos">(</span><span class="pl-k">const</span> <span class="pl-s1">item</span> <span class="pl-k">of</span> <span class="pl-s1">batch</span><span class="pl-kos">.</span><span class="pl-c1">results</span><span class="pl-kos">)</span> <span class="pl-kos">{</span>
+  <span class="pl-k">if</span> <span class="pl-kos">(</span><span class="pl-s1">item</span><span class="pl-kos">.</span><span class="pl-c1">status</span> <span class="pl-c1">===</span> <span class="pl-s">'ok'</span><span class="pl-kos">)</span> <span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s1">item</span><span class="pl-kos">.</span><span class="pl-c1">result</span><span class="pl-kos">.</span><span class="pl-c1">markdown</span><span class="pl-kos">)</span>
+  <span class="pl-k">else</span> <span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">error</span><span class="pl-kos">(</span><span class="pl-s1">item</span><span class="pl-kos">.</span><span class="pl-c1">error</span><span class="pl-kos">.</span><span class="pl-c1">code</span><span class="pl-kos">,</span> <span class="pl-s1">item</span><span class="pl-kos">.</span><span class="pl-c1">error</span><span class="pl-kos">.</span><span class="pl-c1">message</span><span class="pl-kos">)</span>
+<span class="pl-kos">}</span></pre></div>
+<p dir="auto">The main batch API preserves order and returns <code>modelVersion</code> once per batch. For CPU parallelism in Node, use the separate worker pool with per-page URLs.</p>
+<div class="highlight highlight-source-js notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="import { extractMany as parallel } from 'webxtract/batch'
+
+const rows = await parallel([{ html, url: 'https://example.org/blog/batched-writes' }], { workers: 4, formats: ['text'] })
+for (const row of rows) {
+  if ('result' in row) console.log(row.result.bodyText)
+  else console.error(row.error)
+}"><pre><span class="pl-k">import</span> <span class="pl-kos">{</span> <span class="pl-s1">extractMany</span> <span class="pl-k">as</span> <span class="pl-s1">parallel</span> <span class="pl-kos">}</span> <span class="pl-k">from</span> <span class="pl-s">'webxtract/batch'</span>
+
+<span class="pl-k">const</span> <span class="pl-s1">rows</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-en">parallel</span><span class="pl-kos">(</span><span class="pl-kos">[</span><span class="pl-kos">{</span> html<span class="pl-kos">,</span> <span class="pl-c1">url</span>: <span class="pl-s">'https://example.org/blog/batched-writes'</span> <span class="pl-kos">}</span><span class="pl-kos">]</span><span class="pl-kos">,</span> <span class="pl-kos">{</span> <span class="pl-c1">workers</span>: <span class="pl-c1">4</span><span class="pl-kos">,</span> <span class="pl-c1">formats</span>: <span class="pl-kos">[</span><span class="pl-s">'text'</span><span class="pl-kos">]</span> <span class="pl-kos">}</span><span class="pl-kos">)</span>
+<span class="pl-k">for</span> <span class="pl-kos">(</span><span class="pl-k">const</span> <span class="pl-s1">row</span> <span class="pl-k">of</span> <span class="pl-s1">rows</span><span class="pl-kos">)</span> <span class="pl-kos">{</span>
+  <span class="pl-k">if</span> <span class="pl-kos">(</span><span class="pl-s">'result'</span> <span class="pl-k">in</span> <span class="pl-s1">row</span><span class="pl-kos">)</span> <span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">log</span><span class="pl-kos">(</span><span class="pl-s1">row</span><span class="pl-kos">.</span><span class="pl-c1">result</span><span class="pl-kos">.</span><span class="pl-c1">bodyText</span><span class="pl-kos">)</span>
+  <span class="pl-k">else</span> <span class="pl-smi">console</span><span class="pl-kos">.</span><span class="pl-en">error</span><span class="pl-kos">(</span><span class="pl-s1">row</span><span class="pl-kos">.</span><span class="pl-c1">error</span><span class="pl-kos">)</span>
+<span class="pl-kos">}</span></pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Performance</h2><a id="user-content-performance" class="anchor" aria-label="Permalink: Performance" href="#performance"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">On a replay of 710 held-out pages from 270 publisher groups, v0.0.5 took a median of 4.02 ms for Text and 7.38 ms for Markdown. Each measurement includes parsing and excludes downloading the page. Timing varies with input and hardware.</p>
+<p dir="auto">All formats share one bundle per runtime. At gzip level 9, the Node bundle is 92.6 KB and the browser bundle is 94.2 KB.</p>
+<p dir="auto"><a href="https://github.com/taehnkim/webxtract/blob/main/docs/benchmarks-v0.0.5.md">Full results and scoring</a> · <a href="https://github.com/taehnkim/webxtract/blob/main/docs/document-mode.md">Rich extraction details</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Development</h2><a id="user-content-development" class="anchor" aria-label="Permalink: Development" href="#development"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Run the JavaScript tests from the repository root.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cd packages/dom-extractor
+npm install
+npm run build
+npm test"><pre><span class="pl-c1">cd</span> packages/dom-extractor
+npm install
+npm run build
+npm <span class="pl-c1">test</span></pre></div>
+<p dir="auto">Public checkouts use the compiled Node and browser bundles. To run the playground locally, start <code>node site/dev-server.mjs</code> from the repository root and open <a href="http://localhost:4173" rel="nofollow">localhost:4173</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/taehnkim/webxtract/blob/HEAD/LICENSE">MIT</a>. Bundled parser attributions are listed in <a href="https://github.com/taehnkim/webxtract/blob/HEAD/THIRD_PARTY_LICENSES.txt"><code>THIRD_PARTY_LICENSES.txt</code></a>.</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yetone/alma：AI agent harness and the GUI client for ｜AI Radar</title>
+<meta name="description" content="yetone/alma：AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android（本週 GitHub 熱門新專案第 9 名，1,605 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/yetone--alma.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="yetone/alma｜AI Radar">
+<meta property="og:description" content="yetone/alma：AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android（本週 GitHub 熱門新專案第 9 名，1,605 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/yetone--alma.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/yetone/alma">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "yetone/alma", "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android", "url": "https://eddietclee.github.io/ai-radar/repo/yetone--alma.html", "codeRepository": "https://github.com/yetone/alma", "programmingLanguage": "Go", "license": "MIT", "dateCreated": "2026-12-24", "keywords": ""}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "yetone/alma", "item": "https://eddietclee.github.io/ai-radar/repo/yetone--alma.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 9 名</p>
+  <h1>yetone/alma</h1>
+  <p class="lede">AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>1,605</dd></div>
+    <div><dt>Fork</dt><dd>291</dd></div>
+    <div><dt>主要語言</dt><dd>Go</dd></div>
+    <div><dt>授權</dt><dd>MIT</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-24">2026-12-24</time></dd></div>
+  </dl>
+  
+  <div class="actions"><a class="btn primary" href="https://github.com/yetone/alma" target="_blank" rel="noopener">到 GitHub 看原始碼</a><a class="btn" href="https://alma.now" target="_blank" rel="noopener">專案官網</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Alma</h1><a id="user-content-alma" class="anchor" aria-label="Permalink: Alma" href="#alma"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Alma is an AI agent harness and the GUI client for <a href="https://herdr.dev" rel="nofollow">herdr</a>
+on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex
+and pi agent as a chat, tells you which one needs you, and lets you answer from
+your desk or your phone. It also has its own agent with every major model
+provider, skills, MCP, a built-in browser and local memory.</p>
+<p dir="auto">Downloads and docs: <a href="https://alma.now" rel="nofollow">alma.now</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Repository layout</h2><a id="user-content-repository-layout" class="anchor" aria-label="Permalink: Repository layout" href="#repository-layout"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Path</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>desktop-native/</code></td>
+<td>The desktop app: Go + <a href="https://github.com/egoist/mygo">Mygo</a> (vendored and patched in <code>third_party/mygo</code>), native windows on macOS, Windows and Linux</td>
+</tr>
+<tr>
+<td><code>electron/</code></td>
+<td><code>alma-server</code>, the headless Node.js backend the desktop app runs as a sidecar: REST + WebSocket API, SQLite (Drizzle), AI SDK providers, channels, relay and push</td>
+</tr>
+<tr>
+<td><code>server-go/</code></td>
+<td>The Go port of <code>alma-server</code>; it owns the port and runs the Node server as a child for what is not ported yet</td>
+</tr>
+<tr>
+<td><code>ios-native/</code></td>
+<td>iOS / iPadOS app (Swift 6, SwiftUI)</td>
+</tr>
+<tr>
+<td><code>android-native/</code></td>
+<td>Android app (Kotlin, Jetpack Compose)</td>
+</tr>
+<tr>
+<td><code>relay-server/</code></td>
+<td>Deployment of the end-to-end encrypted relay that connects phones to a desktop</td>
+</tr>
+<tr>
+<td><code>shared/</code></td>
+<td>Contracts the backend and the clients share: locales, the thread ledger spec, relay E2E, API types, themes</td>
+</tr>
+<tr>
+<td><code>website/</code></td>
+<td>alma.now and its docs</td>
+</tr>
+<tr>
+<td><code>postmortem/</code></td>
+<td>Incident write-ups. Read the related ones before changing an area</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Building</h2><a id="user-content-building" class="anchor" aria-label="Permalink: Building" href="#building"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Requirements: Go (version in <code>desktop-native/go.mod</code>), Node.js 22+, pnpm 10.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="pnpm install
+pnpm build:server              # bin/server.mjs, the alma-server bundle
+cd desktop-native &amp;&amp; go run .  # the desktop app; it starts alma-server on 23001+"><pre>pnpm install
+pnpm build:server              <span class="pl-c"><span class="pl-c">#</span> bin/server.mjs, the alma-server bundle</span>
+<span class="pl-c1">cd</span> desktop-native <span class="pl-k">&amp;&amp;</span> go run <span class="pl-c1">.</span>  <span class="pl-c"><span class="pl-c">#</span> the desktop app; it starts alma-server on 23001+</span></pre></div>
+<p dir="auto">Packaging: <code>desktop-native/scripts/package.sh</code> (see <code>desktop-native/PACKAGING.md</code>).</p>
+<p dir="auto">Mobile:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cd ios-native &amp;&amp; xcodegen generate &amp;&amp; open Alma.xcodeproj
+cd android-native &amp;&amp; ./gradlew :app:assembleDebug"><pre><span class="pl-c1">cd</span> ios-native <span class="pl-k">&amp;&amp;</span> xcodegen generate <span class="pl-k">&amp;&amp;</span> open Alma.xcodeproj
+<span class="pl-c1">cd</span> android-native <span class="pl-k">&amp;&amp;</span> ./gradlew :app:assembleDebug</pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tests</h2><a id="user-content-tests" class="anchor" aria-label="Permalink: Tests" href="#tests"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="cd desktop-native &amp;&amp; go test ./...   # desktop
+cd server-go &amp;&amp; go test ./...        # Go server
+pnpm exec vitest run                 # Node server and shared TypeScript
+pnpm typecheck
+cd android-native &amp;&amp; ./gradlew :app:testDebugUnitTest"><pre><span class="pl-c1">cd</span> desktop-native <span class="pl-k">&amp;&amp;</span> go <span class="pl-c1">test</span> ./...   <span class="pl-c"><span class="pl-c">#</span> desktop</span>
+<span class="pl-c1">cd</span> server-go <span class="pl-k">&amp;&amp;</span> go <span class="pl-c1">test</span> ./...        <span class="pl-c"><span class="pl-c">#</span> Go server</span>
+pnpm <span class="pl-c1">exec</span> vitest run                 <span class="pl-c"><span class="pl-c">#</span> Node server and shared TypeScript</span>
+pnpm typecheck
+<span class="pl-c1">cd</span> android-native <span class="pl-k">&amp;&amp;</span> ./gradlew :app:testDebugUnitTest</pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contributing</h2><a id="user-content-contributing" class="anchor" aria-label="Permalink: Contributing" href="#contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">See <a href="https://github.com/yetone/alma/blob/HEAD/CONTRIBUTING.md">CONTRIBUTING.md</a>. Report security issues privately as described in <a href="https://github.com/yetone/alma/blob/HEAD/SECURITY.md">SECURITY.md</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/yetone/alma/blob/HEAD/LICENSE">MIT</a>. Bundled third-party code keeps its own license: see <code>desktop-native/THIRD_PARTY_NOTICES.md</code> and the <code>LICENSE</code> files next to vendored code.</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>
