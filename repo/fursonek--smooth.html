@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fursonek/smooth：A bar, home panel, Start and window swit｜AI Radar</title>
+<meta name="description" content="fursonek/smooth：A bar, home panel, Start and window switcher for Windows 11, written in Rust（本週 GitHub 熱門新專案第 4 名，2,954 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/fursonek--smooth.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="fursonek/smooth｜AI Radar">
+<meta property="og:description" content="fursonek/smooth：A bar, home panel, Start and window switcher for Windows 11, written in Rust（本週 GitHub 熱門新專案第 4 名，2,954 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/fursonek--smooth.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/fursonek/smooth">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "fursonek/smooth", "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust", "url": "https://eddietclee.github.io/ai-radar/repo/fursonek--smooth.html", "codeRepository": "https://github.com/fursonek/smooth", "programmingLanguage": "Rust", "license": "GPL-3.0", "dateCreated": "2026-12-24", "keywords": ""}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "fursonek/smooth", "item": "https://eddietclee.github.io/ai-radar/repo/fursonek--smooth.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 4 名</p>
+  <h1>fursonek/smooth</h1>
+  <p class="lede">A bar, home panel, Start and window switcher for Windows 11, written in Rust</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>2,954</dd></div>
+    <div><dt>Fork</dt><dd>261</dd></div>
+    <div><dt>主要語言</dt><dd>Rust</dd></div>
+    <div><dt>授權</dt><dd>GPL-3.0</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-24">2026-12-24</time></dd></div>
+  </dl>
+  
+  <div class="actions"><a class="btn primary" href="https://github.com/fursonek/smooth" target="_blank" rel="noopener">到 GitHub 看原始碼</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><p align="center" dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/fursonek/smooth/blob/HEAD/docs/images/banner.webp"><img src="https://raw.githubusercontent.com/fursonek/smooth/HEAD/docs/images/banner.webp" width="100%" alt="The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h1 align="center" class="heading-element" dir="auto">Smooth</h1><a id="user-content-smooth" class="anchor" aria-label="Permalink: Smooth" href="#smooth"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p align="center" dir="auto">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/fursonek/smooth/blob/HEAD/docs/images/dark.jpg"><img src="https://raw.githubusercontent.com/fursonek/smooth/HEAD/docs/images/dark.jpg" alt="Dark theme: quick settings, home panel and Start above the bar" style="max-width: 100%;"></a></p>
+<p dir="auto">Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program
+written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.</p>
+<blockquote>
+<p dir="auto"><strong>State: 0.5, early.</strong> It runs, and it is careful with your taskbar, but it is young, so expect
+rough edges. <code>smooth --try</code> starts it next to the normal taskbar and changes nothing.</p>
+</blockquote>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">What it does</h2><a id="user-content-what-it-does" class="anchor" aria-label="Permalink: What it does" href="#what-it-does"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>The bar</strong> has one island per thing: apps, date and weather, memory, processor, disks, network, AI plan limits, GitHub
+activity, screen time, wallpaper. Drag islands and apps to reorder them. Icons grow under the pointer, windows show live
+previews that can be dragged to where the window should go, a program that wants you turns amber. It appears on every
+screen, at the bottom or at the top, and always in the middle, whatever is on it. It can hide by itself, always or only
+while a window reaches it: touch the edge of the screen and it comes out from under the pointer, spreading to both
+sides.</p>
+<p dir="auto">Hover over a player on the bar to play, pause or skip tracks from its window preview. Smooth shows the controls the
+player offers to Windows when it can match the app to a single media session. Turn off <em>Settings → Home panel → Music</em>
+to hide these controls.</p>
+<p dir="auto"><strong>It answers to the touch.</strong> Icons give way when pressed and hop when they open something, until its window is there. Buttons
+light up from the point of the click, islands rise to meet the pointer. There is a calm style without the bounces, and
+three speeds.</p>
+<p dir="auto"><strong>The pill</strong> in the middle shows what matters now: the music with a live sound wave, a running timer, the next event, a
+notification, a volume change, a microphone or camera in use, a login code to copy. Click it and it becomes the home panel:</p>
+<ul dir="auto">
+<li>player with seeking, timer and focus mode;</li>
+<li>stash: the last things you copied, and files you dropped on the pill, ready to be dragged out again into any program;</li>
+<li>to-do list, notifications, calendar. “Dentist at 3 pm tomorrow” is enough to add an event.</li>
+</ul>
+<p dir="auto"><strong>What you copied</strong> opens with <kbd>Win</kbd>+<kbd>V</kbd>: texts, links, colours, files, and pictures you can actually see.
+Type to search, arrows to choose, and <kbd>Enter</kbd> puts it right where you were typing. What you use often can be kept for good.</p>
+<p dir="auto"><strong>A screenshot</strong> flies into the pill and waits there for a few seconds. Drag it straight into a chat or a folder, or point at it for a
+closer look and draw on it. If you do nothing, it goes away by itself, and is in the list if you need it later.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/fursonek/smooth/blob/HEAD/docs/images/clipboard.jpg"><img src="https://raw.githubusercontent.com/fursonek/smooth/HEAD/docs/images/clipboard.jpg" alt="The clipboard list and a screenshot in the pill" style="max-width: 100%;"></a></p>
+<p dir="auto"><strong>Start and search</strong> open with the Windows key: apps, Steam games, settings, files, sums, a few words with a meaning
+of their own (<code>timer 10</code>, <code>yt lo-fi</code>, <code>gh rust</code>), and the web. A right click on an app pins it, runs it as administrator, shows where
+its file is, or uninstalls it.</p>
+<p dir="auto"><strong>Alt+Tab</strong> shows live windows. Type to filter, press a number to jump, Delete to close.</p>
+<p dir="auto"><strong>AI plan limits</strong> of all your accounts are one small mark on the bar, a ring for each that empties as the plan is used,
+quiet until little is left. A click shows how much of every limit is left, when it starts over, and whether it will last at
+this pace. The numbers come from what other programs keep on your computer: <a href="https://github.com/pingdotgg/t3code">T3 Code</a>
+(every account you use in it), Claude Code, Codex, or <a href="#limits-from-anywhere">any file or address of your own</a>.</p>
+<p dir="auto"><strong>Agents.</strong> If you let several of them work in T3 Code, the pill can tell you when one is done, has a question or needs your
+permission, and a click opens that thread. Off until you switch it on under <em>Notifications</em>.</p>
+<p dir="auto"><strong>Quick settings</strong> hold Wi-Fi, Bluetooth, sound output, a volume for every app, brightness (external monitors too), power
+mode, colour picker, night light, and the icons other programs keep in the notification area.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/fursonek/smooth/blob/HEAD/docs/images/light.jpg"><img src="https://raw.githubusercontent.com/fursonek/smooth/HEAD/docs/images/light.jpg" alt="Light theme: weather, home panel and Start" style="max-width: 100%;"></a></p>
+<p dir="auto">Colours follow the wallpaper. There is a dark and a light theme, English and Polish, keyboard control everywhere, names
+and values for screen readers, and no movement when Windows is told to show no animations.</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Keys</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Win</kbd></td>
+<td>Start and search</td>
+</tr>
+<tr>
+<td><kbd>Win</kbd>+<kbd>1</kbd>…<kbd>9</kbd></td>
+<td>that app on the bar; with <kbd>Shift</kbd> a new window</td>
+</tr>
+<tr>
+<td><kbd>Win</kbd>+<kbd>A</kbd></td>
+<td>quick settings</td>
+</tr>
+<tr>
+<td><kbd>Win</kbd>+<kbd>B</kbd></td>
+<td>focus the first notification-area icon in quick settings. Use the arrows to choose one and <kbd>Shift</kbd>+<kbd>F10</kbd> or the Menu key to open its menu</td>
+</tr>
+<tr>
+<td><kbd>Win</kbd>+<kbd>V</kbd></td>
+<td>what you copied; <kbd>Ctrl</kbd>+<kbd>Enter</kbd> copies it without pasting, <kbd>Ctrl</kbd>+<kbd>P</kbd> keeps it, <kbd>Ctrl</kbd>+<kbd>Tab</kbd> shows only pictures, texts or files</td>
+</tr>
+<tr>
+<td><kbd>Alt</kbd>+<kbd>Tab</kbd></td>
+<td>windows</td>
+</tr>
+<tr>
+<td>middle click on an app</td>
+<td>new window by default. Turn on <em>Settings → Bar → Apps → Middle-click to close an app</em> to close all its windows instead</td>
+</tr>
+<tr>
+<td>drag a window's preview</td>
+<td>move the window there, also to another screen; <kbd>Esc</kbd> puts it back</td>
+</tr>
+<tr>
+<td>right click</td>
+<td>menu; <kbd>Shift</kbd>+right click on a notification-area icon to pin it, unpin it or end its program</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Each of these can be handed back to Windows in the settings.</p>
+<p dir="auto">Turn on <em>Settings → Bar → Floating panels</em> to open Start, search, quick settings and other panels above the bar without moving its icons.
+If the bar is at the top, panels open below it. Turn the switch off to let the islands expand again.</p>
+<p dir="auto">To show the bar on the main monitor alone, turn off <em>Settings → Bar → On every screen</em>. With a bar on every screen, <em>Open apps</em> below it chooses
+whether each shows all open apps or only those with a window on that screen.</p>
+<p dir="auto">To keep a notification-area icon on the bar, open quick settings and choose <em>Pin icons</em> beside <em>In the background</em>.
+You can also use <em>Settings → Bar → Tray icons</em>. Pinned icons appear together while their apps are running.
+Drag the group to move it. When space runs out, select the count to see the rest in quick settings.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Your taskbar always comes back</h2><a id="user-content-your-taskbar-always-comes-back" class="anchor" aria-label="Permalink: Your taskbar always comes back" href="#your-taskbar-always-comes-back"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Replacing a part of the system is only acceptable if it can never leave you without one.</p>
+<ul dir="auto">
+<li>What the taskbar was like is written down <strong>before</strong> it is hidden.</li>
+<li>A second, tiny process waits for the first. When Smooth quits, crashes or is killed, even together with its process tree, that one
+puts the taskbar back. After a crash it also starts Smooth again, unless it had been running for less than a minute.</li>
+<li>No system file is touched, nothing is injected into other programs, no administrator rights are needed.</li>
+<li>If all else fails: <code>smooth --restore</code>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Getting it</h2><a id="user-content-getting-it" class="anchor" aria-label="Permalink: Getting it" href="#getting-it"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Download <code>smooth.exe</code> from the <a href="https://github.com/fursonek/smooth/releases/latest">latest release</a>. It is one file:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="smooth.exe --try        beside the Windows taskbar, no keys taken
+smooth.exe              the real thing
+smooth.exe --install    copies it to your programs, with a shortcut"><pre class="notranslate"><code>smooth.exe --try        beside the Windows taskbar, no keys taken
+smooth.exe              the real thing
+smooth.exe --install    copies it to your programs, with a shortcut
+</code></pre></div>
+<p dir="auto">The file is not signed, so Windows may warn about it the first time. To build it yourself, get <a href="https://rustup.rs" rel="nofollow">Rust</a> and the
+Visual Studio C++ build tools, and run <code>cargo build --release</code>; the program is then in <code>target\release</code>.</p>
+<p dir="auto"><code>--quit</code> ends it, and <code>--uninstall</code> (or <em>Installed apps</em> in Windows) removes it. Settings, to-dos and the rest live in
+<code>%LOCALAPPDATA%\Smooth</code>; <code>config.toml</code> can be edited by hand.</p>
+<p dir="auto">Needs Windows 11 on x64. So far it has run on one build of Windows, 26300.</p>
+<p dir="auto"><strong>Updates</strong> come from inside. When there is a new version, the pill says so; a click shows what is new, and <em>Update now</em> brings
+it. Smooth is back within a second or two, with a running timer still running. If the new version does not start, the old one takes its place
+again. Nothing is installed without that click, and <em>Settings → About</em> has a switch to stop looking.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">What it costs</h2><a id="user-content-what-it-costs" class="anchor" aria-label="Permalink: What it costs" href="#what-it-costs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Release build, Ryzen 7 9800X3D, Radeon RX 7900 XTX, Windows 11 build 26300, December 2026:</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Program file</td>
+<td>3.6 MB, nothing beside it</td>
+</tr>
+<tr>
+<td>From starting it to seeing the bar</td>
+<td>120–150 ms</td>
+</tr>
+<tr>
+<td>Private memory, one 1080p screen</td>
+<td>25 MB; 36 MB after Start has shown its apps</td>
+</tr>
+<tr>
+<td>Private memory, three screens</td>
+<td>37 MB</td>
+</tr>
+<tr>
+<td>Processor while nothing is touched</td>
+<td>0.4–0.9 % of one core (of sixteen), with the memory, processor and disk islands on</td>
+</tr>
+<tr>
+<td>The guard process</td>
+<td>under 1 MB</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">The interface sleeps between events, and the compositor moves things at the refresh rate of each screen without it. Processor
+time at rest comes from reading the load for the islands every two seconds, and from the sound wave while music plays.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Privacy</h2><a id="user-content-privacy" class="anchor" aria-label="Permalink: Privacy" href="#privacy"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">There is no telemetry and no account. One thing is on from the start, and can be switched off under <em>Settings → About</em>: a few times a
+day Smooth asks GitHub whether there is a new version. GitHub sees what it sees of every visitor, an address and the name of the program. Everything
+else talks to the network only once you switch it on:</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New versions</td>
+<td>nothing about you or your computer, to <a href="https://github.com/fursonek/smooth/releases">GitHub</a></td>
+</tr>
+<tr>
+<td>Weather</td>
+<td>what you type to find your town, then its coordinates, to <a href="https://open-meteo.com" rel="nofollow">Open-Meteo</a></td>
+</tr>
+<tr>
+<td>GitHub activity</td>
+<td>your public contributions page, once you enter a user name</td>
+</tr>
+<tr>
+<td>Calendars</td>
+<td>the <code>.ics</code> addresses you add</td>
+</tr>
+<tr>
+<td>AI plan limits</td>
+<td>the <code>https://</code> addresses you add, if any</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Login codes are found by looking at notifications on your computer, and stay there. The clipboard list, pictures included, is
+a folder on your computer and nothing else. It can be switched off, and leaves out what password managers mark as private. AI plan limits come from files T3 Code and Codex keep on your computer and from the
+status line of Claude Code, which you can connect in the settings; Smooth never signs in anywhere for them. The pictures of
+people in notifications come from the list of notifications Windows keeps.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Limits from anywhere</h2><a id="user-content-limits-from-anywhere" class="anchor" aria-label="Permalink: Limits from anywhere" href="#limits-from-anywhere"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><em>Settings → AI limits → Something else</em> takes the path of a JSON file or an <code>https://</code> address. Whatever can write this
+can put a limit on the bar:</p>
+<div class="highlight highlight-source-json notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="{
+  &quot;name&quot;: &quot;Budget&quot;,
+  &quot;windows&quot;: [{ &quot;label&quot;: &quot;Tokens&quot;, &quot;used&quot;: 40, &quot;of&quot;: 200, &quot;resets_at&quot;: &quot;2027-02-01&quot;, &quot;minutes&quot;: 43200 }]
+}"><pre>{
+  <span class="pl-ent">"name"</span>: <span class="pl-s"><span class="pl-pds">"</span>Budget<span class="pl-pds">"</span></span>,
+  <span class="pl-ent">"windows"</span>: [{ <span class="pl-ent">"label"</span>: <span class="pl-s"><span class="pl-pds">"</span>Tokens<span class="pl-pds">"</span></span>, <span class="pl-ent">"used"</span>: <span class="pl-c1">40</span>, <span class="pl-ent">"of"</span>: <span class="pl-c1">200</span>, <span class="pl-ent">"resets_at"</span>: <span class="pl-s"><span class="pl-pds">"</span>2027-02-01<span class="pl-pds">"</span></span>, <span class="pl-ent">"minutes"</span>: <span class="pl-c1">43200</span> }]
+}</pre></div>
+<p dir="auto"><code>used</code> is a percentage unless there is an <code>of</code>. <code>resets_at</code> is a date or Unix seconds, <code>minutes</code> is how long the limit runs; both
+may be left out. For several accounts, give a list of these, or <code>{"accounts": [...]}</code>. The file is read again every few minutes.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Known limits</h2><a id="user-content-known-limits" class="anchor" aria-label="Permalink: Known limits" href="#known-limits"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>Virtual desktops and Win+Tab stay with Windows.</li>
+<li>Night light and casting have no public interface, so those tiles open the page Windows has for them.</li>
+<li>While a program that runs as administrator is in front, Windows keeps its keys from normal programs, so the Windows key and
+Alt+Tab behave as usual there.</li>
+<li>Some parts have only been tested with made-up data, because the computer they were written on does not have the hardware:
+battery, laptop brightness, joining a Wi-Fi network.</li>
+<li>Not tried at all: touch screens, input method editors, games in exclusive full screen, ARM64.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">The code</h2><a id="user-content-the-code" class="anchor" aria-label="Permalink: The code" href="#the-code"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/fursonek/smooth/blob/HEAD/crates/motion"><code>crates/motion</code></a></td>
+<td>springs that can be interrupted at any moment</td>
+</tr>
+<tr>
+<td><a href="https://github.com/fursonek/smooth/blob/HEAD/crates/shapes"><code>crates/shapes</code></a></td>
+<td>colours, palettes from a wallpaper, rectangles</td>
+</tr>
+<tr>
+<td><a href="https://github.com/fursonek/smooth/blob/HEAD/crates/compose"><code>crates/compose</code></a></td>
+<td>glass, shadows, text and springs on the Windows compositor</td>
+</tr>
+<tr>
+<td><a href="https://github.com/fursonek/smooth/blob/HEAD/crates/core"><code>crates/core</code></a></td>
+<td>everything decided without asking Windows; fully unit-tested</td>
+</tr>
+<tr>
+<td><a href="https://github.com/fursonek/smooth/blob/HEAD/crates/platform"><code>crates/platform</code></a></td>
+<td>windows, sound, media, notifications, network, taskbar</td>
+</tr>
+<tr>
+<td><a href="https://github.com/fursonek/smooth/blob/HEAD/crates/shell"><code>crates/shell</code></a></td>
+<td>the program</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><a href="https://github.com/fursonek/smooth/blob/HEAD/docs/DESIGN.md">docs/DESIGN.md</a> explains how it works and why. <a href="https://github.com/fursonek/smooth/blob/HEAD/CONTRIBUTING.md">CONTRIBUTING.md</a> says how to change it.
+The film and the banner above are code too: see <a href="https://github.com/fursonek/smooth/blob/HEAD/film"><code>film</code></a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Licence</h2><a id="user-content-licence" class="anchor" aria-label="Permalink: Licence" href="#licence"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The program is free software under the <a href="https://github.com/fursonek/smooth/blob/HEAD/LICENSE">GNU GPL, version 3</a>. <code>motion</code>, <code>shapes</code> and <code>compose</code> can be used in anything, under
+MIT or Apache 2.0. Weather data by <a href="https://open-meteo.com" rel="nofollow">Open-Meteo</a>, CC BY 4.0.</p>
+<p dir="auto">Smooth is an independent project, not affiliated with or endorsed by Microsoft. Windows is a trademark of Microsoft.</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>

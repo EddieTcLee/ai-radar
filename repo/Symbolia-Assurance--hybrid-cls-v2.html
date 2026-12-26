@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Symbolia-Assurance/hybrid-cls-v2：Efficient KV-Cache &amp; Fast-Weight Prefill｜AI Radar</title>
+<meta name="description" content="Symbolia-Assurance/hybrid-cls-v2：Efficient KV-Cache &amp; Fast-Weight Prefill for coding and language（本週 GitHub 熱門新專案第 19 名，926 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/Symbolia-Assurance--hybrid-cls-v2.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="Symbolia-Assurance/hybrid-cls-v2｜AI Radar">
+<meta property="og:description" content="Symbolia-Assurance/hybrid-cls-v2：Efficient KV-Cache &amp; Fast-Weight Prefill for coding and language（本週 GitHub 熱門新專案第 19 名，926 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/Symbolia-Assurance--hybrid-cls-v2.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Symbolia-Assurance/hybrid-cls-v2">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "Symbolia-Assurance/hybrid-cls-v2", "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language", "url": "https://eddietclee.github.io/ai-radar/repo/Symbolia-Assurance--hybrid-cls-v2.html", "codeRepository": "https://github.com/Symbolia-Assurance/hybrid-cls-v2", "programmingLanguage": "Python", "license": "NOASSERTION", "dateCreated": "2026-12-25", "keywords": ""}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "Symbolia-Assurance/hybrid-cls-v2", "item": "https://eddietclee.github.io/ai-radar/repo/Symbolia-Assurance--hybrid-cls-v2.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 19 名</p>
+  <h1>Symbolia-Assurance/hybrid-cls-v2</h1>
+  <p class="lede">Efficient KV-Cache &amp; Fast-Weight Prefill for coding and language</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>926</dd></div>
+    <div><dt>Fork</dt><dd>88</dd></div>
+    <div><dt>主要語言</dt><dd>Python</dd></div>
+    <div><dt>授權</dt><dd>NOASSERTION</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-25">2026-12-25</time></dd></div>
+  </dl>
+  
+  <div class="actions"><a class="btn primary" href="https://github.com/Symbolia-Assurance/hybrid-cls-v2" target="_blank" rel="noopener">到 GitHub 看原始碼</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Hybrid CLS-v2: O(1) Constant-Memory KV-Cache &amp; Fast-Weight Prefill</h1><a id="user-content-hybrid-cls-v2-o1-constant-memory-kv-cache--fast-weight-prefill" class="anchor" aria-label="Permalink: Hybrid CLS-v2: O(1) Constant-Memory KV-Cache &amp; Fast-Weight Prefill" href="#hybrid-cls-v2-o1-constant-memory-kv-cache--fast-weight-prefill"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/LICENSE"><img src="https://camo.githubusercontent.com/48996bded9b8c4c0388951c37e0097fac41d75b11180e19377267dce9e082d1e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c6963656e73652d4d49544e432d2d312e302d626c75652e737667" alt="License: MITNC-1.0" data-canonical-src="https://img.shields.io/badge/License-MITNC--1.0-blue.svg" style="max-width: 100%;"></a>
+<a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/paper.pdf"><img src="https://camo.githubusercontent.com/e1c2d3ccd6a40a9b0694ef8fd998ccfbdc2bd5d4e2c0a13473ff2bbb91a81337/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f50617065722d5044462d7265642e737667" alt="Paper: PDF" data-canonical-src="https://img.shields.io/badge/Paper-PDF-red.svg" style="max-width: 100%;"></a>
+<a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/pyproject.toml"><img src="https://camo.githubusercontent.com/28252093603e66f4b8e93acd4472d9abf46e01d68bc19d53040afe2750778fc9/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d332e31302532422d3337373641422e737667" alt="Python 3.10+" data-canonical-src="https://img.shields.io/badge/Python-3.10%2B-3776AB.svg" style="max-width: 100%;"></a>
+<a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/pyproject.toml"><img src="https://camo.githubusercontent.com/ecb76c1403050d74f8007518e5f0035fc8437b9281054134ddbfeb6efef17093/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5079546f7263682d322e322532422d4545344332432e737667" alt="PyTorch 2.2+" data-canonical-src="https://img.shields.io/badge/PyTorch-2.2%2B-EE4C2C.svg" style="max-width: 100%;"></a>
+<a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/hybrid_cls_v2/rust_fast/Cargo.toml"><img src="https://camo.githubusercontent.com/cccedb975b012d65e07e5fbfb0663e9626886437b4d2e9ebd64941079a63c49e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f527573742d707572652d2d737464253230253743253230666f7262696428756e73616665292d4445413538342e737667" alt="Rust: Pure std, forbid(unsafe_code)" data-canonical-src="https://img.shields.io/badge/Rust-pure--std%20%7C%20forbid(unsafe)-DEA584.svg" style="max-width: 100%;"></a></p>
+<blockquote>
+<p dir="auto"><strong>Implementation Paper:</strong> <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/paper.pdf">Compiled PDF (<code>paper.pdf</code>)</a> · <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/paper/PAPER.md">Markdown (<code>paper/PAPER.md</code>)</a> · <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/paper/paper.tex">LaTeX Source (<code>paper/paper.tex</code>)</a> · <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/assets/">High-Res Figures (<code>assets/</code>)</a></p>
+</blockquote>
+<p dir="auto"><strong>Constant <code>27.19 MiB</code> cold persistent register (<code>141.7–143.9 MiB</code> hot materialized GPU session, strictly flat <code>20.766 GiB ± 0.3 MiB</code> post-prefill steady-state serving VRAM — <code>2.47 GiB</code> <em>lower</em> than Full KV's <code>23.233 GiB</code> at <code>64k</code>) on a live 35B model (<code>Qwen4-35B-A3B-TableFree</code>, 4-bit base) on a single 48 GB NVIDIA L40S GPU — <code>100.0%</code> end-to-end generative parity across Pure-Neural Zero-Regex (<code>salience_mode="intrinsic"</code>: <code>16/16</code> Legal Contracts + <code>16.48x</code> <code>update_diff</code>, <code>6/6</code> Original &amp; Flipped French/SQL with <code>0%</code> zero-ctx on flipped, <code>4/4</code> 3-Hop <code>4k→64k</code>), Neurosymbolic Hybrid (<code>salience_mode="hybrid"</code>: <code>16/16</code> RULER <code>4k→64k</code> with <code>0/16</code> escalations / <code>WITHIN_CAPACITY</code>, <code>16/16</code> Legal Contracts, <code>75%</code> raw / <code>100%</code> fail-closed E2E Code Q&amp;A with <code>0</code> silent false passes), and a live 35B 5-way Neocortex vs. Hippocampus ablation (<code>neocortex_only</code> with <code>0</code> Hippocampus tokens drops held-out continuation NLL <code>-0.102</code> to <code>-0.106</code> nats with <code>5/5 = 100%</code> active-LoRA general capability retention at <code>&lt; 0.01</code> nats drift).</strong></p>
+<p dir="auto"><code>hybrid_cls_v2</code> is a domain-general, zero-proprietary-dependency PyTorch + optional pure-std Rust implementation of <strong>Hybrid Complementary Learning Systems v2 (CLS-v2)</strong>: a bounded <strong>O(1)</strong> constant-memory serving register for real-world long-context LLM workloads with sparse high-salience structure — <strong>coding &amp; autonomous AI agents</strong>, <strong>long-document &amp; multilingual Q&amp;A</strong> (legal contracts, financial filings, SQL/IAM policies, clinical notes, research corpora), <strong>multi-session / edge serving</strong>, and <strong>high-assurance systems</strong>. It does <strong>not</strong> claim to bypass Shannon's capacity bound for arbitrary incompressible dense recall; instead, it collapses linear <strong>O(L)</strong> KV-cache growth within capacity <code>L*</code> into:</p>
+<ul dir="auto">
+<li>a trust-region-bounded fast-weight <strong>Neocortex</strong> (<strong>≥ 90%</strong> of budget <code>B</code>),</li>
+<li>a <strong>Neurosymbolic Hippocampus</strong> (<strong>≤ 10%</strong> of <code>B</code>, materialized once per session) supporting both <strong>Pure Neural (<code>intrinsic</code>, <code>0</code> regexes)</strong> and <strong>Neurosymbolic Hybrid (<code>hybrid</code>, optional plugins)</strong> modes,</li>
+<li>a <strong>3-Regime Ambient Noise Gate</strong>, and</li>
+<li>a calibrated fail-closed <strong>Whole-Symbol <code>SPILL</code> Boundary</strong> past the Shannon capacity cliff <code>L*</code>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Memory Accounting &amp; Neurosymbolic Hippocampus (<code>intrinsic</code> vs. <code>hybrid</code>)</h3><a id="user-content-memory-accounting--neurosymbolic-hippocampus-intrinsic-vs-hybrid" class="anchor" aria-label="Permalink: Memory Accounting &amp; Neurosymbolic Hippocampus (intrinsic vs. hybrid)" href="#memory-accounting--neurosymbolic-hippocampus-intrinsic-vs-hybrid"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>All Four Measured Memory Tiers (Explicit Accounting, <code>Qwen4-35B-A3B-TableFree</code> on L40S):</strong></p>
+<ul dir="auto">
+<li><strong>Cold persistent register (<code>CLSV2Register</code>):</strong> strictly <strong><code>27.19 MiB</code> (<code>28,515,492 B</code>)</strong> flat from <code>4k → 128k</code> (<code>28.51 MB</code> INT8 Neocortex LoRA + <code>6.29 KB</code> Hippocampus token IDs + <code>128 B</code> Bloom). This is the RAM/SSD/multi-session persistent footprint.</li>
+<li><strong>Hot materialized GPU session (<code>CLSV2Session</code>):</strong> <strong><code>141.7–143.9 MiB</code> (<code>148.6–150.9 MB</code>)</strong> active on GPU (<code>57.0 MB</code> unpacked BF16 LoRA + <code>91.6–93.9 MB</code> materialized Hippocampus KV in HuggingFace <code>HybridCache</code>; <code>9.6x</code> smaller than <code>1.45 GB</code> Qwen4 hybrid KV at <code>64k</code> and <code>~220x</code> smaller than <code>32 GiB</code> standard 35B GQA-8 BF16 KV at <code>128k</code>).</li>
+<li><strong>Post-prefill steady-state serving VRAM (<code>serving_steady_vram_bytes</code>):</strong> strictly flat <strong><code>20.766 GiB ± 0.3 MiB</code></strong> across <code>4k → 64k</code> (<code>22.297 GB</code>) — <strong><code>250 MiB</code> lower than Full KV at <code>16k</code> (<code>21.008 GiB</code>), <code>578 MiB</code> lower at <code>32k</code> (<code>21.330 GiB</code>), and <code>2.47 GiB</code> LOWER than Full KV at <code>64k</code> (<code>23.233 GiB</code>)</strong>. Query peak VRAM at <code>16k</code> is <strong><code>20.887 GiB</code></strong> (<code>380 MiB</code> lower than Full KV's <code>21.266 GiB</code>).</li>
+<li><strong>Transient prefill peak VRAM (<code>34.46 GiB</code> full-speed default / <code>23.424 GiB</code> in <code>v0.6.1</code> 24 GB Consumer GPU Mode):</strong> peak CUDA allocation <em>during</em> the 1-step TTT backward chunk (<code>~20.6 GiB</code> 4-bit base weights + transient autograd activations, freed immediately after <code>prefill()</code>). In <code>v0.6.1</code>, <code>lm_head_chunk_size=128</code> is enabled by default (bit-identical gradients, zero speed loss, cuts FP32 logits overhead), and opt-in <strong><code>ttt_micro_chunk_size=192</code></strong> collapses live <strong>35B</strong> prefill peak by <strong><code>-11.03 GiB</code> (<code>34.46 → 23.424 GiB</code>)</strong> — fitting full <strong>35B <code>64k</code> prefill + serving inside a single 24 GB consumer RTX 4090 / 3090</strong> (<a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_low_vram_v061_results.json"><code>benchmarks/results/l40s_low_vram_v061_results.json</code></a>: <code>8/8 = 100%</code> RULER <code>16k</code>/<code>64k</code>, <code>0/8</code> escalations, <code>KL = 0.0064–0.0101</code>, <code>803.4 ms</code> <code>update_diff</code>, <code>343.1 ms</code> query p50; trades prefill speed to <code>348.3 tok/s</code> on 256-expert MoE vs. <code>1,740 tok/s</code> full-chunk default).</li>
+</ul>
+<p dir="auto"><strong>Two Explicit Hippocampus Modes:</strong></p>
+<ul dir="auto">
+<li><strong>Pure Neural (<code>salience_mode="intrinsic"</code> — <code>0</code> regexes, <code>0</code> AST):</strong> Selects Hippocampus spans purely from Stage 1's already-computed next-token probability distribution (<code>+0.0415%</code> FLOPs: multi-scale excess surprisal, bimodal/oligomodal decision-fork geometry, and violated-expectation ratio). Generalizes across arbitrary languages and domains (French, German, SQL, clinical notes, contracts, code) with zero hand-written rules.</li>
+<li><strong>Neurosymbolic Hybrid (<code>salience_mode="hybrid"</code> — default):</strong> Combines that pure-neural core with optional, pluggable <code>O(L)</code> deterministic extractors (<code>SiteTableExtractor</code> for code, <code>DocumentSalienceExtractor</code> for structured documents, or your own parser) plus the deterministic <code>128 B</code> Whole-Symbol Bloom <code>SPILL</code> boundary. Where explicit schemas exist, symbolic anchors give hard structural guarantees (lifting dense synthetic MK-NIAH raw <code>O(1)</code> recall from <code>56.25%</code> → <code>100.0%</code> with <code>0/16</code> escalations); where schemas don't exist, the pure-neural core handles the rest.</li>
+</ul>
+<p dir="auto">Both modes and the 5-way Neocortex vs. Hippocampus ablation are benchmarked side-by-side below on live <code>48 GB L40S</code> silicon (pure-intrinsic runs monkey-patch <code>_forbid_plugins</code> at runtime so zero regex/AST code can execute).</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/docs/figures/fig1_architecture_cls_v2.svg"><img src="https://raw.githubusercontent.com/Symbolia-Assurance/hybrid-cls-v2/HEAD/docs/figures/fig1_architecture_cls_v2.svg" alt="Hybrid CLS-v2 4-Stage Architecture" style="max-width: 100%;"></a></p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Live 48 GB NVIDIA L40S End-to-End Generative Parity &amp; Ablations (<code>v0.6.0</code>, <code>Qwen4-35B-A3B-TableFree</code>)</h2><a id="user-content-live-48-gb-nvidia-l40s-end-to-end-generative-parity--ablations-v060-qwen4-35b-a3b-tablefree" class="anchor" aria-label="Permalink: Live 48 GB NVIDIA L40S End-to-End Generative Parity &amp; Ablations (v0.6.0, Qwen4-35B-A3B-TableFree)" href="#live-48-gb-nvidia-l40s-end-to-end-generative-parity--ablations-v060-qwen4-35b-a3b-tablefree"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Measured live on a single 48 GB NVIDIA L40S GPU (<code>max_new_tokens=24</code>, <code>enable_thinking=False</code>, <code>budget_bytes=32 MiB</code>, strictly flat <strong><code>27.19 MiB</code> / <code>28,515,492 B</code></strong> cold register, <code>fla 0.5.1</code> active without compiled <code>causal_conv1d</code>/<code>flash_attn</code>).</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">1. Live 35B 5-Way Neocortex vs. Hippocampus Ablation + Active-LoRA General Capability Retention (<code>Suite F</code>, Issue #1)</h3><a id="user-content-1-live-35b-5-way-neocortex-vs-hippocampus-ablation--active-lora-general-capability-retention-suite-f-issue-1" class="anchor" aria-label="Permalink: 1. Live 35B 5-Way Neocortex vs. Hippocampus Ablation + Active-LoRA General Capability Retention (Suite F, Issue #1)" href="#1-live-35b-5-way-neocortex-vs-hippocampus-ablation--active-lora-general-capability-retention-suite-f-issue-1"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Machine-readable receipt: <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_neocortex_ablation_results.json"><code>benchmarks/results/l40s_neocortex_ablation_results.json</code></a> (<code>446.9 s</code> total wall time, real non-synthetic <code>hybrid_cls_v2/*.py</code> source prefix <code>16,384</code> &amp; <code>32,768</code> tokens → strictly held-out <code>512</code>-token <code>engine.py</code> continuation, <code>511</code> tokens scored).</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Configuration (<code>16k</code> / <code>32k</code> Real Code Prefix → Held-Out 512-Tok Continuation)</th>
+<th align="right">Cold / Hot Session</th>
+<th align="right">Steady Serving VRAM (<code>16k</code> / <code>32k</code>)</th>
+<th align="right">Mean NLL (<code>16k</code> / <code>32k</code>)</th>
+<th align="right">Perplexity (<code>16k</code> / <code>32k</code>)</th>
+<th align="right">KL vs. Full KV (<code>16k</code> / <code>32k</code>)</th>
+<th align="right">NLL Recovery (<code>16k</code> / <code>32k</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><code>zero_context</code></strong> (<code>0 B</code>)</td>
+<td align="right"><code>0</code> / <code>0</code></td>
+<td align="right"><code>20.625</code> / <code>20.625 GiB</code></td>
+<td align="right"><code>1.1398</code> / <code>1.1398</code></td>
+<td align="right"><code>3.126</code> / <code>3.126</code></td>
+<td align="right"><code>0.9288</code> / <code>0.9392</code></td>
+<td align="right"><code>0.00%</code> / <code>0.00%</code></td>
+</tr>
+<tr>
+<td><strong><code>neocortex_only</code></strong> (<code>ttt=1</code>, <strong><code>0</code> Hippocampus tokens</strong>)</td>
+<td align="right"><code>27.19</code> / <code>54.38 MiB</code></td>
+<td align="right"><code>20.678</code> / <code>20.678 GiB</code></td>
+<td align="right"><strong><code>1.0375</code> / <code>1.0335</code></strong></td>
+<td align="right"><strong><code>2.822</code> / <code>2.811</code></strong></td>
+<td align="right"><strong><code>0.8134</code> / <code>0.8211</code></strong></td>
+<td align="right"><strong><code>10.59%</code> / <code>11.05%</code></strong></td>
+</tr>
+<tr>
+<td><strong><code>hippocampus_only</code></strong> (<code>ttt=0</code>, <code>1,264–1,373</code> tok)</td>
+<td align="right"><code>27.19</code> / <code>141.7–143.9 MiB</code></td>
+<td align="right"><code>20.763</code> / <code>20.766 GiB</code></td>
+<td align="right"><code>0.5733</code> / <code>0.5953</code></td>
+<td align="right"><code>1.774</code> / <code>1.814</code></td>
+<td align="right"><code>0.3629</code> / <code>0.3967</code></td>
+<td align="right"><code>58.65%</code> / <code>56.57%</code></td>
+</tr>
+<tr>
+<td><strong><code>hybrid_cls_v2</code></strong> (<code>ttt=1</code> + <code>1,264–1,373</code> tok)</td>
+<td align="right"><code>27.19</code> / <code>141.7–143.9 MiB</code></td>
+<td align="right"><strong><code>20.763</code> / <code>20.766 GiB</code></strong></td>
+<td align="right"><strong><code>0.5686</code> / <code>0.5758</code></strong></td>
+<td align="right"><strong><code>1.766</code> / <code>1.779</code></strong></td>
+<td align="right"><strong><code>0.3586</code> / <code>0.3819</code></strong></td>
+<td align="right"><strong><code>59.14%</code> / <code>58.59%</code></strong></td>
+</tr>
+<tr>
+<td><strong><code>full_kv</code></strong> (<code>O(L)</code> native Qwen4 KV)</td>
+<td align="right"><code>391.9</code> / <code>721.9 MiB</code></td>
+<td align="right"><code>21.008</code> / <code>21.330 GiB</code></td>
+<td align="right"><code>0.1739</code> / <code>0.1773</code></td>
+<td align="right"><code>1.190</code> / <code>1.194</code></td>
+<td align="right"><code>0.0000</code> / <code>0.0000</code></td>
+<td align="right"><code>100.00%</code> / <code>100.00%</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<ul dir="auto">
+<li><strong>Candid Attribution:</strong> On open-ended code continuation, the Hippocampus carries the larger share (<code>56.6%–58.7%</code> NLL recovery), while the conservatively clamped (<code>||ΔW||_F &lt;= 0.15</code>) 1-step TTT Neocortex <strong>provably compresses real 35B context with zero extracted tokens</strong> (<code>neocortex_only</code> drops NLL <code>-0.1023</code> to <code>-0.1063</code> nats / KL <code>-0.1154</code> to <code>-0.1181</code> nats = <code>10.6%–11.1%</code> standalone recovery) AND adds <strong><code>-0.0047</code> nats at <code>16k</code> → <code>-0.0194</code> nats at <code>32k</code></strong> (<code>4.1x</code> larger incremental gain as context doubles!) on top of Hippocampus.</li>
+<li><strong>Zero Catastrophic Forgetting (Active-LoRA General Capability Retention):</strong> With the <code>16k</code>- and <code>32k</code>-adapted Neocortex LoRA <strong>active</strong>, accuracy on 5 unrelated prompts (math, geography, chemistry, logic, CS) stayed <strong><code>5/5 (100.0%)</code> vs. <code>5/5 (100.0%)</code> base</strong> with <strong><code>0.0086</code> nats (<code>16k</code>)</strong> and <strong><code>0.0097</code> nats (<code>32k</code>)</strong> mean KL drift.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">2. Pure Neural Zero-Regex Mode (<code>salience_mode="intrinsic"</code>, <code>_forbid_plugins</code> Runtime-Enforced, <code>0</code> Regex/AST)</h3><a id="user-content-2-pure-neural-zero-regex-mode-salience_modeintrinsic-_forbid_plugins-runtime-enforced-0-regexast" class="anchor" aria-label="Permalink: 2. Pure Neural Zero-Regex Mode (salience_mode=&quot;intrinsic&quot;, _forbid_plugins Runtime-Enforced, 0 Regex/AST)" href="#2-pure-neural-zero-regex-mode-salience_modeintrinsic-_forbid_plugins-runtime-enforced-0-regexast"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Machine-readable receipt: <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_pure_intrinsic_results.json"><code>benchmarks/results/l40s_pure_intrinsic_results.json</code></a> (<code>449.4 s</code> wall time, <code>document_salience_site_count = 0</code>).</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Suite &amp; Domain (Pure Neural, <code>0</code> Regex)</th>
+<th align="right">Context <code>L</code></th>
+<th align="right">Cold Register</th>
+<th align="right">Full KV Size</th>
+<th align="right">CLS-v2 Exact Match</th>
+<th align="right">Full KV Match</th>
+<th align="right">Zero-Ctx Match</th>
+<th align="right">CLS vs. Full Agree</th>
+<th align="right">Next-Token KL</th>
+<th>Key Systems Receipt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Suite C: Legal Contracts + <code>update_diff</code></strong></td>
+<td align="right"><code>16k</code> &amp; <code>32k</code></td>
+<td align="right"><strong><code>27.19 MiB</code></strong> <em>(flat)</em></td>
+<td align="right"><code>410.9 / 757.0 MB</code></td>
+<td align="right"><strong><code>16/16 (100.0%)</code></strong></td>
+<td align="right"><code>16/16 (100.0%)</code></td>
+<td align="right"><code>0–25%</code> <em>(0% post-diff)</em></td>
+<td align="right"><strong><code>100.0%</code></strong></td>
+<td align="right"><strong><code>0.0067–0.0179</code></strong></td>
+<td><strong><code>0</code> regexes, <code>0</code> escalations</strong>; <code>update_diff</code> <strong><code>882.6 ms</code> (<code>16.48x</code>)</strong> at <code>32k</code></td>
+</tr>
+<tr>
+<td><strong>Suite E: French + SQL (Orig. &amp; Flipped)</strong></td>
+<td align="right"><code>16,384</code></td>
+<td align="right"><strong><code>27.19 MiB</code></strong> <em>(flat)</em></td>
+<td align="right"><code>410.9 MB</code></td>
+<td align="right"><strong><code>6/6 (100.0%)</code></strong> <em>(3/3 orig + <strong>3/3 flipped</strong>)</em></td>
+<td align="right"><code>6/6 (100.0%)</code></td>
+<td align="right"><code>66.7%</code> orig / <strong><code>0.0%</code> flipped</strong></td>
+<td align="right"><strong><code>100.0%</code></strong></td>
+<td align="right"><strong><code>0.00492</code></strong></td>
+<td><strong><code>2/2</code> polarity flips</strong> (<code>No→Yes</code>, <code>DENY→ALLOW</code>) + <code>FR-9184-42K</code>; <code>0</code> escalations</td>
+</tr>
+<tr>
+<td><strong>Suite A: RULER 3-Hop + MK-NIAH</strong></td>
+<td align="right"><code>4k → 64k</code></td>
+<td align="right"><strong><code>27.19 MiB</code></strong> <em>(flat)</em></td>
+<td align="right"><code>151.4 → 1,449.0 MB</code></td>
+<td align="right"><strong><code>4/4 (100%)</code> 3-Hop</strong> · <code>9/16 (56.3%)</code> raw <code>O(1)</code> / <strong><code>16/16</code> E2E</strong></td>
+<td align="right"><code>16/16 (100.0%)</code></td>
+<td align="right"><code>0/16 (0.0%)</code></td>
+<td align="right"><code>56.3%</code> raw / <strong><code>100%</code> E2E</strong></td>
+<td align="right"><code>0.006–0.017</code> <em>(retained)</em></td>
+<td><strong><code>7/7</code> evictions caught fail-closed</strong> (<code>CAPACITY_EXCEEDED</code>, <code>0</code> hallucinations)</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">3. Neurosymbolic Hybrid Mode (<code>salience_mode="hybrid"</code>, Intrinsic Core + Optional Deterministic Plugins)</h3><a id="user-content-3-neurosymbolic-hybrid-mode-salience_modehybrid-intrinsic-core--optional-deterministic-plugins" class="anchor" aria-label="Permalink: 3. Neurosymbolic Hybrid Mode (salience_mode=&quot;hybrid&quot;, Intrinsic Core + Optional Deterministic Plugins)" href="#3-neurosymbolic-hybrid-mode-salience_modehybrid-intrinsic-core--optional-deterministic-plugins"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Machine-readable receipts: <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_neocortex_ablation_results.json"><code>benchmarks/results/l40s_neocortex_ablation_results.json</code></a> (fresh <code>v0.5.1+</code> Suite A <code>0/16</code> escalations + steady serving VRAM) &amp; <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_generative_parity_results.json"><code>benchmarks/results/l40s_generative_parity_results.json</code></a> (Suites B, C, D).</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Suite &amp; Domain (Neurosymbolic Hybrid)</th>
+<th align="right">Context <code>L</code></th>
+<th align="right">Cold Register</th>
+<th align="right">Steady VRAM vs. Full KV</th>
+<th align="right">Full KV Size</th>
+<th align="right">CLS-v2 Exact Match</th>
+<th align="right">Full KV Match</th>
+<th align="right">Zero-Ctx Match</th>
+<th align="right">Next-Token KL</th>
+<th>Key Systems Receipt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Suite A: RULER MK-NIAH + 3-Hop (<code>v0.6.0</code>)</strong></td>
+<td align="right"><code>4k → 64k</code></td>
+<td align="right"><strong><code>27.19 MiB</code></strong> <em>(flat)</em></td>
+<td align="right"><strong><code>20.766 GiB</code></strong> vs <code>21.25→23.23 GiB</code></td>
+<td align="right"><code>151.4 → 1,449.0 MB</code></td>
+<td align="right"><strong><code>16/16 (100.0%)</code></strong></td>
+<td align="right"><code>16/16 (100.0%)</code></td>
+<td align="right"><code>0/16 (0.0%)</code></td>
+<td align="right"><strong><code>0.0107–0.0173</code></strong></td>
+<td><strong><code>0/16</code> escalations (<code>WITHIN_CAPACITY</code>)</strong>, <code>0</code> Full-KV fallbacks, <strong><code>-2.47 GiB</code> steady VRAM at <code>64k</code></strong></td>
+</tr>
+<tr>
+<td><strong>Suite B: Code Q&amp;A + Logic Flips</strong></td>
+<td align="right"><code>16,384</code></td>
+<td align="right"><code>27.19 MiB</code></td>
+<td align="right">—</td>
+<td align="right"><code>410.9 MB</code></td>
+<td align="right"><code>75%</code> raw / <strong><code>100%</code> E2E</strong></td>
+<td align="right"><code>8/8 (100.0%)</code></td>
+<td align="right"><code>37.5%</code></td>
+<td align="right"><code>0.6327</code></td>
+<td><code>47</code> evicted overload symbols → intentional fail-closed <code>O(L)</code> fallback (<code>0</code> silent false passes)</td>
+</tr>
+<tr>
+<td><strong>Suite C: Legal Contracts + <code>update_diff</code></strong></td>
+<td align="right"><code>16k</code> &amp; <code>32k</code></td>
+<td align="right"><strong><code>27.19 MiB</code></strong> <em>(flat)</em></td>
+<td align="right">—</td>
+<td align="right"><code>410.9 / 757.0 MB</code></td>
+<td align="right"><strong><code>16/16 (100.0%)</code></strong></td>
+<td align="right"><code>16/16 (100.0%)</code></td>
+<td align="right"><code>0–25%</code></td>
+<td align="right"><strong><code>0.0078–0.0164</code></strong></td>
+<td><strong><code>0</code> escalations</strong>; <code>update_diff</code> <strong><code>892 ms</code> (<code>16.16x</code>)</strong> at <code>32k</code></td>
+</tr>
+<tr>
+<td><strong>Suite D: Latency &amp; Throughput</strong></td>
+<td align="right"><code>16,384</code></td>
+<td align="right"><code>27.19 MiB</code></td>
+<td align="right">—</td>
+<td align="right"><code>410.9 MB</code></td>
+<td align="right"><strong><code>341.3 ms</code> p50</strong></td>
+<td align="right"><code>324.5 ms</code> p50</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td><code>0.951x</code> Full KV (within 5%); <code>materialize 281 ms</code>, <code>prefill 1,740 tok/s</code>, <code>update_diff 870 ms (10.8x)</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/docs/figures/fig5_l40s_35b_generative_parity.svg"><img src="https://raw.githubusercontent.com/Symbolia-Assurance/hybrid-cls-v2/HEAD/docs/figures/fig5_l40s_35b_generative_parity.svg" alt="Live 48 GB L40S 35B Generative Parity and Online-TTT Trust-Region Law" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Two Key Systems Breakthroughs (<code>v0.4.0</code>–<code>v0.6.0</code>)</h3><a id="user-content-two-key-systems-breakthroughs-v040v060" class="anchor" aria-label="Permalink: Two Key Systems Breakthroughs (v0.4.0–v0.6.0)" href="#two-key-systems-breakthroughs-v040v060"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ol dir="auto">
+<li><strong>The Online-TTT Trust-Region &amp; Synaptic Habituation Law (<code>neocortex.py</code>):</strong> On live 35B <code>32k</code>/<code>64k</code> RULER and <code>16k</code>/<code>32k</code> repetitive contracts, naive unscaled AdamW at fixed <code>lr=3e-3</code> caused <code>||ΔW||_F</code> to grow with <code>L</code> (<code>KL = 2.94–11.56</code>, <code>0%</code> accuracy boilerplate parroting, <code>2,132 ms</code> runaway decode despite <code>100%</code> Hippocampus span retention). Combining (i) length-invariant effective LR (<code>eff_lr = lr0 * min(1, 4 / n_active_chunks)</code>), (ii) biological synaptic habituation (ephemeral 8-token shingle novelty skip + low-loss skip + AdamW step-LR modulation), and (iii) an exact <code>O(r²(d_in + d_out))</code> per-module Frobenius trust-region clamp (<code>||scale * (B @ A)||_F &lt;= 0.15</code> via Gram trace) collapsed next-token KL by <strong><code>171x–710x</code></strong> (<code>0% → 100.0%</code> at <code>32k</code>/<code>64k</code>), cut query p50 <strong><code>6.25x</code></strong> (<code>2,132 → 341.3 ms</code>), and lifted prefill throughput <strong><code>+22%</code></strong> (<code>1,429 → 1,740 tok/s</code>).</li>
+<li><strong>Neurosymbolic Hippocampus &amp; Zero-Regex Intrinsic Core (<code>semantic_salience.py</code>):</strong> Operating purely on Stage 1's already-computed next-token probabilities (<code>torch.topk(probs, k=4)</code>, <strong><code>+0.0415%</code> FLOPs</strong>, <strong>0 regexes, 0 AST</strong>), our 3-channel model-intrinsic detector (multi-scale cold-start-safe excess surprisal + bimodal/oligomodal decision-fork geometry + violated-expectation ratio) scores <strong><code>24/24 (100.0%)</code></strong> across 6 domains on <code>Qwen/Qwen2.5-0.5B</code> and, live on 35B with <code>_forbid_plugins</code> enforced, achieves <strong><code>16/16 (100.0%)</code></strong> on <code>16k</code>/<code>32k</code> Legal Contracts + <code>16.48x</code> <code>update_diff()</code>, <strong><code>6/6 (100.0%)</code></strong> on Original + Flipped French/SQL (<strong><code>0%</code> zero-context</strong> on flipped <code>FR-9184-42K</code>/<code>Yes</code>/<code>ALLOW</code>, <strong><code>2/2</code></strong> polarity flips, <code>KL = 0.00492</code>), and <strong><code>4/4 (100.0%)</code></strong> on RULER 3-Hop (<code>4k→64k</code>), while Stage 4 catches <code>7/7</code> pure-intrinsic MK-NIAH evictions fail-closed (<code>0</code> hallucinations) and optional symbolic plugins (<code>hybrid</code> mode) lift raw <code>O(1)</code> MK-NIAH recall from <code>56.3% → 100.0%</code> (<code>16/16</code>).</li>
+</ol>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Live 48 GB NVIDIA L40S <code>4k → 128k</code> Structural Scaling (<code>6/6 ALL_GATES_PASS</code>)</h2><a id="user-content-live-48-gb-nvidia-l40s-4k--128k-structural-scaling-66-all_gates_pass" class="anchor" aria-label="Permalink: Live 48 GB NVIDIA L40S 4k → 128k Structural Scaling (6/6 ALL_GATES_PASS)" href="#live-48-gb-nvidia-l40s-4k--128k-structural-scaling-66-all_gates_pass"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Measured live on a single 48 GB NVIDIA L40S GPU (<code>PyTorch 2.16.0+cu132</code>, <code>chunk_size=1024</code>, <code>budget_bytes=32 MiB</code>) running off-the-shelf <a href="https://huggingface.co/gr0010/Qwen4-35B-A3B-TableFree" rel="nofollow"><code>gr0010/Qwen4-35B-A3B-TableFree</code></a> (<code>da45ea60c49a25fa8c31a6642eba17f201ae9544</code>, 4-bit quantized base, <code>40/40</code> FP32 MoE routers, <code>7/7</code> hybrid LoRA targets across <code>130</code> modules, <code>enable_thinking=False</code>). Full machine-readable receipt: <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_qwen4_35b_results.json"><code>benchmarks/results/l40s_qwen4_35b_results.json</code></a>.</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th align="right">Context <code>L</code></th>
+<th align="right">CLS-v2 Register (Flat <code>O(1)</code>)</th>
+<th align="right">Hippocampus (<code>%</code> of <code>B</code>)</th>
+<th align="right">Model FP8 KV (<code>10</code> GQA L)</th>
+<th align="right">Ref 35B GQA-8 BF16 KV</th>
+<th align="right">Compression vs. Model FP8 KV</th>
+<th align="right">Compression vs. 35B BF16 KV <em>(actual / <code>32 MiB</code> cap)</em></th>
+<th align="right">Peak L40S VRAM</th>
+<th align="right">Prefill (1-step TTT)</th>
+<th align="right">Materialize Once</th>
+<th align="right">Query p50 (<code>10</code> hits)</th>
+<th align="right">1-Char Flip Recall</th>
+<th align="right">Buried UUID Recall</th>
+<th>Spill Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="right"><strong>4,096</strong></td>
+<td align="right"><code>27.19 MiB</code> (<code>28,515,492 B</code>)</td>
+<td align="right"><code>0.0188%</code> (<code>6,292 B</code>)</td>
+<td align="right"><code>40.00 MiB</code></td>
+<td align="right"><code>1.00 GiB</code></td>
+<td align="right"><code>1.47x</code></td>
+<td align="right"><code>37.65x</code> / <code>32.0x</code></td>
+<td align="right"><code>35.53 GiB</code></td>
+<td align="right"><code>121.1 s</code> <em>(cold JIT)</em></td>
+<td align="right"><code>1,198.4 ms</code></td>
+<td align="right"><strong><code>175.91 ms</code></strong></td>
+<td align="right"><strong><code>100.0%</code></strong></td>
+<td align="right"><strong><code>100.0%</code></strong></td>
+<td><code>WITHIN_CAPACITY</code></td>
+</tr>
+<tr>
+<td align="right"><strong>16,384</strong></td>
+<td align="right"><code>27.19 MiB</code> (<code>28,515,492 B</code>)</td>
+<td align="right"><code>0.0188%</code> (<code>6,292 B</code>)</td>
+<td align="right"><code>160.00 MiB</code></td>
+<td align="right"><code>4.00 GiB</code></td>
+<td align="right"><code>5.88x</code></td>
+<td align="right"><code>150.62x</code> / <code>128.0x</code></td>
+<td align="right"><code>35.53 GiB</code></td>
+<td align="right"><code>11.35 s</code> (<code>1,444 tok/s</code>)</td>
+<td align="right"><code>260.96 ms</code></td>
+<td align="right"><strong><code>177.12 ms</code></strong></td>
+<td align="right"><strong><code>100.0%</code></strong></td>
+<td align="right"><strong><code>100.0%</code></strong></td>
+<td><code>WITHIN_CAPACITY</code></td>
+</tr>
+<tr>
+<td align="right"><strong>65,536</strong></td>
+<td align="right"><code>27.19 MiB</code> (<code>28,515,492 B</code>)</td>
+<td align="right"><code>0.0188%</code> (<code>6,292 B</code>)</td>
+<td align="right"><code>640.00 MiB</code></td>
+<td align="right"><code>16.00 GiB</code></td>
+<td align="right"><code>23.53x</code></td>
+<td align="right"><code>602.47x</code> / <code>512.0x</code></td>
+<td align="right"><code>35.53 GiB</code></td>
+<td align="right"><code>45.54 s</code> (<code>1,439 tok/s</code>)</td>
+<td align="right"><code>258.59 ms</code></td>
+<td align="right"><strong><code>174.13 ms</code></strong></td>
+<td align="right"><strong><code>100.0%</code></strong></td>
+<td align="right"><strong><code>100.0%</code></strong></td>
+<td><code>WITHIN_CAPACITY</code></td>
+</tr>
+<tr>
+<td align="right"><strong>131,072</strong></td>
+<td align="right"><strong><code>27.19 MiB</code></strong> (<code>28,515,492 B</code>)</td>
+<td align="right"><code>0.0188%</code> (<code>6,292 B</code>)</td>
+<td align="right"><code>1,280.00 MiB</code> (<code>1.25 GiB</code>)</td>
+<td align="right"><code>32.00 GiB</code></td>
+<td align="right"><strong><code>47.07x</code></strong></td>
+<td align="right"><strong><code>1,205x</code></strong> / <strong><code>1,024x</code></strong></td>
+<td align="right"><strong><code>35.53 GiB ± 2.5 MiB</code></strong></td>
+<td align="right"><code>88.00 s</code> (<code>1,489 tok/s</code>)</td>
+<td align="right"><code>261.15 ms</code></td>
+<td align="right"><strong><code>176.52 ms</code></strong></td>
+<td align="right"><strong><code>100.0%</code></strong></td>
+<td align="right"><strong><code>100.0%</code></strong></td>
+<td><code>WITHIN_CAPACITY</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<blockquote>
+<p dir="auto"><strong>Benchmark Scope Note:</strong> The <code>4k → 128k</code> sweep above validates structural and systems fidelity (<code>O(1)</code> register &amp; VRAM flatline, warm single-step query latency, <code>100%</code> deep flip/UUID span retention, <code>100%</code> noise shedding, <code>0.00%</code> Bloom decoy FPR, and fail-closed <code>SPILL</code>), while the 5-suite <code>v0.4.0</code> table at the top validates live end-to-end multi-token generative parity (<code>benchmarks/bench_generative_suite.py</code>). Compiled <code>causal_conv1d</code> / <code>flash_attn</code> acceleration (<code>docker/Dockerfile.gpu</code>) is packaged directly in this release.</p>
+</blockquote>
+<p dir="auto"><strong>Headline 6/6 Gate Summary (<code>l40s_qwen4_35b_results.json</code>):</strong></p>
+<ul dir="auto">
+<li><strong>Strict <code>O(1)</code> Memory:</strong> <code>28,515,492 B</code> (<code>27.19 MiB</code>) exact flatness ratio <code>1.0000</code> across <code>4k → 128k</code> (<code>32x</code> span), peak CUDA allocation flat at <code>35.53 GiB ± 2.5 MiB</code> (<code>38,151,985,152</code> to <code>38,154,664,960 B</code>).
+<ul dir="auto">
+<li><strong><code>47.07x</code></strong> reduction vs. <code>Qwen4-35B-A3B</code>'s native 10-GQA-layer FP8 KV cache (<code>1.25 GiB</code> at <code>128k</code>).</li>
+<li><strong><code>1,205x</code></strong> reduction vs. a reference 35B GQA-8 BF16 KV cache (<code>32.0 GiB</code> at <code>128k</code>; <code>1,024x</code> against the <code>32.0 MiB</code> budget cap, and <code>512x</code> against <code>16.0 GiB</code> 35B GQA-8 FP8 KV).</li>
+</ul>
+</li>
+<li><strong>Sub-200 ms Flat Query Latency:</strong> <code>176.23 ms</code> overall p50 (<code>174.13–177.12 ms</code> across <code>4k..128k</code>) with <code>hippocampus_prefill_calls == 1</code> per session (zero per-query raw-token replay).</li>
+<li><strong>100% Deep Recall (<code>10% / 50% / 90%</code> depths):</strong> <code>100.0%</code> (<code>24/24</code>) on single-character logic flips (<code>&gt;=</code> vs <code>&gt;</code>, <code>return False</code> vs <code>return True</code>, <code>==</code> vs <code>!=</code>) and <code>100.0%</code> (<code>12/12</code>) on buried 16-byte UUIDs.</li>
+<li><strong>Exact Fast &amp; Slow Tokenizer Span Alignment (<code>piece_align</code>):</strong> In live 35B runs, <code>Qwen4</code>'s HuggingFace tokenizer dropped <code>return_offsets_mapping=True</code>; our universal <code>O(L)</code> memoized <code>piece_align</code> fallback guarantees exact character-to-token span alignment across both fast and slow tokenizers with zero BPE drift (<code>0% → 100%</code> buried-UUID recall).</li>
+<li><strong>100% Noise Immunity:</strong> <code>1.0000</code> shedding on sustained high-entropy random noise (<code>NOISE_SHED</code>), <code>0.0000</code> false shedding on clean repositories.</li>
+<li><strong>0.00% Whole-Symbol Bloom Decoy FPR:</strong> <code>0/200</code> unseen decoy false positives on a clean <code>128k</code> context (<code>bloom_fill_ratio = 0.0</code>).</li>
+<li><strong>Fail-Closed <code>SPILL</code> Overflow Boundary (<code>0</code> Silent False Positives):</strong> <code>0</code> false holds across <code>24</code> strict probes, with <code>15/15</code> overload symbol evictions escalating fail-closed (<code>CAPACITY_EXCEEDED</code>) to exact <code>O(L)</code> retrieval/prefill.</li>
+</ul>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/docs/figures/fig2_vram_and_register_o1_scaling.svg"><img src="https://raw.githubusercontent.com/Symbolia-Assurance/hybrid-cls-v2/HEAD/docs/figures/fig2_vram_and_register_o1_scaling.svg" alt="O(1) Register and Flat VRAM Scaling" style="max-width: 100%;"></a></p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/docs/figures/fig4_l40s_35b_scorecard.svg"><img src="https://raw.githubusercontent.com/Symbolia-Assurance/hybrid-cls-v2/HEAD/docs/figures/fig4_l40s_35b_scorecard.svg" alt="Live 48 GB L40S 6/6 Production Scorecard" style="max-width: 100%;"></a></p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Why Hybrid CLS? (Strictly Blind Toy-Model Pareto Proof)</h2><a id="user-content-why-hybrid-cls-strictly-blind-toy-model-pareto-proof" class="anchor" aria-label="Permalink: Why Hybrid CLS? (Strictly Blind Toy-Model Pareto Proof)" href="#why-hybrid-cls-strictly-blind-toy-model-pareto-proof"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Prior to scaling to <code>35B</code>, we benchmarked seven <code>O(1)</code> register families on a strictly blind held-out split (<code>0</code> train/val/blind overlaps) of a <code>10.72M</code>-parameter RoPE Transformer (<code>4.72 MB</code> full BF16 KV at <code>L=512</code>):</p>
+<ul dir="auto">
+<li><strong>Pareto Dominance on Real Data:</strong> At <code>B = 2 KB</code> (<code>1,732 B</code>, <code>~2,700x</code> compression vs. <code>4.72 MB</code> BF16 KV), Hybrid CLS achieves <strong><code>KL = 0.027</code> nats (<code>NCRS = +0.69</code>)</strong> on blind Python code — <strong><code>18.6x</code> cleaner</strong> than uniform random bytes (<code>0.501</code>), <strong><code>2.3x</code> cleaner</strong> than Perceiver Gist KV (<code>0.063</code>), and <strong><code>3.2x</code> cleaner</strong> than Sink+Recent+SVD (<code>0.086</code>). At <code>B = 32 KB</code>, Hybrid CLS reaches <code>KL = 0.017</code> (<code>NCRS = +0.80</code>) on code and <code>0.037</code> (<code>+0.75</code>) on English prose.</li>
+<li><strong>Online-TTT Rescues Deep 1-Char Logic Flips:</strong> On deep single-character logic flips (<code>&gt;</code> vs <code>&gt;=</code>, <code>return True</code> vs <code>return False</code>) at <code>L = 2048</code>, every pure virtual-KV (<code>A</code>, <code>B1</code>), Delta-Rule (<code>D2</code>), and Hypernetwork (<code>E</code>) compressor collapsed to <strong><code>0%</code> directional accuracy (<code>Δflip = 0.00</code>)</strong>. Online TTT fast weights rescued deep flips (<code>D1</code>: <code>100%</code> dir-acc; Hybrid CLS via TTT Neocortex: <code>88%</code> dir-acc, <code>True/False Δflip = +0.38</code>) because <code>∇_W log p(True | c)</code> and <code>∇_W log p(False | c)</code> point in opposite directions even when scalar token surprisal is low.</li>
+<li><strong>Regime-3 Noise Gate Prevents Fast-Weight Blowup:</strong> Ungated fast weights catastrophically corrupt weights on random noise at <code>L = 2048</code> (<code>D1_ttt_lora KL = 3.680</code>, <code>E_doc_to_lora KL = 1.934</code>). Adding Hybrid CLS's ambient surprisal gate (<code>tau_noise_bpb = 5.5</code>) achieves <code>100%</code> noise shedding (<code>KL = 0.959</code>, matching zero-context) and cuts <code>noise_flooded_secret</code> KL by <strong><code>65%</code></strong> (<code>0.2006 → 0.1214</code>).</li>
+<li><strong>Four Prototype Flaws Fixed in CLS-v2:</strong> CLS-v2 structurally resolves all four failure modes exposed by our adversarial audit (<code>0%</code> buried-UUID survival → <code>100%</code> via 24B window-integral + AST <code>SiteTable</code>; <code>100%</code> 5-gram Bloom saturation → <code>0.00%</code> via <code>&gt;= 64 B</code> whole-symbol Bloom + saturation fuse; <code>47.5 ms</code> per-query raw replay → once-per-session <code>materialize_session()</code> INT4/INT8 KV; short-tail/512B DEFLATE header false shedding → <code>min(zlib_bpb, H0)</code>).</li>
+</ul>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/docs/figures/fig3_toy_pareto_real_vs_random.svg"><img src="https://raw.githubusercontent.com/Symbolia-Assurance/hybrid-cls-v2/HEAD/docs/figures/fig3_toy_pareto_real_vs_random.svg" alt="Toy-Model Blind Pareto Frontier" style="max-width: 100%;"></a></p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">3-Command Quickstart (CPU, <code>&lt; 5 s</code>)</h2><a id="user-content-3-command-quickstart-cpu--5-s" class="anchor" aria-label="Permalink: 3-Command Quickstart (CPU, &lt; 5 s)" href="#3-command-quickstart-cpu--5-s"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="# 1. Clone and install editable (CPU PyTorch + NumPy)
+pip install -e &quot;.[dev]&quot;
+
+# 2. Run the 60-line CPU demo (flat O(1) register, 100% noise shedding, fail-closed SPILL)
+python examples/quickstart_o1_memory.py
+
+# 3. Run the standalone CPU dry-run benchmark (6/6 ALL_GATES_PASS in &lt;15s)
+python benchmarks/reproduce_o1_kvcache.py --mode dry-run --lengths 4096,16384"><pre><span class="pl-c"><span class="pl-c">#</span> 1. Clone and install editable (CPU PyTorch + NumPy)</span>
+pip install -e <span class="pl-s"><span class="pl-pds">"</span>.[dev]<span class="pl-pds">"</span></span>
+
+<span class="pl-c"><span class="pl-c">#</span> 2. Run the 60-line CPU demo (flat O(1) register, 100% noise shedding, fail-closed SPILL)</span>
+python examples/quickstart_o1_memory.py
+
+<span class="pl-c"><span class="pl-c">#</span> 3. Run the standalone CPU dry-run benchmark (6/6 ALL_GATES_PASS in &lt;15s)</span>
+python benchmarks/reproduce_o1_kvcache.py --mode dry-run --lengths 4096,16384</pre></div>
+<p dir="auto">Run the full Python test suite (<code>34</code> tests covering <code>O(1)</code> memory, zero-regex intrinsic salience, trust-region &amp; habituation anti-parrot bounds, code + general document salience, incremental diffs, generative parity, and serving auto-routing) and optional pure-std Rust kernel tests (<code>3</code> tests):</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="pytest -v
+(cd hybrid_cls_v2/rust_fast &amp;&amp; cargo test)"><pre>pytest -v
+(cd hybrid_cls_v2/rust_fast <span class="pl-k">&amp;&amp;</span> cargo test)</pre></div>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Single-GPU Reproduction (<code>48 GB</code> L40S, <code>Qwen4-35B-A3B</code>)</h2><a id="user-content-single-gpu-reproduction-48-gb-l40s-qwen4-35b-a3b" class="anchor" aria-label="Permalink: Single-GPU Reproduction (48 GB L40S, Qwen4-35B-A3B)" href="#single-gpu-reproduction-48-gb-l40s-qwen4-35b-a3b"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">On a single 48 GB CUDA GPU (e.g., NVIDIA L40S / A6000 / A100-80GB) with <code>transformers</code> + <code>accelerate</code> (and optionally <code>unsloth</code> for 4-bit Qwen4 parity):</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="pip install -e &quot;.[gpu]&quot;
+
+# Exact reproduction of benchmarks/results/l40s_qwen4_35b_results.json (4k -&gt; 128k)
+python benchmarks/reproduce_o1_kvcache.py \
+  --mode gpu \
+  --model-id gr0010/Qwen4-35B-A3B-TableFree \
+  --model-revision da45ea60c49a25fa8c31a6642eba17f201ae9544 \
+  --lengths 4096,16384,65536,131072 \
+  --budget-bytes 33554432 \
+  --output my_l40s_results.json"><pre>pip install -e <span class="pl-s"><span class="pl-pds">"</span>.[gpu]<span class="pl-pds">"</span></span>
+
+<span class="pl-c"><span class="pl-c">#</span> Exact reproduction of benchmarks/results/l40s_qwen4_35b_results.json (4k -&gt; 128k)</span>
+python benchmarks/reproduce_o1_kvcache.py \
+  --mode gpu \
+  --model-id gr0010/Qwen4-35B-A3B-TableFree \
+  --model-revision da45ea60c49a25fa8c31a6642eba17f201ae9544 \
+  --lengths 4096,16384,65536,131072 \
+  --budget-bytes 33554432 \
+  --output my_l40s_results.json</pre></div>
+<p dir="auto">You can also benchmark <strong>any</strong> HuggingFace causal LM or local fine-tuned checkpoint/PEFT adapter:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="python benchmarks/reproduce_o1_kvcache.py \
+  --mode gpu \
+  --model-id &lt;your-hf-org/your-causal-lm&gt; \
+  --model-revision main \
+  --lengths 4096,16384,65536"><pre>python benchmarks/reproduce_o1_kvcache.py \
+  --mode gpu \
+  --model-id <span class="pl-k">&lt;</span>your-hf-org/your-causal-lm<span class="pl-k">&gt;</span> \
+  --model-revision main \
+  --lengths 4096,16384,65536</pre></div>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Minimal Python API</h2><a id="user-content-minimal-python-api" class="anchor" aria-label="Permalink: Minimal Python API" href="#minimal-python-api"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-python notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="import torch
+from hybrid_cls_v2 import CLSV2Config, CLSV2Engine, Qwen4HybridMiniModel, SiteTableExtractor
+
+model = Qwen4HybridMiniModel().eval()
+engine = CLSV2Engine(CLSV2Config(budget_bytes=32 * 1024 * 1024))
+extractor = SiteTableExtractor()
+
+source = &quot;def verify_access(score: int) -&gt; bool:\n    return score &gt;= 80\n&quot;
+token_ids = torch.tensor(list(source.encode(&quot;utf-8&quot;)), dtype=torch.long).unsqueeze(0)
+
+# 1. O(L) Prefill -&gt; strictly O(1) cold register (with per-repo HMAC-SHA256 isolation)
+register = engine.prefill(
+    model, token_ids, source_text=source, site_table=extractor.extract(source), repo_id=&quot;org/repo&quot;
+)
+print(register.exact_bytes(), register.hippocampus_bytes(), register.spill_summary())
+
+# 2. Materialize quantized Hippocampus KV ONCE per active session
+session = engine.materialize_session(model, register)
+
+# 3. Serve flat-latency queries with ZERO raw-token replay
+query_ids = torch.tensor(list(b&quot;verify_access(80)&quot;), dtype=torch.long).unsqueeze(0)
+result = engine.query(model, session, query_ids, query_symbols=[&quot;verify_access&quot;])
+assert not result.should_escalate_to_ol
+
+# 4. Incremental O(|diff|) update (warm-starts Delta W + merges Hippocampus spans, stays O(1)!)
+diff = 'API_SIGNING_KEY = &quot;9a7e4c1b8f20d635e1a4b9c7d2f08351&quot;\n'
+diff_ids = torch.tensor(list(diff.encode(&quot;utf-8&quot;)), dtype=torch.long).unsqueeze(0)
+register = engine.update_diff(model, register, diff_ids, diff_text=diff)
+assert register.exact_bytes() &lt;= engine.config.budget_bytes"><pre><span class="pl-k">import</span> <span class="pl-s1">torch</span>
+<span class="pl-k">from</span> <span class="pl-s1">hybrid_cls_v2</span> <span class="pl-k">import</span> <span class="pl-v">CLSV2Config</span>, <span class="pl-v">CLSV2Engine</span>, <span class="pl-v">Qwen4HybridMiniModel</span>, <span class="pl-v">SiteTableExtractor</span>
+
+<span class="pl-s1">model</span> <span class="pl-c1">=</span> <span class="pl-en">Qwen4HybridMiniModel</span>().<span class="pl-c1">eval</span>()
+<span class="pl-s1">engine</span> <span class="pl-c1">=</span> <span class="pl-en">CLSV2Engine</span>(<span class="pl-en">CLSV2Config</span>(<span class="pl-s1">budget_bytes</span><span class="pl-c1">=</span><span class="pl-c1">32</span> <span class="pl-c1">*</span> <span class="pl-c1">1024</span> <span class="pl-c1">*</span> <span class="pl-c1">1024</span>))
+<span class="pl-s1">extractor</span> <span class="pl-c1">=</span> <span class="pl-en">SiteTableExtractor</span>()
+
+<span class="pl-s1">source</span> <span class="pl-c1">=</span> <span class="pl-s">"def verify_access(score: int) -&gt; bool:<span class="pl-cce">\n</span>    return score &gt;= 80<span class="pl-cce">\n</span>"</span>
+<span class="pl-s1">token_ids</span> <span class="pl-c1">=</span> <span class="pl-s1">torch</span>.<span class="pl-c1">tensor</span>(<span class="pl-en">list</span>(<span class="pl-s1">source</span>.<span class="pl-c1">encode</span>(<span class="pl-s">"utf-8"</span>)), <span class="pl-s1">dtype</span><span class="pl-c1">=</span><span class="pl-s1">torch</span>.<span class="pl-c1">long</span>).<span class="pl-c1">unsqueeze</span>(<span class="pl-c1">0</span>)
+
+<span class="pl-c"># 1. O(L) Prefill -&gt; strictly O(1) cold register (with per-repo HMAC-SHA256 isolation)</span>
+<span class="pl-s1">register</span> <span class="pl-c1">=</span> <span class="pl-s1">engine</span>.<span class="pl-c1">prefill</span>(
+    <span class="pl-s1">model</span>, <span class="pl-s1">token_ids</span>, <span class="pl-s1">source_text</span><span class="pl-c1">=</span><span class="pl-s1">source</span>, <span class="pl-s1">site_table</span><span class="pl-c1">=</span><span class="pl-s1">extractor</span>.<span class="pl-c1">extract</span>(<span class="pl-s1">source</span>), <span class="pl-s1">repo_id</span><span class="pl-c1">=</span><span class="pl-s">"org/repo"</span>
+)
+<span class="pl-en">print</span>(<span class="pl-s1">register</span>.<span class="pl-c1">exact_bytes</span>(), <span class="pl-s1">register</span>.<span class="pl-c1">hippocampus_bytes</span>(), <span class="pl-s1">register</span>.<span class="pl-c1">spill_summary</span>())
+
+<span class="pl-c"># 2. Materialize quantized Hippocampus KV ONCE per active session</span>
+<span class="pl-s1">session</span> <span class="pl-c1">=</span> <span class="pl-s1">engine</span>.<span class="pl-c1">materialize_session</span>(<span class="pl-s1">model</span>, <span class="pl-s1">register</span>)
+
+<span class="pl-c"># 3. Serve flat-latency queries with ZERO raw-token replay</span>
+<span class="pl-s1">query_ids</span> <span class="pl-c1">=</span> <span class="pl-s1">torch</span>.<span class="pl-c1">tensor</span>(<span class="pl-en">list</span>(<span class="pl-s">b"verify_access(80)"</span>), <span class="pl-s1">dtype</span><span class="pl-c1">=</span><span class="pl-s1">torch</span>.<span class="pl-c1">long</span>).<span class="pl-c1">unsqueeze</span>(<span class="pl-c1">0</span>)
+<span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-s1">engine</span>.<span class="pl-c1">query</span>(<span class="pl-s1">model</span>, <span class="pl-s1">session</span>, <span class="pl-s1">query_ids</span>, <span class="pl-s1">query_symbols</span><span class="pl-c1">=</span>[<span class="pl-s">"verify_access"</span>])
+<span class="pl-k">assert</span> <span class="pl-c1">not</span> <span class="pl-s1">result</span>.<span class="pl-c1">should_escalate_to_ol</span>
+
+<span class="pl-c"># 4. Incremental O(|diff|) update (warm-starts Delta W + merges Hippocampus spans, stays O(1)!)</span>
+<span class="pl-s1">diff</span> <span class="pl-c1">=</span> <span class="pl-s">'API_SIGNING_KEY = "9a7e4c1b8f20d635e1a4b9c7d2f08351"<span class="pl-cce">\n</span>'</span>
+<span class="pl-s1">diff_ids</span> <span class="pl-c1">=</span> <span class="pl-s1">torch</span>.<span class="pl-c1">tensor</span>(<span class="pl-en">list</span>(<span class="pl-s1">diff</span>.<span class="pl-c1">encode</span>(<span class="pl-s">"utf-8"</span>)), <span class="pl-s1">dtype</span><span class="pl-c1">=</span><span class="pl-s1">torch</span>.<span class="pl-c1">long</span>).<span class="pl-c1">unsqueeze</span>(<span class="pl-c1">0</span>)
+<span class="pl-s1">register</span> <span class="pl-c1">=</span> <span class="pl-s1">engine</span>.<span class="pl-c1">update_diff</span>(<span class="pl-s1">model</span>, <span class="pl-s1">register</span>, <span class="pl-s1">diff_ids</span>, <span class="pl-s1">diff_text</span><span class="pl-c1">=</span><span class="pl-s1">diff</span>)
+<span class="pl-k">assert</span> <span class="pl-s1">register</span>.<span class="pl-c1">exact_bytes</span>() <span class="pl-c1">&lt;=</span> <span class="pl-s1">engine</span>.<span class="pl-c1">config</span>.<span class="pl-c1">budget_bytes</span></pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">General Recipe for Any Domain (<code>salience_mode="intrinsic"</code> vs. <code>"hybrid"</code>)</h3><a id="user-content-general-recipe-for-any-domain-salience_modeintrinsic-vs-hybrid" class="anchor" aria-label="Permalink: General Recipe for Any Domain (salience_mode=&quot;intrinsic&quot; vs. &quot;hybrid&quot;)" href="#general-recipe-for-any-domain-salience_modeintrinsic-vs-hybrid"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ol dir="auto">
+<li><strong>Zero-Regex Out of the Box (<code>salience_mode="intrinsic"</code>):</strong> Works immediately on any language or schema (French/German contracts, SQL/IAM policies, clinical dosage notes, logs, unseen programming languages) using only the causal LM's existing Stage-1 probabilities (<code>+0.04%</code> FLOPs, zero regexes, zero AST):</li>
+</ol>
+<div class="highlight highlight-source-python notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="from hybrid_cls_v2 import CLSV2Config, CLSV2Engine
+
+engine = CLSV2Engine(CLSV2Config(budget_bytes=32 * 1024 * 1024, salience_mode=&quot;intrinsic&quot;))
+reg = engine.prefill(model, doc_ids, repo_id=&quot;intl/french-sql-policy&quot;)"><pre><span class="pl-k">from</span> <span class="pl-s1">hybrid_cls_v2</span> <span class="pl-k">import</span> <span class="pl-v">CLSV2Config</span>, <span class="pl-v">CLSV2Engine</span>
+
+<span class="pl-s1">engine</span> <span class="pl-c1">=</span> <span class="pl-en">CLSV2Engine</span>(<span class="pl-en">CLSV2Config</span>(<span class="pl-s1">budget_bytes</span><span class="pl-c1">=</span><span class="pl-c1">32</span> <span class="pl-c1">*</span> <span class="pl-c1">1024</span> <span class="pl-c1">*</span> <span class="pl-c1">1024</span>, <span class="pl-s1">salience_mode</span><span class="pl-c1">=</span><span class="pl-s">"intrinsic"</span>))
+<span class="pl-s1">reg</span> <span class="pl-c1">=</span> <span class="pl-s1">engine</span>.<span class="pl-c1">prefill</span>(<span class="pl-s1">model</span>, <span class="pl-s1">doc_ids</span>, <span class="pl-s1">repo_id</span><span class="pl-c1">=</span><span class="pl-s">"intl/french-sql-policy"</span>)</pre></div>
+<ol start="2" dir="auto">
+<li><strong>Optional 15-Line Domain Plugin (<code>salience_mode="hybrid"</code>, default):</strong> Compose the zero-regex intrinsic extractor with an optional lightweight <code>SiteRecord</code> plugin whenever you want deterministic tie-breaking on high-stakes schemas under tight budgets or exact symbol keys for Stage-4 Bloom lookups. Two built-in reference examples ship out of the box—<code>SiteTableExtractor</code> (Python/Rust/TS/JS/Go/lockfiles) and <code>DocumentSalienceExtractor</code> (legal/financial contracts):</li>
+</ol>
+<div class="highlight highlight-source-python notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="from hybrid_cls_v2 import CLSV2Config, CLSV2Engine, DocumentSalienceExtractor
+
+contract = (
+    &quot;Contract Reference: CTR-8841-992B\nEffective Date: 2026-03-15\n&quot;
+    &quot;Clause 23.4: Provider shall not be liable for claims exceeding $250,000 unless waived in writing.\n&quot;
+)
+doc_ids = torch.tensor(list(contract.encode(&quot;utf-8&quot;)), dtype=torch.long).unsqueeze(0)
+reg = engine.prefill(
+    model, doc_ids, source_text=contract,
+    site_table=DocumentSalienceExtractor().extract(contract), repo_id=&quot;legal/msa-2026&quot;,
+)
+assert reg.contains_text_span(&quot;CTR-8841-992B&quot;) and reg.contains_text_span(&quot;$250,000&quot;)"><pre><span class="pl-k">from</span> <span class="pl-s1">hybrid_cls_v2</span> <span class="pl-k">import</span> <span class="pl-v">CLSV2Config</span>, <span class="pl-v">CLSV2Engine</span>, <span class="pl-v">DocumentSalienceExtractor</span>
+
+<span class="pl-s1">contract</span> <span class="pl-c1">=</span> (
+    <span class="pl-s">"Contract Reference: CTR-8841-992B<span class="pl-cce">\n</span>Effective Date: 2026-03-15<span class="pl-cce">\n</span>"</span>
+    <span class="pl-s">"Clause 23.4: Provider shall not be liable for claims exceeding $250,000 unless waived in writing.<span class="pl-cce">\n</span>"</span>
+)
+<span class="pl-s1">doc_ids</span> <span class="pl-c1">=</span> <span class="pl-s1">torch</span>.<span class="pl-c1">tensor</span>(<span class="pl-en">list</span>(<span class="pl-s1">contract</span>.<span class="pl-c1">encode</span>(<span class="pl-s">"utf-8"</span>)), <span class="pl-s1">dtype</span><span class="pl-c1">=</span><span class="pl-s1">torch</span>.<span class="pl-c1">long</span>).<span class="pl-c1">unsqueeze</span>(<span class="pl-c1">0</span>)
+<span class="pl-s1">reg</span> <span class="pl-c1">=</span> <span class="pl-s1">engine</span>.<span class="pl-c1">prefill</span>(
+    <span class="pl-s1">model</span>, <span class="pl-s1">doc_ids</span>, <span class="pl-s1">source_text</span><span class="pl-c1">=</span><span class="pl-s1">contract</span>,
+    <span class="pl-s1">site_table</span><span class="pl-c1">=</span><span class="pl-en">DocumentSalienceExtractor</span>().<span class="pl-c1">extract</span>(<span class="pl-s1">contract</span>), <span class="pl-s1">repo_id</span><span class="pl-c1">=</span><span class="pl-s">"legal/msa-2026"</span>,
+)
+<span class="pl-k">assert</span> <span class="pl-s1">reg</span>.<span class="pl-c1">contains_text_span</span>(<span class="pl-s">"CTR-8841-992B"</span>) <span class="pl-c1">and</span> <span class="pl-s1">reg</span>.<span class="pl-c1">contains_text_span</span>(<span class="pl-s">"$250,000"</span>)</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Drop-In Length &amp; Reuse Auto-Router (<code>HybridServingRouter</code>)</h3><a id="user-content-drop-in-length--reuse-auto-router-hybridservingrouter" class="anchor" aria-label="Permalink: Drop-In Length &amp; Reuse Auto-Router (HybridServingRouter)" href="#drop-in-length--reuse-auto-router-hybridservingrouter"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Route short single-shot prompts (<code>L &lt; 8192</code>, <code>queries == 1</code>) directly to native standard KV (zero TTT overhead) while routing long contexts and multi-query sessions automatically to Hybrid CLS-v2 with fail-closed <code>SPILL</code> fallback:</p>
+<div class="highlight highlight-source-python notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="from hybrid_cls_v2 import HybridServingRouter, ServingRouterConfig
+
+router = HybridServingRouter(
+    router_config=ServingRouterConfig(min_cls_tokens=8192, min_reuse_queries=2)
+)
+out = router.query_context(
+    model, token_ids, query_ids, session_key=&quot;org/repo&quot;, expected_queries=4, source_text=source
+)
+print(out.backend_used, out.route.reason, out.escalated_from_spill)"><pre><span class="pl-k">from</span> <span class="pl-s1">hybrid_cls_v2</span> <span class="pl-k">import</span> <span class="pl-v">HybridServingRouter</span>, <span class="pl-v">ServingRouterConfig</span>
+
+<span class="pl-s1">router</span> <span class="pl-c1">=</span> <span class="pl-en">HybridServingRouter</span>(
+    <span class="pl-s1">router_config</span><span class="pl-c1">=</span><span class="pl-en">ServingRouterConfig</span>(<span class="pl-s1">min_cls_tokens</span><span class="pl-c1">=</span><span class="pl-c1">8192</span>, <span class="pl-s1">min_reuse_queries</span><span class="pl-c1">=</span><span class="pl-c1">2</span>)
+)
+<span class="pl-s1">out</span> <span class="pl-c1">=</span> <span class="pl-s1">router</span>.<span class="pl-c1">query_context</span>(
+    <span class="pl-s1">model</span>, <span class="pl-s1">token_ids</span>, <span class="pl-s1">query_ids</span>, <span class="pl-s1">session_key</span><span class="pl-c1">=</span><span class="pl-s">"org/repo"</span>, <span class="pl-s1">expected_queries</span><span class="pl-c1">=</span><span class="pl-c1">4</span>, <span class="pl-s1">source_text</span><span class="pl-c1">=</span><span class="pl-s1">source</span>
+)
+<span class="pl-en">print</span>(<span class="pl-s1">out</span>.<span class="pl-c1">backend_used</span>, <span class="pl-s1">out</span>.<span class="pl-c1">route</span>.<span class="pl-c1">reason</span>, <span class="pl-s1">out</span>.<span class="pl-c1">escalated_from_spill</span>)</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">End-to-End 5-Suite Generative Parity &amp; Fast-Kernel GPU Docker (<code>causal_conv1d</code> + <code>flash-attn</code>)</h3><a id="user-content-end-to-end-5-suite-generative-parity--fast-kernel-gpu-docker-causal_conv1d--flash-attn" class="anchor" aria-label="Permalink: End-to-End 5-Suite Generative Parity &amp; Fast-Kernel GPU Docker (causal_conv1d + flash-attn)" href="#end-to-end-5-suite-generative-parity--fast-kernel-gpu-docker-causal_conv1d--flash-attn"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="# Run the full 5-suite generative parity benchmark (RULER, Code Q&amp;A, Legal Contracts, Latency, Zero-Regex):
+python3 benchmarks/bench_generative_suite.py --mode dry-run
+python3 benchmarks/bench_generative_suite.py --mode gpu --model-id gr0010/Qwen4-35B-A3B-TableFree
+
+# Build pre-baked GPU container with compiled causal_conv1d + FlashAttention-2 (3,000-5,000+ tok/s prefill):
+docker build -f docker/Dockerfile.gpu -t hybrid-cls-v2:gpu ."><pre><span class="pl-c"><span class="pl-c">#</span> Run the full 5-suite generative parity benchmark (RULER, Code Q&amp;A, Legal Contracts, Latency, Zero-Regex):</span>
+python3 benchmarks/bench_generative_suite.py --mode dry-run
+python3 benchmarks/bench_generative_suite.py --mode gpu --model-id gr0010/Qwen4-35B-A3B-TableFree
+
+<span class="pl-c"><span class="pl-c">#</span> Build pre-baked GPU container with compiled causal_conv1d + FlashAttention-2 (3,000-5,000+ tok/s prefill):</span>
+docker build -f docker/Dockerfile.gpu -t hybrid-cls-v2:gpu <span class="pl-c1">.</span></pre></div>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Where It Fits &amp; Production Case Study</h2><a id="user-content-where-it-fits--production-case-study" class="anchor" aria-label="Permalink: Where It Fits &amp; Production Case Study" href="#where-it-fits--production-case-study"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Hybrid CLS-v2 is designed as a drop-in <code>O(1)</code> memory layer for any long-context LLM deployment:</p>
+<ul dir="auto">
+<li><strong>Coding &amp; Autonomous AI Agents:</strong> Keep hundreds of <code>128k+</code> workspaces warm in <code>~27 MiB</code> each and update incrementally in milliseconds via <code>engine.update_diff()</code>.</li>
+<li><strong>Long-Document &amp; Enterprise RAG / Q&amp;A:</strong> Retain exact contract IDs, monetary thresholds, dates, and negation clauses across legal, financial, clinical, and research corpora via <code>DocumentSalienceExtractor</code> (or zero-regex <code>salience_mode="intrinsic"</code>).</li>
+<li><strong>16 GB Consumer Laptops &amp; Edge AI:</strong> Replace <code>1.3–32.0 GiB</code> of dynamic KV cache with a flat <code>27 MiB</code> register (<code>&lt; 0.2%</code> of 16 GB RAM).</li>
+<li><strong>High-Assurance Systems (Case Study):</strong> Originally stress-tested at <strong>Symbolia</strong> on demanding multi-file codebase analysis (including Symbolia's Assure platform and the open-source OpenPremise library), where missing a single <code>&gt;</code> vs <code>&gt;=</code> or silently hallucinating past <code>L*</code> is unacceptable — motivating Stage 1's deterministic structural anchors and Stage 4's fail-closed <code>SPILL</code> boundary (<code>0</code> silent false positives).</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Honest Limitations</h2><a id="user-content-honest-limitations" class="anchor" aria-label="Permalink: Honest Limitations" href="#honest-limitations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ol dir="auto">
+<li><strong>Hard Shannon / Fano Capacity Cliff (<code>L*_exact(B) = ⌊8B / H⌋</code>):</strong> No <code>O(1)</code> register of <code>B</code> bytes can losslessly memorize arbitrary incompressible secrets or <code>M &gt; 8B</code> independent arbitrary decisions past <code>L*</code>. CLS-v2 does not bypass Shannon's bound or replace quadratic attention on dense unstructured recall; when episodic capacity overflows, it emits an explicit fail-closed <code>CAPACITY_EXCEEDED</code> / <code>SPILL</code> decision so callers escalate to exact <code>O(L)</code> retrieval or full prefill rather than silently hallucinating (as verified in Suite B: <code>75%</code> raw → <code>100.0%</code> fail-closed E2E with <code>0</code> silent false passes).</li>
+<li><strong>Initial 1-Step TTT Prefill Cost &amp; Decode Overhead vs. <code>update_diff()</code> Amortization:</strong> Because <code>prefill()</code> runs a 1-step backward pass per 1,024-token chunk, initial prefill is <code>2.6x–3.7x</code> slower than plain forward prefill (<code>12.3 s</code> vs <code>3.3 s</code> at <code>16k</code>; <code>47.7 s</code> vs <code>18.2 s</code> at <code>64k</code>, <code>1,739.9 tok/s</code> post-habituation without compiled <code>causal_conv1d</code>/<code>flash_attn</code>), and peak VRAM spikes transiently to <code>34.46–35.53 GiB</code> during that chunk before settling flat at <code>20.766 GiB</code> (<code>2.47 GiB</code> below Full KV at <code>64k</code>). Multi-token 24-token decode is <code>~5%–8%</code> slower than native Full KV (<code>341.3 ms</code> vs <code>324.5 ms</code> single-answer p50; <code>2.17 s</code> vs <code>2.01 s</code> 24-token RULER mean at <code>64k</code>) due to LoRA adapter matmul and reference PyTorch <code>causal_conv1d</code>. This cost amortizes cleanly over multi-query sessions, multi-session residency (<code>27.19 MiB</code> cold / <code>~144 MiB</code> hot flat), and <code>engine.update_diff()</code> incremental updates (<code>870–892 ms</code>, <strong><code>10.8x–16.5x</code></strong> faster than full re-prefill at <code>16k</code>/<code>32k</code>; <code>HybridServingRouter</code> routes throwaway single-turn prompts directly to standard KV).</li>
+<li><strong>Neocortex vs. Hippocampus Attribution:</strong> In the live 35B <code>Suite F</code> ablation on real held-out Python source (<code>16k</code>/<code>32k</code>), the Hippocampus carries the larger share of continuation NLL recovery (<code>56.6%–58.7%</code>), while the conservatively clamped (<code>||ΔW||_F &lt;= 0.15</code>) 1-step TTT Neocortex contributes <code>+10.6%–11.1%</code> standalone (<code>0</code> Hippocampus tokens, <code>-0.102</code> to <code>-0.106</code> nats) and <code>-0.0047 → -0.0194</code> nats additive gain on top of Hippocampus (<code>4.1x</code> growth from <code>16k</code> to <code>32k</code>) with <code>5/5 (100%)</code> active-LoRA general capability retention (<code>&lt; 0.01</code> nats drift).</li>
+<li><strong>Shadow-Mode Parity on Fine-Tuned Checkpoints:</strong> While <code>v0.4.0–v0.6.0</code> proves live zero-shot 6-suite end-to-end generative parity &amp; ablations on off-the-shelf <code>gr0010/Qwen4-35B-A3B-TableFree</code>, operators deploying custom fine-tuned models should validate shadow-mode generative parity (<code>benchmarks/bench_generative_suite.py</code>) against exact <code>O(L)</code> serving on their target distribution before flipping active traffic.</li>
+</ol>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Documentation</h2><a id="user-content-documentation" class="anchor" aria-label="Permalink: Documentation" href="#documentation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/docs/ARCHITECTURE.md"><code>docs/ARCHITECTURE.md</code></a> — 4-stage pipeline, Zero-Regex Minimal General Hippocampus, Online-TTT Trust-Region &amp; Habituation Law, hybrid GQA/DeltaNet + FP32 router discipline, and Rust kernels</li>
+<li><a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/docs/PRODUCTION_VALIDATION.md"><code>docs/PRODUCTION_VALIDATION.md</code></a> — Live 48 GB L40S generative parity + 6/6 structural scorecard, trust-region &amp; zero-regex ablations, and blind toy-model Pareto frontier</li>
+<li><a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_low_vram_v061_results.json"><code>benchmarks/results/l40s_low_vram_v061_results.json</code></a> — Raw live L40S <code>v0.6.1</code> 24 GB Consumer GPU Mode receipt (<code>23.424 GiB</code> peak 35B prefill VRAM across <code>16k → 64k</code>, <code>8/8 = 100%</code> RULER, <code>0/8</code> escalations, <code>20.887 GiB</code> query peak VRAM, <code>803.4 ms</code> <code>update_diff</code>)</li>
+<li><a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_neocortex_ablation_results.json"><code>benchmarks/results/l40s_neocortex_ablation_results.json</code></a> — Raw live L40S <code>v0.6.0</code> Suite A (<code>0/16</code> escalations, <code>20.766 GiB</code> flat steady serving VRAM) + Suite F (5-way Neocortex ablation + active-LoRA capability retention) receipt</li>
+<li><a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_pure_intrinsic_results.json"><code>benchmarks/results/l40s_pure_intrinsic_results.json</code></a> — Raw live L40S <code>v0.5.0</code> Pure-Neural Zero-Regex (<code>_forbid_plugins</code> enforced) receipt</li>
+<li><a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_generative_parity_results.json"><code>benchmarks/results/l40s_generative_parity_results.json</code></a> — Raw live L40S <code>v0.4.0</code> 5-suite Neurosymbolic Hybrid generative parity receipt</li>
+<li><a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/benchmarks/results/l40s_qwen4_35b_results.json"><code>benchmarks/results/l40s_qwen4_35b_results.json</code></a> — Raw live L40S <code>4k -&gt; 128k</code> structural 6/6 JSON receipt</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Released under the <strong>MIT + NO CLAUDE License (<code>MITNC-1.0</code>, <code>LicenseRef-MITNC-1.0</code>)</strong> — see <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/LICENSE"><code>LICENSE</code></a>. Permissive MIT-style rights (use, copy, modify, merge, publish, distribute, sublicense, and/or sell, including commercial and research use) are granted to everyone except Excluded Parties as defined in Section 2 of <a href="https://github.com/Symbolia-Assurance/hybrid-cls-v2/blob/HEAD/LICENSE"><code>LICENSE</code></a>.</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>

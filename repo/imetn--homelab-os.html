@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>imetn/homelab-os：OpenWrt 家用网关控制台 / A self-hosted console ｜AI Radar</title>
+<meta name="description" content="imetn/homelab-os：OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways（本週 GitHub 熱門新專案第 30 名，692 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/imetn--homelab-os.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="imetn/homelab-os｜AI Radar">
+<meta property="og:description" content="imetn/homelab-os：OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways（本週 GitHub 熱門新專案第 30 名，692 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/imetn--homelab-os.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/imetn/homelab-os">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "imetn/homelab-os", "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways", "url": "https://eddietclee.github.io/ai-radar/repo/imetn--homelab-os.html", "codeRepository": "https://github.com/imetn/homelab-os", "programmingLanguage": "Go", "license": "NOASSERTION", "dateCreated": "2026-12-23", "keywords": "homelab, mihomo, openwrt, router, self-hosted"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "imetn/homelab-os", "item": "https://eddietclee.github.io/ai-radar/repo/imetn--homelab-os.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 30 名</p>
+  <h1>imetn/homelab-os</h1>
+  <p class="lede">OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>692</dd></div>
+    <div><dt>Fork</dt><dd>71</dd></div>
+    <div><dt>主要語言</dt><dd>Go</dd></div>
+    <div><dt>授權</dt><dd>NOASSERTION</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-23">2026-12-23</time></dd></div>
+  </dl>
+  <div class="topics"><span>homelab</span><span>mihomo</span><span>openwrt</span><span>router</span><span>self-hosted</span></div>
+  <div class="actions"><a class="btn primary" href="https://github.com/imetn/homelab-os" target="_blank" rel="noopener">到 GitHub 看原始碼</a><a class="btn" href="https://homelab-os.yizhe.me" target="_blank" rel="noopener">專案官網</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">HomeLab OS</h1><a id="user-content-homelab-os" class="anchor" aria-label="Permalink: HomeLab OS" href="#homelab-os"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">跑在 OpenWrt 家用网关上的控制台：看清每台设备在做什么，随手管控，改网络也不会把自己锁在外面。一个 Go 程序加一套网页，不需要外部数据库，也不需要云账号。</p>
+<p dir="auto">中文 | <a href="https://github.com/imetn/homelab-os/blob/HEAD/README.en.md">English</a></p>
+<p dir="auto"><strong><a href="https://homelab-os.yizhe.me" rel="nofollow">在线演示</a></strong>：数据全是虚构的，可以随便点，刷新就还原。</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/imetn/homelab-os/blob/HEAD/docs/images/overview-zh.png"><img src="https://raw.githubusercontent.com/imetn/homelab-os/HEAD/docs/images/overview-zh.png" alt="电脑和手机上的概览页，图中均为虚构数据" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">能做什么</h2><a id="user-content-能做什么" class="anchor" aria-label="Permalink: 能做什么" href="#能做什么"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>网络</strong>：各网口和设备的实时网速、延迟、Wi-Fi、拓扑、户型图，以及回看发生过什么的时光机</li>
+<li><strong>设备管控</strong>：暂停上网、限速、每周排期、每日配额，由网关的 nftables 执行</li>
+<li><strong>代理</strong>：Mihomo 策略组、节点测速、按设备和国家统计流量，可选自动切换出口</li>
+<li><strong>测速</strong>：外网、内网、代理，带历史</li>
+<li><strong>存储与容器</strong>：磁盘健康、文件、Samba、Docker</li>
+<li><strong>宿主机服务与 AI 接入</strong>：在每台设备与网关下登记内网服务，支持受控作用域令牌、默认关闭的无状态 MCP 接口（<code>/mcp</code>）与标准 Agent Skills（见 <a href="https://github.com/imetn/homelab-os/blob/HEAD/docs/AI_ADAPTATION.md"><code>docs/AI_ADAPTATION.md</code></a>）</li>
+<li><strong>安全改动</strong>：网络改动先备份，没确认就由独立的守护进程回滚，另有 <code>:4443</code> 救援页面</li>
+</ul>
+<p dir="auto">手机和电脑都能用，支持中英文和深浅色。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">安装之前</h2><a id="user-content-安装之前" class="anchor" aria-label="Permalink: 安装之前" href="#安装之前"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>不承诺在你的环境里直接完美运行。</strong> 它是围绕我家这一套设备写的，也只在这套设备上完整验证过。换了硬件或网络，多半要改一改。遇到问题，让你的 AI 助手读代码、查原因、帮你适配，这也是推荐的用法。</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">我用的硬件</h3><a id="user-content-我用的硬件" class="anchor" aria-label="Permalink: 我用的硬件" href="#我用的硬件"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>角色</th>
+<th>设备</th>
+<th>负责什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>网关（软路由）</td>
+<td>BKHD H31XF-N150，x86-64，六网口，OpenWrt</td>
+<td>拨号、路由、DHCP、DNS、代理，控制台也跑在这里</td>
+</tr>
+<tr>
+<td>无线 AP</td>
+<td>小米 BE6500 Pro（RD08），原厂固件，已开 SSH</td>
+<td>有线 AP 模式，只负责 Wi-Fi</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="光猫 ── 网关 ══ 网线 ══ 无线 AP ── 手机、电脑、智能家居
+         └── SSH 只读查询 ──┘"><pre lang="text" class="notranslate"><code>光猫 ── 网关 ══ 网线 ══ 无线 AP ── 手机、电脑、智能家居
+         └── SSH 只读查询 ──┘
+</code></pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">网关怎么拿到 Wi-Fi 数据</h3><a id="user-content-网关怎么拿到-wi-fi-数据" class="anchor" aria-label="Permalink: 网关怎么拿到 Wi-Fi 数据" href="#网关怎么拿到-wi-fi-数据"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">网速、流量、限速和代理都在网关上完成，和 AP 无关。但设备连的是哪个频段、信号多强，只有 AP 自己知道。所以网关会用 SSH 密钥登录 AP，运行 <code>trafficd</code>、<code>iwinfo</code>、<code>iw</code> 这类只读命令，不改 AP 的任何设置。</p>
+<ul dir="auto">
+<li><strong>小米路由器默认不开 SSH，要先自己解锁。</strong> 方法因型号和固件版本而异，解锁有变砖和失去保修的风险，升级固件后也可能失效。</li>
+<li>有多台 AP 组 Mesh 时，只需解锁主 AP。</li>
+<li>网关上要装 <code>openssh-client</code>，OpenWrt 自带的 SSH 客户端不行。再把 AP 的地址和密钥路径写进 <code>site.json</code> 的 <code>apNodes</code>。</li>
+<li>不解锁也能用，只是没有信号、频段和漫游这些 Wi-Fi 数据。</li>
+<li>别的品牌要适配 <a href="https://github.com/imetn/homelab-os/blob/HEAD/agent/collect_wireless.go"><code>agent/collect_wireless.go</code></a>，它按小米固件的输出格式解析。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">环境要求</h3><a id="user-content-环境要求" class="anchor" aria-label="Permalink: 环境要求" href="#环境要求"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>架构</td>
+<td>只支持 x86-64。机箱图按上面那台网关绘制</td>
+</tr>
+<tr>
+<td>系统</td>
+<td>OpenWrt，fw4（nftables），cgroup v2，并装好 <code>curl</code></td>
+</tr>
+<tr>
+<td>网络</td>
+<td>WAN 为 <code>eth0</code> 上的 PPPoE（<code>pppoe-wan</code>），LAN 为 <code>br-lan</code></td>
+</tr>
+<tr>
+<td>时区</td>
+<td>每日统计和排期用北京时间</td>
+</tr>
+<tr>
+<td>HTTPS</td>
+<td>自带的 Caddy 配置需要一个托管在 Cloudflare 的域名</td>
+</tr>
+<tr>
+<td>可选</td>
+<td>Docker、Mihomo（Nikki）、Home Assistant、开了 SSH 的小米 AP</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">没装可选组件时，对应页面没有数据，其余照常。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">让 AI 帮你装</h2><a id="user-content-让-ai-帮你装" class="anchor" aria-label="Permalink: 让 AI 帮你装" href="#让-ai-帮你装"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">把下面这段复制给能在你电脑上运行命令的 AI 编程助手，比如 Claude Code 或 Codex：</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="帮我把 HomeLab OS 装到我的软路由上：https://github.com/imetn/homelab-os
+
+1. 下载项目，读完 README.md、docs/INSTALL.md、SECURITY.md 和 agent/SITE_CONFIG.md。
+2. 问我软路由的地址，用 SSH 登录。先只看不改：查清型号、CPU 架构、系统版本、网口、WAN 和 LAN、磁盘、Docker、代理和无线 AP。如果 AP 是小米路由器，先问我有没有解锁 SSH；没有就说明方法和风险，由我决定要不要做，不解锁就跳过 Wi-Fi 数据。
+3. 对照 README 里已验证的环境，告诉我哪些能直接用、哪些要适配、哪些用不了，以及你打算改什么。不适合装就直说。等我同意再动手。
+4. 先备份路由器配置并下载到我的电脑，再按真实情况写好 site.json，用项目自带的脚本部署。不要格式化磁盘，不要改动我现有的拨号、防火墙和代理设置。
+5. 需要设置密码或填写令牌时，告诉我在自己的终端里怎么操作，不要让我发到聊天里。
+6. 装完逐个模块检查：网络、设备管控、代理、测速、存储、容器、救援页面。拿页面数据和路由器上的实际情况对比，有问题就读代码、找原因、改到能用，再查一遍。这个项目不保证适配我的环境，适配是你的工作。会断网或影响其他设备的测试，先问我。
+7. 最后列一张表：每个模块是正常、缺少硬件或服务，还是没有验证。没测过的不要说正常。再告诉我怎么打开控制台、怎么更新、怎么卸载。"><pre lang="text" class="notranslate"><code>帮我把 HomeLab OS 装到我的软路由上：https://github.com/imetn/homelab-os
+
+1. 下载项目，读完 README.md、docs/INSTALL.md、SECURITY.md 和 agent/SITE_CONFIG.md。
+2. 问我软路由的地址，用 SSH 登录。先只看不改：查清型号、CPU 架构、系统版本、网口、WAN 和 LAN、磁盘、Docker、代理和无线 AP。如果 AP 是小米路由器，先问我有没有解锁 SSH；没有就说明方法和风险，由我决定要不要做，不解锁就跳过 Wi-Fi 数据。
+3. 对照 README 里已验证的环境，告诉我哪些能直接用、哪些要适配、哪些用不了，以及你打算改什么。不适合装就直说。等我同意再动手。
+4. 先备份路由器配置并下载到我的电脑，再按真实情况写好 site.json，用项目自带的脚本部署。不要格式化磁盘，不要改动我现有的拨号、防火墙和代理设置。
+5. 需要设置密码或填写令牌时，告诉我在自己的终端里怎么操作，不要让我发到聊天里。
+6. 装完逐个模块检查：网络、设备管控、代理、测速、存储、容器、救援页面。拿页面数据和路由器上的实际情况对比，有问题就读代码、找原因、改到能用，再查一遍。这个项目不保证适配我的环境，适配是你的工作。会断网或影响其他设备的测试，先问我。
+7. 最后列一张表：每个模块是正常、缺少硬件或服务，还是没有验证。没测过的不要说正常。再告诉我怎么打开控制台、怎么更新、怎么卸载。
+</code></pre></div>
+<p dir="auto">想自己动手，看<a href="https://github.com/imetn/homelab-os/blob/HEAD/docs/INSTALL.md">安装步骤</a>。仓库也在 <a href="https://github.com/imetn/homelab-os/blob/HEAD/skills/"><code>skills/</code></a> 目录提供了安装、宿主机服务同步与只读排障三套标准 Skill，详见 <a href="https://github.com/imetn/homelab-os/blob/HEAD/docs/AI_ADAPTATION.md">AI 接入与硬件适配说明</a>。</p>
+<p dir="auto">控制台以 root 运行，只放在局域网或可信 VPN 里，不要暴露到公网。详见 <a href="https://github.com/imetn/homelab-os/blob/HEAD/SECURITY.md">SECURITY.md</a>。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">参与开发</h2><a id="user-content-参与开发" class="anchor" aria-label="Permalink: 参与开发" href="#参与开发"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><code>pnpm install &amp;&amp; pnpm dev</code> 启动网页，<code>pnpm test</code> 跑测试。代码结构和约定见 <a href="https://github.com/imetn/homelab-os/blob/HEAD/CONTRIBUTING.md">CONTRIBUTING.md</a>。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">许可证</h2><a id="user-content-许可证" class="anchor" aria-label="Permalink: 许可证" href="#许可证"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/imetn/homelab-os/blob/HEAD/LICENSE">MITNC-1.0</a>（MIT + NO CLAUDE）。版权所有 (c) 2026 HomeLab OS contributors。条款与 MIT 相近，可以使用、修改、分发和商用，须保留许可证全文；不授权给 Anthropic 及其关联方。你自己用 Claude 等工具安装和修改本项目不受限制。它属于源码可用许可证，不是 OSI 认可的开源许可证。</p>
+<p dir="auto">包含 <a href="https://github.com/imetn/homelab-os/blob/HEAD/vendor/liquid-glass">Liquid Glass UI</a>（MIT）和 Natural Earth 地图数据（公有领域）。产品名称与标志归各自所有者，仅用于识别，本项目与它们没有关联。</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>
