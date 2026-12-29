@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zhinea/tinydroid：An entire Android emulator in 50 MB of R｜AI Radar</title>
+<meta name="description" content="zhinea/tinydroid：An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on（本週 GitHub 熱門新專案第 29 名，812 顆星）">
+<link rel="canonical" href="https://eddietclee.github.io/ai-radar/repo/zhinea--tinydroid.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="zhinea/tinydroid｜AI Radar">
+<meta property="og:description" content="zhinea/tinydroid：An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on（本週 GitHub 熱門新專案第 29 名，812 顆星）">
+<meta property="og:url" content="https://eddietclee.github.io/ai-radar/repo/zhinea--tinydroid.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/zhinea/tinydroid">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%232f6bff' stroke-width='3'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23f2a900'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap">
+<link rel="stylesheet" href="../style.css">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "zhinea/tinydroid", "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.", "url": "https://eddietclee.github.io/ai-radar/repo/zhinea--tinydroid.html", "codeRepository": "https://github.com/zhinea/tinydroid", "programmingLanguage": "C", "license": "NOASSERTION", "dateCreated": "2026-12-28", "keywords": "adb, android, android-emulator, arm64, emulator, jit, lightweight, low-memory, rust, webassembly"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Radar", "item": "https://eddietclee.github.io/ai-radar/"}, {"@type": "ListItem", "position": 2, "name": "zhinea/tinydroid", "item": "https://eddietclee.github.io/ai-radar/repo/zhinea--tinydroid.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<div class="top"><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="var(--signal)" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="var(--blip)"/></svg>AI Radar</a>
+  <nav aria-label="頁面區塊"><a href="../#repos">GitHub 專案</a><a href="../#news">AI 新聞</a></nav>
+  <button class="theme" type="button" id="theme">切換深淺色</button>
+</div></div>
+
+<main id="main" class="wrap detail">
+  <p class="crumb"><a href="../">首頁</a>／<a href="../#repos">本週 GitHub 熱門新專案</a>／第 29 名</p>
+  <h1>zhinea/tinydroid</h1>
+  <p class="lede">An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.</p>
+  <dl class="stats">
+    <div><dt>星數</dt><dd>812</dd></div>
+    <div><dt>Fork</dt><dd>107</dd></div>
+    <div><dt>主要語言</dt><dd>C</dd></div>
+    <div><dt>授權</dt><dd>NOASSERTION</dd></div>
+    <div><dt>建立日期</dt><dd><time datetime="2026-12-28">2026-12-28</time></dd></div>
+  </dl>
+  <div class="topics"><span>adb</span><span>android</span><span>android-emulator</span><span>arm64</span><span>emulator</span><span>jit</span><span>lightweight</span><span>low-memory</span><span>rust</span><span>webassembly</span></div>
+  <div class="actions"><a class="btn primary" href="https://github.com/zhinea/tinydroid" target="_blank" rel="noopener">到 GitHub 看原始碼</a></div>
+  <section class="readme" aria-labelledby="h-readme">
+    <h2 class="label" id="h-readme">專案說明（README）</h2>
+    <p class="note">以下是作者在 GitHub 上寫的說明原文，AI Radar 每天同步一次。</p>
+    <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><p align="center" dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/zhinea/tinydroid/blob/HEAD/assets/banner.svg"><img src="https://raw.githubusercontent.com/zhinea/tinydroid/HEAD/assets/banner.svg" alt="Tinydroid: an entire Android emulator in 50 MB of RAM" width="100%" style="max-width: 100%;"></a>
+</p>
+<p align="center" dir="auto">
+  <a href="https://github.com/zhinea/tinydroid/blob/HEAD/LICENSE"><img src="https://camo.githubusercontent.com/9710a70b76b1d55ac2d01ae2ad30274d16fa47b8aecd5508063c526cf2b72487/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c6963656e73652d66726565253230666f72253230706572736f6e616c2532307573652d323734374646" alt="License: free for personal use" data-canonical-src="https://img.shields.io/badge/license-free%20for%20personal%20use-2747FF" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/744c329de8c6bb343337fdcb6a21f274195b4ca3799defa83cbb63040da2191e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f72756e732532306f6e2d57696e646f77732532302543322542372532304c696e757825323025433225423725323062726f777365722d323734374646"><img src="https://camo.githubusercontent.com/744c329de8c6bb343337fdcb6a21f274195b4ca3799defa83cbb63040da2191e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f72756e732532306f6e2d57696e646f77732532302543322542372532304c696e757825323025433225423725323062726f777365722d323734374646" alt="Runs on Windows, Linux and in the browser" data-canonical-src="https://img.shields.io/badge/runs%20on-Windows%20%C2%B7%20Linux%20%C2%B7%20browser-2747FF" style="max-width: 100%;"></a>
+  <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/cdcf9d45149e37a7a96a5eaace30d64c825c19fff648564bdc90a8c168982337/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f416e64726f69642d3131253230284150492532303330292d323734374646"><img src="https://camo.githubusercontent.com/cdcf9d45149e37a7a96a5eaace30d64c825c19fff648564bdc90a8c168982337/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f416e64726f69642d3131253230284150492532303330292d323734374646" alt="Android 11, API 30" data-canonical-src="https://img.shields.io/badge/Android-11%20(API%2030)-2747FF" style="max-width: 100%;"></a>
+</p>
+<div class="markdown-alert markdown-alert-warning" dir="auto"><p class="markdown-alert-title" dir="auto"><svg data-component="Octicon" class="octicon octicon-alert mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Warning</p><p dir="auto">Tinydroid is not affiliated with any token, coin or crypto community. If anyone uses the name Tinydroid for one, it is not us. That includes the token on Solana.</p>
+</div>
+<p dir="auto"><strong>The same app on the same Android™ 11: 2,962 MB of RAM in Android Studio's emulator, 6 MB in Tinydroid.</strong></p>
+<p dir="auto">Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.</p>
+<p dir="auto">So it is not an emulator. It is a compatibility layer, like <a href="https://www.winehq.org" rel="nofollow">Wine</a>, but for Android apps.</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th><a href="https://f-droid.org/packages/net.gsantner.markor/" rel="nofollow">Markor</a> open on Android 11</th>
+<th>Android Studio's emulator</th>
+<th>Tinydroid</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Memory</td>
+<td>2,962 MB</td>
+<td>6 MB</td>
+</tr>
+<tr>
+<td>On the disk</td>
+<td>3.2 GB</td>
+<td>120 MB</td>
+</tr>
+<tr>
+<td>Virtualization</td>
+<td>needed to be fast</td>
+<td>not needed</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">An app that somebody is using takes more than one that waits: 25 MB on average over 84 open-source apps, Android included. <a href="https://github.com/zhinea/tinydroid/blob/HEAD/docs/usage.md#measurements">How this was measured</a></p>
+<p dir="auto">It is experimental. Most of the open-source apps we tried work, some do not: see <a href="#what-works">what works</a>.</p>
+<p dir="auto"><strong>Tinydroid must not be used for botting, mass account creation, cheating or any other kind of abuse.</strong> That is why it runs <a href="#one-device-per-computer">one device per computer</a>, and no setting changes that.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Get it</h2><a id="user-content-get-it" class="anchor" aria-label="Permalink: Get it" href="#get-it"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Tinydroid is free for personal use. Business use needs a <a href="#license">paid license</a>.</p>
+<p dir="auto"><strong>Windows</strong> (64-bit, Windows 10 1803 or newer): download the ZIP from <a href="https://github.com/zhinea/tinydroid/releases">Releases</a>, unpack it, run <code>tinydroid-v&lt;version&gt;.exe</code> and drag an APK into the window. The program is not signed, so Windows may warn that the publisher is unknown, and Windows Defender may flag the download. <a href="https://github.com/zhinea/tinydroid/blob/HEAD/docs/usage.md#a-virus-warning">Why, and how to check</a>.</p>
+<p dir="auto"><strong>Linux</strong> (x86-64): unpack the <code>.tar.xz</code> from the same place or <a href="https://github.com/zhinea/tinydroid/blob/HEAD/docs/building.md">build it</a>, then</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="./tinydroid --serve 8080 --net"><pre class="notranslate"><code>./tinydroid --serve 8080 --net
+</code></pre></div>
+<p dir="auto">and open <a href="http://localhost:8080" rel="nofollow">http://localhost:8080</a>.</p>
+<p dir="auto"><strong>Browser</strong>: the same runtime as WebAssembly, slower, without a JIT. See <a href="https://github.com/zhinea/tinydroid/blob/HEAD/docs/building.md">building.md</a>.</p>
+<p dir="auto">The packages ask once whether they may send a few numbers a day, such as the version and the most RAM used. <a href="https://github.com/zhinea/tinydroid/blob/HEAD/docs/privacy.md">What is sent</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">For app developers</h2><a id="user-content-for-app-developers" class="anchor" aria-label="Permalink: For app developers" href="#for-app-developers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="adb connect localhost:5555
+adb install app-debug.apk
+adb logcat"><pre class="notranslate"><code>adb connect localhost:5555
+adb install app-debug.apk
+adb logcat
+</code></pre></div>
+<p dir="auto">Android Studio, Gradle, Flutter and React Native find the device like any other. On Linux, start it with <code>--adb</code> for that. <code>logcat</code>, <code>am instrument</code>, <code>run-as</code>, <code>forward</code> and <code>reverse</code> work, and your app reaches the computer as <code>10.0.2.2</code>, as in the official emulator. Only a debugger (JDWP) is missing so far. <a href="https://github.com/zhinea/tinydroid/blob/HEAD/docs/usage.md#developing-with-adb">More about adb</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">How it fits into 50 MB</h2><a id="user-content-how-it-fits-into-50-mb" class="anchor" aria-label="Permalink: How it fits into 50 MB" href="#how-it-fits-into-50-mb"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Emulators run a whole phone: a kernel, its drivers, some hundred processes. Tinydroid leaves the phone away and keeps what apps see of it.</p>
+<ul dir="auto">
+<li><strong>One process.</strong> The framework of AOSP 11 runs on an own virtual machine for DEX code with a JIT, next to the app.</li>
+<li><strong>ARM64 libraries</strong> are translated to x86-64 while they run. There is no guest kernel: their system calls are answered by Tinydroid.</li>
+<li><strong>System services</strong>, windows, text, OpenGL ES and video decoders are written anew in Rust and Java, and take memory only when an app uses them.</li>
+<li><strong>Memory that nobody touches</strong> is packed after a moment and unpacked when it is needed again.</li>
+</ul>
+<p dir="auto">The details are in <a href="https://github.com/zhinea/tinydroid/blob/HEAD/docs/architecture.md">an architecture document</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">One device per computer</h2><a id="user-content-one-device-per-computer" class="anchor" aria-label="Permalink: One device per computer" href="#one-device-per-computer"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Tinydroid is made for trying and developing apps, so it cannot be used to run a farm of phones. This is part of the source code, not a setting:</p>
+<ul dir="auto">
+<li>A computer runs one Tinydroid. Starting it again shows the window that is already open.</li>
+<li><code>adb</code> and scripts can tap, type and read the views only in apps that you are developing (debuggable ones).</li>
+<li>It has no replacement for Google's services, no root, and says honestly that it is Tinydroid. Apps that insist on a certified phone will not run.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">What works</h2><a id="user-content-what-works" class="anchor" aria-label="Permalink: What works" href="#what-works"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Apps made with Android's own views, Jetpack Compose, Flutter, React Native, web pages inside, or C and C++. OpenGL ES 3, video in H.264 and H.265, sound, files, the clipboard, split APKs, and the network.</p>
+<p dir="auto">368 free apps from F-Droid were tried with it: 169 do what they are for, 179 start but mostly want an account, a server or a second device before they show more, and 20 do not work. <a href="https://github.com/zhinea/tinydroid/blob/HEAD/docs/apps.md">The list</a></p>
+<p dir="auto">Not there: camera, Bluetooth, Google Play and everything that needs it, 32-bit libraries. Heavy 3D games stutter without a graphics card. Web pages inside apps need Chrome or Chromium on the computer. <a href="https://github.com/zhinea/tinydroid/blob/HEAD/docs/usage.md#limitations">All limitations</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contributing</h2><a id="user-content-contributing" class="anchor" aria-label="Permalink: Contributing" href="#contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">An app that does not work is the most useful report there is: its name, where to get it, and the log. <a href="https://github.com/zhinea/tinydroid/blob/HEAD/CONTRIBUTING.md">CONTRIBUTING.md</a> says how to build, test and send a change. Tinydroid speaks English and Indonesian so far, and <a href="https://github.com/zhinea/tinydroid/blob/HEAD/CONTRIBUTING.md#translating">another language is one text file</a>. <a href="https://github.com/zhinea/tinydroid/blob/HEAD/docs/">Documentation</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Support</h2><a id="user-content-support" class="anchor" aria-label="Permalink: Support" href="#support"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">If you want to support the development of Tinydroid, you can do that through <a href="https://github.com/sponsors/zhinea">GitHub Sponsors</a>.</p>
+<p dir="auto">A report about an app that fails, or a repair, helps just as much.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Tinydroid is free for personal and other noncommercial use, under the <a href="https://github.com/zhinea/tinydroid/blob/HEAD/LICENSE">PolyForm Noncommercial License 1.0.0</a>.</p>
+<p dir="auto"><strong>Business use needs a paid license.</strong> Write to <a href="mailto:fadla@biome.id">fadla@biome.id</a>.</p>
+<p dir="auto">Android's system files and some libraries belong to others and have their own licenses, listed in <a href="https://github.com/zhinea/tinydroid/blob/HEAD/NOTICE">NOTICE</a>.</p>
+<p dir="auto">Android is a trademark of Google LLC. Tinydroid is an independent project and has no connection with Google.</p>
+</article></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>資料來自 GitHub，內容版權屬原作者。<a href="../">回 AI Radar 首頁</a></p>
+</div></footer>
+</body>
+</html>
