@@ -1,44 +1,56 @@
 # AI Radar
 
-> 每天台北時間早上六點更新：本週 GitHub 熱門新專案 30 個、今天 AI 新聞 4 則，來源包含 OpenAI、Google AI、Hugging Face、TechCrunch 等。
+> 每天台北時間早上六點更新：本週 GitHub 熱門新專案 30 個、今天 AI 新聞 5 則，來源包含 OpenAI、Google AI、Hugging Face、TechCrunch 等。
 
-更新時間：2026-12-29 12:10（台北）
+更新時間：2026-12-30 10:33（台北）
 
 ## 本週 GitHub 熱門新專案（依星數）
 
-1. [fursonek/smooth](https://eddietclee.github.io/ai-radar/repo/fursonek--smooth.html)：10,878 顆星，Rust。A bar, home panel, Start and window switcher for Windows 11, written in Rust
-2. [yetone/alma](https://eddietclee.github.io/ai-radar/repo/yetone--alma.html)：7,772 顆星，Go。AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-3. [anomalyco/bloodshot](https://eddietclee.github.io/ai-radar/repo/anomalyco--bloodshot.html)：6,066 顆星，C。A code-first film studio written in Blood
-4. [context-dot-dev/blood-browser](https://eddietclee.github.io/ai-radar/repo/context-dot-dev--blood-browser.html)：4,365 顆星，JavaScript。A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+1. [fursonek/smooth](https://eddietclee.github.io/ai-radar/repo/fursonek--smooth.html)：12,134 顆星，Rust。A bar, home panel, Start and window switcher for Windows 11, written in Rust
+2. [yetone/alma](https://eddietclee.github.io/ai-radar/repo/yetone--alma.html)：8,077 顆星，Go。AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+3. [anomalyco/bloodshot](https://eddietclee.github.io/ai-radar/repo/anomalyco--bloodshot.html)：6,921 顆星，C。A code-first film studio written in Blood
+4. [context-dot-dev/blood-browser](https://eddietclee.github.io/ai-radar/repo/context-dot-dev--blood-browser.html)：4,989 顆星，JavaScript。A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 5. [arezoumarita2-spec/ai-image-video-generators-no-filter](https://eddietclee.github.io/ai-radar/repo/arezoumarita2-spec--ai-image-video-generators-no-filter.html)：2,986 顆星，未標語言。Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com
 6. [User-fpj/-NSFW-AI-Image-Video-Generator](https://eddietclee.github.io/ai-radar/repo/User-fpj---NSFW-AI-Image-Video-Generator.html)：2,816 顆星，未標語言。 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
 7. [LiteLoaderCC/LiteloaderCC](https://eddietclee.github.io/ai-radar/repo/LiteLoaderCC--LiteloaderCC.html)：2,598 顆星，JavaScript。轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
 8. [cvhris144/uncensored-ai-photo-video-generators](https://eddietclee.github.io/ai-radar/repo/cvhris144--uncensored-ai-photo-video-generators.html)：2,586 顆星，未標語言。Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
-9. [jualatikah/rob](https://eddietclee.github.io/ai-radar/repo/jualatikah--rob.html)：2,477 顆星，CSS。
-10. [canaone-ca/canada-one](https://eddietclee.github.io/ai-radar/repo/canaone-ca--canada-one.html)：1,958 顆星，JavaScript。Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
-11. [rysana-os/ftlc](https://eddietclee.github.io/ai-radar/repo/rysana-os--ftlc.html)：1,949 顆星，C++。FTLC is a C and C++ compiler
-12. [everettjf/PocketNT](https://eddietclee.github.io/ai-radar/repo/everettjf--PocketNT.html)：1,791 顆星，C++。Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
-13. [ThornMinister31/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/ThornMinister31--Lossless-Scaling-Desktop.html)：1,643 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-14. [brocketdesign/cat-cursor](https://eddietclee.github.io/ai-radar/repo/brocketdesign--cat-cursor.html)：1,517 顆星，Swift。Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
-15. [cihataykas/talktofit-3d-exercises](https://eddietclee.github.io/ai-radar/repo/cihataykas--talktofit-3d-exercises.html)：1,496 顆星，Python。680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.
-16. [adaptyteam/paywall-expert](https://eddietclee.github.io/ai-radar/repo/adaptyteam--paywall-expert.html)：1,261 顆星，Python。Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
-17. [imetn/homelab-os](https://eddietclee.github.io/ai-radar/repo/imetn--homelab-os.html)：1,149 顆星，Go。OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways
-18. [Symbolia-Assurance/hybrid-cls-v2](https://eddietclee.github.io/ai-radar/repo/Symbolia-Assurance--hybrid-cls-v2.html)：1,117 顆星，Python。Efficient KV-Cache & Fast-Weight Prefill for coding and language
-19. [Revealer-team/Terminus](https://eddietclee.github.io/ai-radar/repo/Revealer-team--Terminus.html)：1,080 顆星，Objective-C。
-20. [geliatikah/robrun](https://eddietclee.github.io/ai-radar/repo/geliatikah--robrun.html)：1,056 顆星，CSS。Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.
-21. [Lavenderbytreat/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/Lavenderbytreat--Lossless-Scaling-Desktop.html)：1,043 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-22. [erfanzar/inferrax](https://eddietclee.github.io/ai-radar/repo/erfanzar--inferrax.html)：963 顆星，Rust。Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
-23. [AgentlyLabs/OpenFactory](https://eddietclee.github.io/ai-radar/repo/AgentlyLabs--OpenFactory.html)：962 顆星，JavaScript。The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.
-24. [zeeekh35k/deepseek-pojia](https://eddietclee.github.io/ai-radar/repo/zeeekh35k--deepseek-pojia.html)：960 顆星，Python。deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
-25. [devzeroo/PacketTriage](https://eddietclee.github.io/ai-radar/repo/devzeroo--PacketTriage.html)：942 顆星，JavaScript。See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.
-26. [andrewtdiz/anime-pilot](https://eddietclee.github.io/ai-radar/repo/andrewtdiz--anime-pilot.html)：927 顆星，TypeScript。An anime character built from code in Clay Engine
-27. [xingrui7878-crypto/LokoSpace-AI-Desktop](https://eddietclee.github.io/ai-radar/repo/xingrui7878-crypto--LokoSpace-AI-Desktop.html)：892 顆星，TypeScript。LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. 多智能体协作、智能体群聊、AI 插件开发与商业化、企业级 FDE 解决方案。
-28. [perfree/deskglaze](https://eddietclee.github.io/ai-radar/repo/perfree--deskglaze.html)：827 顆星，Rust。
-29. [zhinea/tinydroid](https://eddietclee.github.io/ai-radar/repo/zhinea--tinydroid.html)：812 顆星，C。An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
-30. [ConnorAILaurent/PawMuse](https://eddietclee.github.io/ai-radar/repo/ConnorAILaurent--PawMuse.html)：803 顆星，未標語言。🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与信使递信 × 原生神经人声 & 灵笺轻记 × 4 席真 3D 同居小屋（macOS / Windows / Web · 0 字节本地隐私）
+9. [everettjf/PocketNT](https://eddietclee.github.io/ai-radar/repo/everettjf--PocketNT.html)：2,487 顆星，C++。Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
+10. [jualatikah/rob](https://eddietclee.github.io/ai-radar/repo/jualatikah--rob.html)：2,477 顆星，CSS。
+11. [zhinea/tinydroid](https://eddietclee.github.io/ai-radar/repo/zhinea--tinydroid.html)：2,397 顆星，C。An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
+12. [andrew-babo/gflow4ai](https://eddietclee.github.io/ai-radar/repo/andrew-babo--gflow4ai.html)：2,083 顆星，TypeScript。GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
+13. [rysana-os/ftlc](https://eddietclee.github.io/ai-radar/repo/rysana-os--ftlc.html)：2,061 顆星，C++。FTLC is a C and C++ compiler
+14. [canaone-ca/canada-one](https://eddietclee.github.io/ai-radar/repo/canaone-ca--canada-one.html)：1,956 顆星，JavaScript。Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
+15. [brocketdesign/cat-cursor](https://eddietclee.github.io/ai-radar/repo/brocketdesign--cat-cursor.html)：1,654 顆星，Swift。Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
+16. [ThornMinister31/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/ThornMinister31--Lossless-Scaling-Desktop.html)：1,643 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+17. [NarYuki/Droidmony](https://eddietclee.github.io/ai-radar/repo/NarYuki--Droidmony.html)：1,622 顆星，Kotlin。HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
+18. [constantterm/gln](https://eddietclee.github.io/ai-radar/repo/constantterm--gln.html)：1,507 顆星，Lean。
+19. [cihataykas/talktofit-3d-exercises](https://eddietclee.github.io/ai-radar/repo/cihataykas--talktofit-3d-exercises.html)：1,496 顆星，Python。680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.
+20. [adaptyteam/paywall-expert](https://eddietclee.github.io/ai-radar/repo/adaptyteam--paywall-expert.html)：1,271 顆星，Python。Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
+21. [AgentlyLabs/OpenFactory](https://eddietclee.github.io/ai-radar/repo/AgentlyLabs--OpenFactory.html)：1,190 顆星，JavaScript。The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.
+22. [imetn/homelab-os](https://eddietclee.github.io/ai-radar/repo/imetn--homelab-os.html)：1,149 顆星，Go。OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways
+23. [Symbolia-Assurance/hybrid-cls-v2](https://eddietclee.github.io/ai-radar/repo/Symbolia-Assurance--hybrid-cls-v2.html)：1,132 顆星，Python。Efficient KV-Cache & Fast-Weight Prefill for coding and language
+24. [Revealer-team/Terminus](https://eddietclee.github.io/ai-radar/repo/Revealer-team--Terminus.html)：1,128 顆星，Objective-C。
+25. [andrewtdiz/anime-pilot](https://eddietclee.github.io/ai-radar/repo/andrewtdiz--anime-pilot.html)：1,116 顆星，TypeScript。An anime character built from code in Clay Engine
+26. [FogTsuchikage/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/FogTsuchikage--Lossless-Scaling-Desktop.html)：1,108 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+27. [geliatikah/robrun](https://eddietclee.github.io/ai-radar/repo/geliatikah--robrun.html)：1,056 顆星，CSS。Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.
+28. [Lavenderbytreat/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/Lavenderbytreat--Lossless-Scaling-Desktop.html)：1,043 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+29. [AliSharjeell/BUADive](https://eddietclee.github.io/ai-radar/repo/AliSharjeell--BUADive.html)：1,011 顆星，Rust。Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task
+30. [EddizEge/nobody](https://eddietclee.github.io/ai-radar/repo/EddizEge--nobody.html)：977 顆星，TypeScript。A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.
 
 ## 最新 AI 新聞
 
+- [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)（TechCrunch，2026-12-30）
+- [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)（TechCrunch，2026-12-29）
+- [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)（TechCrunch，2026-12-29）
+- [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)（The Verge，2026-12-29）
+- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)（TechCrunch，2026-12-29）
+- [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)（TechCrunch，2026-12-29）
+- [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)（Google AI，2026-12-29）
+- [The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)（Google AI，2026-12-29）
+- [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)（The Verge，2026-12-29）
+- [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop)（The Verge，2026-12-29）
+- [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers)（The Verge，2026-12-29）
+- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)（The Verge，2026-12-29）
 - [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)（TechCrunch，2026-12-28）
 - [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)（TechCrunch，2026-12-28）
 - [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)（TechCrunch，2026-12-28）
@@ -77,18 +89,6 @@
 - [Animating worlds](https://openai.com/index/animating-worlds)（OpenAI，2026-12-23）
 - [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)（OpenAI，2026-12-23）
 - [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)（TechCrunch，2026-12-22）
-- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)（TechCrunch，2026-12-22）
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)（OpenAI，2026-12-22）
-- [Grammarly settles lawsuit from authors over its AI ‘expert review’ feature](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)（The Verge，2026-12-22）
-- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)（TechCrunch，2026-12-22）
-- [Have your Muse talk to my Muse, and we’ll get something on the calendar](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)（TechCrunch，2026-12-22）
-- [Are we in the middle of the next crypto war?](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/)（TechCrunch，2026-12-22）
-- [Mathematicians challenge OpenAI to show its receipts](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)（The Verge，2026-12-22）
-- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)（TechCrunch，2026-12-22）
-- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)（OpenAI，2026-12-22）
-- [AI in science: 5 existential questions, answered](https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/)（MIT Tech Review，2026-12-22）
-- [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)（The Verge，2026-12-22）
-- [Meta Muses can now talk to each other](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces)（The Verge，2026-12-22）
 
 ## 機器可讀資料
 
