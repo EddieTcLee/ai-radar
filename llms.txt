@@ -1,44 +1,48 @@
 # AI Radar
 
-> 每天台北時間早上六點更新：本週 GitHub 熱門新專案 30 個、今天 AI 新聞 2 則，來源包含 OpenAI、Google AI、Hugging Face、TechCrunch 等。
+> 每天台北時間早上六點更新：本週 GitHub 熱門新專案 30 個、今天 AI 新聞 3 則，來源包含 OpenAI、Google AI、Hugging Face、TechCrunch 等。
 
-更新時間：2027-01-01 10:33（台北）
+更新時間：2027-01-02 10:31（台北）
 
 ## 本週 GitHub 熱門新專案（依星數）
 
-1. [anomalyco/bloodshot](https://eddietclee.github.io/ai-radar/repo/anomalyco--bloodshot.html)：7,779 顆星，C。A code-first film studio written in Blood
-2. [context-dot-dev/blood-browser](https://eddietclee.github.io/ai-radar/repo/context-dot-dev--blood-browser.html)：5,555 顆星，JavaScript。A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-3. [zhinea/tinydroid](https://eddietclee.github.io/ai-radar/repo/zhinea--tinydroid.html)：4,449 顆星，Rust。An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
-4. [everettjf/PocketNT](https://eddietclee.github.io/ai-radar/repo/everettjf--PocketNT.html)：4,400 顆星，C++。Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
-5. [DeadInternetStudios/wet-pixels](https://eddietclee.github.io/ai-radar/repo/DeadInternetStudios--wet-pixels.html)：3,978 顆星，Python。Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
-6. [NarYuki/Droidmony](https://eddietclee.github.io/ai-radar/repo/NarYuki--Droidmony.html)：3,304 顆星，Kotlin。HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
-7. [constantterm/gln](https://eddietclee.github.io/ai-radar/repo/constantterm--gln.html)：2,999 顆星，Lean。
-8. [User-fpj/-NSFW-AI-Image-Video-Generator](https://eddietclee.github.io/ai-radar/repo/User-fpj---NSFW-AI-Image-Video-Generator.html)：2,816 顆星，未標語言。 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
-9. [rysana-os/ftlc](https://eddietclee.github.io/ai-radar/repo/rysana-os--ftlc.html)：2,163 顆星，C++。FTLC is a C and C++ compiler
-10. [andrew-babo/gflow4ai](https://eddietclee.github.io/ai-radar/repo/andrew-babo--gflow4ai.html)：2,159 顆星，TypeScript。GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
-11. [brocketdesign/cat-cursor](https://eddietclee.github.io/ai-radar/repo/brocketdesign--cat-cursor.html)：1,746 顆星，Swift。Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
-12. [ThornMinister31/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/ThornMinister31--Lossless-Scaling-Desktop.html)：1,643 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-13. [mino-minomushi/NatuPy](https://eddietclee.github.io/ai-radar/repo/mino-minomushi--NatuPy.html)：1,454 顆星，Python。自然な乳揺れを、科学する。Natural Breast Motion Physics in Python
-14. [colombo-77/Trapman](https://eddietclee.github.io/ai-radar/repo/colombo-77--Trapman.html)：1,390 顆星，JavaScript。Endless honeypot maze for AI attack agents
-15. [andrewtdiz/anime-pilot](https://eddietclee.github.io/ai-radar/repo/andrewtdiz--anime-pilot.html)：1,368 顆星，TypeScript。An anime character built from code in Clay Engine
-16. [WindySha/WinDroid](https://eddietclee.github.io/ai-radar/repo/WindySha--WinDroid.html)：1,321 顆星，C++。Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.
-17. [AliSharjeell/BUADive](https://eddietclee.github.io/ai-radar/repo/AliSharjeell--BUADive.html)：1,315 顆星，Rust。Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task
-18. [EddizEge/nobody](https://eddietclee.github.io/ai-radar/repo/EddizEge--nobody.html)：1,252 顆星，TypeScript。A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.
-19. [Revealer-team/Terminus](https://eddietclee.github.io/ai-radar/repo/Revealer-team--Terminus.html)：1,182 顆星，Objective-C。
-20. [farrashaykar/not-just-x](https://eddietclee.github.io/ai-radar/repo/farrashaykar--not-just-x.html)：1,173 顆星，JavaScript。Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.
-21. [Spynovastaple/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/Spynovastaple--Lossless-Scaling-Desktop.html)：1,156 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-22. [anomalyco/switchblade](https://eddietclee.github.io/ai-radar/repo/anomalyco--switchblade.html)：1,118 顆星，C。A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
-23. [FogTsuchikage/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/FogTsuchikage--Lossless-Scaling-Desktop.html)：1,108 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-24. [AffPapa/Kaban](https://eddietclee.github.io/ai-radar/repo/AffPapa--Kaban.html)：1,106 顆星，Swift。Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.
-25. [anomalyco/bleed](https://eddietclee.github.io/ai-radar/repo/anomalyco--bleed.html)：1,086 顆星，未標語言。A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
-26. [xraymemory/shrooms.md](https://eddietclee.github.io/ai-radar/repo/xraymemory--shrooms.md.html)：1,082 顆星，未標語言。LOG IN, TURN ON, FREAK OUT
-27. [Lavenderbytreat/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/Lavenderbytreat--Lossless-Scaling-Desktop.html)：1,043 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-28. [kklemon/gpucc](https://eddietclee.github.io/ai-radar/repo/kklemon--gpucc.html)：1,007 顆星，Cuda。An experimental fully GPU-based C compiler
-29. [destacalestari56/wan-motion-review](https://eddietclee.github.io/ai-radar/repo/destacalestari56--wan-motion-review.html)：995 顆星，未標語言。Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/
-30. [34306/jinsb](https://eddietclee.github.io/ai-radar/repo/34306--jinsb.html)：978 顆星，Assembly。a random injection tool for sb and apps
+1. [zhinea/tinydroid](https://eddietclee.github.io/ai-radar/repo/zhinea--tinydroid.html)：5,454 顆星，Rust。An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
+2. [DeadInternetStudios/wet-pixels](https://eddietclee.github.io/ai-radar/repo/DeadInternetStudios--wet-pixels.html)：5,340 顆星，Python。Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+3. [NarYuki/Droidmony](https://eddietclee.github.io/ai-radar/repo/NarYuki--Droidmony.html)：3,651 顆星，Kotlin。HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
+4. [constantterm/gln](https://eddietclee.github.io/ai-radar/repo/constantterm--gln.html)：3,149 顆星，Lean。
+5. [User-fpj/-NSFW-AI-Image-Video-Generator](https://eddietclee.github.io/ai-radar/repo/User-fpj---NSFW-AI-Image-Video-Generator.html)：2,816 顆星，未標語言。 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
+6. [mino-minomushi/NatuPy](https://eddietclee.github.io/ai-radar/repo/mino-minomushi--NatuPy.html)：2,551 顆星，Python。自然な乳揺れを、科学する。Natural Breast Motion Physics in Python
+7. [colombo-77/Trapman](https://eddietclee.github.io/ai-radar/repo/colombo-77--Trapman.html)：2,506 顆星，JavaScript。Endless honeypot maze for AI attack agents
+8. [andrew-babo/gflow4ai](https://eddietclee.github.io/ai-radar/repo/andrew-babo--gflow4ai.html)：2,177 顆星，TypeScript。GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
+9. [anomalyco/bleed](https://eddietclee.github.io/ai-radar/repo/anomalyco--bleed.html)：2,134 顆星，未標語言。A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
+10. [ThornMinister31/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/ThornMinister31--Lossless-Scaling-Desktop.html)：1,643 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+11. [WindySha/WinDroid](https://eddietclee.github.io/ai-radar/repo/WindySha--WinDroid.html)：1,487 顆星，C++。Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.
+12. [anomalyco/switchblade](https://eddietclee.github.io/ai-radar/repo/anomalyco--switchblade.html)：1,429 顆星，C。A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
+13. [andrewtdiz/anime-pilot](https://eddietclee.github.io/ai-radar/repo/andrewtdiz--anime-pilot.html)：1,368 顆星，TypeScript。An anime character built from code in Clay Engine
+14. [34306/jinsb](https://eddietclee.github.io/ai-radar/repo/34306--jinsb.html)：1,314 顆星，Assembly。a random injection tool for sb and apps
+15. [EddizEge/nobody](https://eddietclee.github.io/ai-radar/repo/EddizEge--nobody.html)：1,303 顆星，TypeScript。A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.
+16. [AffPapa/Kaban](https://eddietclee.github.io/ai-radar/repo/AffPapa--Kaban.html)：1,245 顆星，Swift。Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.
+17. [yasirnoori/unslop-dashboard](https://eddietclee.github.io/ai-radar/repo/yasirnoori--unslop-dashboard.html)：1,224 顆星，CSS。A Claude skill that turns a vibecoded dashboard into one that looks designed.
+18. [farrashaykar/not-just-x](https://eddietclee.github.io/ai-radar/repo/farrashaykar--not-just-x.html)：1,206 顆星，JavaScript。Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.
+19. [xraymemory/shrooms.md](https://eddietclee.github.io/ai-radar/repo/xraymemory--shrooms.md.html)：1,159 顆星，未標語言。LOG IN, TURN ON, FREAK OUT
+20. [Spynovastaple/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/Spynovastaple--Lossless-Scaling-Desktop.html)：1,156 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+21. [Momentumicompact/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/Momentumicompact--Lossless-Scaling-Desktop.html)：1,150 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+22. [Accio-org/SkyCUA](https://eddietclee.github.io/ai-radar/repo/Accio-org--SkyCUA.html)：1,126 顆星，Python。⚡ SkyCUA | Real-time computer use — act fast, think when needed.
+23. [iagoesteevezz/toysRust](https://eddietclee.github.io/ai-radar/repo/iagoesteevezz--toysRust.html)：1,116 顆星，Rust。A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.
+24. [FogTsuchikage/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/FogTsuchikage--Lossless-Scaling-Desktop.html)：1,108 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+25. [stlin256/paper-broadside](https://eddietclee.github.io/ai-radar/repo/stlin256--paper-broadside.html)：1,053 顆星，JavaScript。岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry
+26. [Lavenderbytreat/Lossless-Scaling-Desktop](https://eddietclee.github.io/ai-radar/repo/Lavenderbytreat--Lossless-Scaling-Desktop.html)：1,043 顆星，HTML。Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+27. [destacalestari56/wan-motion-review](https://eddietclee.github.io/ai-radar/repo/destacalestari56--wan-motion-review.html)：979 顆星，未標語言。Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/
+28. [Ping-2o/lara-f2](https://eddietclee.github.io/ai-radar/repo/Ping-2o--lara-f2.html)：938 顆星，Objective-C。lara customization toolbox ported to the ANE kernel R/W exploit.
+29. [Zefan-Cai/LastKV](https://eddietclee.github.io/ai-radar/repo/Zefan-Cai--LastKV.html)：931 顆星，Python。
+30. [achimala/superdream](https://eddietclee.github.io/ai-radar/repo/achimala--superdream.html)：881 顆星，Swift。An iOS emulator that gives classic games modern graphics.
 
 ## 最新 AI 新聞
 
+- [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)（TechCrunch，2027-01-01）
+- [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)（The Verge，2027-01-01）
+- [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift)（The Verge，2027-01-01）
+- [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)（The Verge，2027-01-01）
 - [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)（TechCrunch，2026-12-31）
 - [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)（TechCrunch，2026-12-31）
 - [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)（The Verge，2026-12-31）
@@ -85,10 +89,6 @@
 - [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)（The Verge，2026-12-24）
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)（TechCrunch，2026-12-23）
 - [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)（TechCrunch，2026-12-23）
-- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)（TechCrunch，2026-12-23）
-- [See the data behind our investigation of deaths at the border](https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/)（MIT Tech Review，2026-12-23）
-- [Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/)（MIT Tech Review，2026-12-23）
-- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)（TechCrunch，2026-12-23）
 
 ## 機器可讀資料
 
